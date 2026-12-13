@@ -4,43 +4,43 @@
   (global = typeof globalThis !== 'undefined' ? globalThis : global || self, factory(global.ChiefMartinezSDK = {}));
 })(this, (function (exports) { 'use strict';
 
-  var Rt$1 = Object.defineProperty;
-  var Et$1 = (e, t, r) => t in e ? Rt$1(e, t, { enumerable: true, configurable: true, writable: true, value: r }) : e[t] = r;
-  var x = (e, t, r) => Et$1(e, typeof t != "symbol" ? t + "" : t, r);
-  var Re$1 = /* @__PURE__ */ ((e) => (e.Chat = "lk.chat", e.Speak = "did.speak", e.Interrupt = "did.interrupt", e.SttLanguage = "did.stt-language", e.Presentation = "did.presentation", e))(Re$1 || {}), L$1 = /* @__PURE__ */ ((e) => (e.Functional = "Functional", e.TextOnly = "TextOnly", e.Maintenance = "Maintenance", e.Playground = "Playground", e.DirectPlayback = "DirectPlayback", e.Off = "Off", e))(L$1 || {}), F = /* @__PURE__ */ ((e) => (e.Embed = "embed", e.Query = "query", e.Partial = "partial", e.Answer = "answer", e.Transcribe = "transcribe", e.Complete = "done", e))(F || {}), ne$1 = /* @__PURE__ */ ((e) => (e.Clip = "clip", e.Talk = "talk", e.Expressive = "expressive", e.Image = "image", e))(ne$1 || {}), C$1 = /* @__PURE__ */ ((e) => (e.Start = "START", e.Stop = "STOP", e))(C$1 || {}), ge$1 = /* @__PURE__ */ ((e) => (e.Strong = "STRONG", e.Weak = "WEAK", e.Unknown = "UNKNOWN", e))(ge$1 || {}), we$2 = /* @__PURE__ */ ((e) => (e.Idle = "IDLE", e.Loading = "LOADING", e.Talking = "TALKING", e.ToolActive = "TOOL_ACTIVE", e))(we$2 || {}), k = /* @__PURE__ */ ((e) => (e.ChatAnswer = "chat/answer", e.ChatPartial = "chat/partial", e.ChatAudioTranscribed = "chat/audio-transcribed", e.StreamDone = "stream/done", e.StreamStarted = "stream/started", e.StreamFailed = "stream/error", e.StreamReady = "stream/ready", e.StreamInterrupt = "stream/interrupt", e.StreamVideoCreated = "stream-video/started", e.StreamVideoDone = "stream-video/done", e.StreamVideoError = "stream-video/error", e.StreamVideoRejected = "stream-video/rejected", e.ToolCallStarted = "tool-call/started", e.ToolCallDone = "tool-call/done", e.ToolCallError = "tool-call/error", e.TurnStarted = "turn/started", e.TurnEnded = "turn/ended", e))(k || {}), Be$1 = /* @__PURE__ */ ((e) => (e.Started = "tool-call/started", e.Done = "tool-call/done", e.Error = "tool-call/error", e))(Be$1 || {}), R$1 = /* @__PURE__ */ ((e) => (e.New = "new", e.Fail = "fail", e.Connected = "connected", e.Connecting = "connecting", e.Closed = "closed", e.Completed = "completed", e.Disconnecting = "disconnecting", e.Disconnected = "disconnected", e))(R$1 || {}), H$1 = /* @__PURE__ */ ((e) => (e.Legacy = "legacy", e.Fluent = "fluent", e))(H$1 || {}), he$1 = /* @__PURE__ */ ((e) => (e.Ok = "ok", e.UnknownError = "unknown_error", e.NetworkIssue = "network_issue", e.MessageLimit = "message_limit", e.TimeLimit = "time_limit", e.Inactivity = "inactivity", e.EndedByAgent = "ended_by_agent", e))(he$1 || {}), Ve$1 = /* @__PURE__ */ ((e) => (e.Livekit = "livekit", e))(Ve$1 || {});
-  const Jn$1 = (...e) => {
-  }, mt$1 = (e) => new Promise((t) => setTimeout(t, e)), Z$1 = (e = 16) => {
+  var Tt$1 = Object.defineProperty;
+  var _t$1 = (e, t, r) => t in e ? Tt$1(e, t, { enumerable: true, configurable: true, writable: true, value: r }) : e[t] = r;
+  var x = (e, t, r) => _t$1(e, typeof t != "symbol" ? t + "" : t, r);
+  var Ie$1 = /* @__PURE__ */ ((e) => (e.Chat = "lk.chat", e.Speak = "did.speak", e.Interrupt = "did.interrupt", e.SttLanguage = "did.stt-language", e.Presentation = "did.presentation", e))(Ie$1 || {}), L$1 = /* @__PURE__ */ ((e) => (e.Functional = "Functional", e.TextOnly = "TextOnly", e.Maintenance = "Maintenance", e.Playground = "Playground", e.DirectPlayback = "DirectPlayback", e.Off = "Off", e))(L$1 || {}), F = /* @__PURE__ */ ((e) => (e.Embed = "embed", e.Query = "query", e.Partial = "partial", e.Answer = "answer", e.Transcribe = "transcribe", e.Complete = "done", e))(F || {}), oe$1 = /* @__PURE__ */ ((e) => (e.Clip = "clip", e.Talk = "talk", e.Expressive = "expressive", e.Image = "image", e))(oe$1 || {}), M = /* @__PURE__ */ ((e) => (e.Start = "START", e.Stop = "STOP", e))(M || {}), pe$1 = /* @__PURE__ */ ((e) => (e.Strong = "STRONG", e.Weak = "WEAK", e.Unknown = "UNKNOWN", e))(pe$1 || {}), ve$1 = /* @__PURE__ */ ((e) => (e.Idle = "IDLE", e.Loading = "LOADING", e.Talking = "TALKING", e.ToolActive = "TOOL_ACTIVE", e))(ve$1 || {}), T = /* @__PURE__ */ ((e) => (e.ChatAnswer = "chat/answer", e.ChatPartial = "chat/partial", e.ChatAudioTranscribed = "chat/audio-transcribed", e.StreamDone = "stream/done", e.StreamStarted = "stream/started", e.StreamFailed = "stream/error", e.StreamReady = "stream/ready", e.StreamInterrupt = "stream/interrupt", e.StreamVideoCreated = "stream-video/started", e.StreamVideoDone = "stream-video/done", e.StreamVideoError = "stream-video/error", e.StreamVideoRejected = "stream-video/rejected", e.ToolCallStarted = "tool-call/started", e.ToolCallDone = "tool-call/done", e.ToolCallError = "tool-call/error", e.TurnStarted = "turn/started", e.TurnEnded = "turn/ended", e))(T || {}), Ne$1 = /* @__PURE__ */ ((e) => (e.Started = "tool-call/started", e.Done = "tool-call/done", e.Error = "tool-call/error", e))(Ne$1 || {}), R$1 = /* @__PURE__ */ ((e) => (e.New = "new", e.Fail = "fail", e.Connected = "connected", e.Connecting = "connecting", e.Closed = "closed", e.Completed = "completed", e.Disconnecting = "disconnecting", e.Disconnected = "disconnected", e))(R$1 || {}), W$1 = /* @__PURE__ */ ((e) => (e.Legacy = "legacy", e.Fluent = "fluent", e))(W$1 || {}), we$2 = /* @__PURE__ */ ((e) => (e.Ok = "ok", e.UnknownError = "unknown_error", e.NetworkIssue = "network_issue", e.MessageLimit = "message_limit", e.TimeLimit = "time_limit", e.Inactivity = "inactivity", e.EndedByAgent = "ended_by_agent", e))(we$2 || {}), Je$1 = /* @__PURE__ */ ((e) => (e.Livekit = "livekit", e))(Je$1 || {});
+  const qn$1 = (...e) => {
+  }, ht$1 = (e) => new Promise((t) => setTimeout(t, e)), ne$1 = (e = 16) => {
     const t = new Uint8Array(e);
     return globalThis.crypto.getRandomValues(t), Array.from(t, (r) => r.toString(16).padStart(2, "0")).join("").slice(0, 13);
   };
-  function $e$1(e) {
+  function ze$1(e) {
     if (e !== void 0)
       return window.localStorage.setItem("did_external_key_id", e), e;
     let t = window.localStorage.getItem("did_external_key_id");
     if (!t) {
-      let r = Z$1();
+      let r = ne$1();
       window.localStorage.setItem("did_external_key_id", r), t = r;
     }
     return t;
   }
-  let gt$1;
-  function Ae$2() {
-    return gt$1 ?? (gt$1 = Z$1());
+  let pt$1;
+  function be$2() {
+    return pt$1 ?? (pt$1 = ne$1());
   }
-  function At$1() {
-    gt$1 = Z$1();
+  function bt$1() {
+    pt$1 = ne$1();
   }
-  function ht$1(e, t) {
+  function wt$1(e, t) {
     if (e.type === "bearer")
-      return `Bearer ${e.token}~${Ae$2()}`;
+      return `Bearer ${e.token}~${be$2()}`;
     if (e.type === "basic")
-      return `Basic ${"token" in e ? e.token : btoa(`${e.username}:${e.password}`)}~${Ae$2()}`;
+      return `Basic ${"token" in e ? e.token : btoa(`${e.username}:${e.password}`)}~${be$2()}`;
     if (e.type === "key")
-      return `Client-Key ${e.clientKey}.${$e$1(t)}_${Ae$2()}`;
+      return `Client-Key ${e.clientKey}.${ze$1(t)}_${be$2()}`;
     throw new Error(`Unknown auth type: ${e}`);
   }
-  const Pt$1 = 45 * 1e3, bt$1 = "X-Playground-Chat", We$1 = 2e3, ke$1 = "https://api.d-id.com", xt$1 = "wss://notifications.d-id.com", Lt$1 = "79f81a83a67430be2bc0fd61042b8faa";
-  let q$1 = class q extends Error {
+  const xt$1 = 45 * 1e3, Lt$1 = "X-Playground-Chat", Ke$1 = 2e3, jt$1 = "did.viewer.", $t$1 = /^[a-z0-9_]+$/, qe$1 = 1024, _e$1 = "https://api.d-id.com", Bt$1 = "wss://notifications.d-id.com", Nt$1 = "79f81a83a67430be2bc0fd61042b8faa";
+  let X$1 = class X extends Error {
     /**
      * Creates an SDK error. The SDK builds these itself; applications normally only catch them.
      *
@@ -94,7 +94,7 @@
       };
     }
   };
-  let jt$1 = class jt extends q$1 {
+  let zt$1 = class zt extends X$1 {
     /**
      * Builds the error from the attempt that failed.
      * @internal The SDK builds this itself; applications catch the error rather than construct it.
@@ -107,7 +107,7 @@
       x(this, "kind", "ChatCreationFailed");
     }
   };
-  let Bt$1 = class Bt extends q$1 {
+  let Ot$1 = class Ot extends X$1 {
     /**
      * Builds the error from the mode the session ended up in.
      * @internal The SDK builds this itself; applications catch the error rather than construct it.
@@ -120,7 +120,7 @@
       x(this, "kind", "ChatModeDowngraded");
     }
   };
-  function $t$1(e) {
+  function Ft$1(e) {
     try {
       const t = JSON.parse(e);
       if (t && typeof t == "object" && typeof t.kind == "string")
@@ -128,13 +128,13 @@
     } catch {
     }
   }
-  let Ne$1 = class Ne extends q$1 {
+  let Oe$1 = class Oe extends X$1 {
     /**
      * Builds the error from the failing response.
      * @internal The SDK builds this itself; applications catch the error rather than construct it.
      */
     constructor(r, a, o = {}) {
-      const s = $t$1(a);
+      const s = Ft$1(a);
       super(((s == null ? void 0 : s.description) ?? a).slice(0, 256), "HttpError");
       /**
        * Always `'HttpError'`. Branch on it to tell this failure from the other SDK errors.
@@ -191,7 +191,7 @@
       };
     }
   };
-  let Nt$1 = class Nt extends q$1 {
+  let Vt$1 = class Vt extends X$1 {
     /**
      * Wraps a rejected `fetch` together with what was known about the call.
      * @internal The SDK builds this itself; applications catch the error rather than construct it.
@@ -252,7 +252,7 @@
       };
     }
   };
-  let pt$1 = class pt extends q$1 {
+  let yt$1 = class yt extends X$1 {
     /**
      * Wraps a streaming failure.
      * @internal The SDK builds this itself; applications catch the error rather than construct it.
@@ -265,7 +265,7 @@
       x(this, "kind", "StreamError");
     }
   };
-  let I$1 = class I extends q$1 {
+  class D extends X$1 {
     /**
      * Builds a validation failure. The SDK does this itself before it performs a request.
      *
@@ -281,8 +281,8 @@
       x(this, "kind", "ValidationError");
       this.key = a;
     }
-  };
-  let Ot$1 = class Ot extends q$1 {
+  }
+  let Ut$1 = class Ut extends X$1 {
     /**
      * Wraps a web socket failure, built from the socket's `error` event.
      * @internal The SDK builds this itself; applications catch the error rather than construct it.
@@ -295,36 +295,36 @@
       x(this, "kind", "WSError");
     }
   };
-  const wt$1 = (e) => e.type, zt$1 = (e) => e.type === ne$1.Expressive ? "v4" : e.type === ne$1.Clip ? "v3-pro" : e.type === ne$1.Image ? "image" : "v2", Ue$1 = (e) => e === ne$1.Expressive || e === ne$1.Image, Pe$1 = (e) => [L$1.TextOnly, L$1.Playground, L$1.Maintenance].includes(e), te$1 = (e) => e && [L$1.DirectPlayback, L$1.Off].includes(e), Ke$1 = /\[!\[([^\[\]]*)\]\(([^)\s]+)\)\]\(([^)\s]+)\)/g, qe$1 = /!\[([^\[\]]*)\]\(([^)\s]+)\)/g, Ft$1 = [".mp4", ".webm", ".mkv", ".mov", ".m4v", ".ogv"];
-  function Vt$1(e) {
+  const vt$1 = (e) => e.type, Jt$1 = (e) => e.type === oe$1.Expressive ? "v4" : e.type === oe$1.Clip ? "v3-pro" : e.type === oe$1.Image ? "image" : "v2", Re$2 = (e) => e === oe$1.Expressive || e === oe$1.Image, xe$1 = (e) => [L$1.TextOnly, L$1.Playground, L$1.Maintenance].includes(e), se$1 = (e) => e && [L$1.DirectPlayback, L$1.Off].includes(e), Ge$1 = /\[!\[([^\[\]]*)\]\(([^)\s]+)\)\]\(([^)\s]+)\)/g, Xe = /!\[([^\[\]]*)\]\(([^)\s]+)\)/g, Wt$1 = [".mp4", ".webm", ".mkv", ".mov", ".m4v", ".ogv"];
+  function Ht$1(e) {
     const t = e.split("?")[0].split("#")[0].toLowerCase();
-    return Ft$1.some((r) => t.endsWith(r));
+    return Wt$1.some((r) => t.endsWith(r));
   }
-  const Ge$1 = new RegExp("(?<!!)\\[([^\\[\\]]+)\\]\\(([^)\\s]+)\\)", "g"), Xe = /<a\s+href="([^"]*)"[^>]*?>([^<]*)<\/a>/gi;
-  function yt$1(e) {
+  const Ye$1 = new RegExp("(?<!!)\\[([^\\[\\]]+)\\]\\(([^)\\s]+)\\)", "g"), Qe$1 = /<a\s+href="([^"]*)"[^>]*?>([^<]*)<\/a>/gi;
+  function St$1(e) {
     if (e.length === 0)
       return [];
     const t = [];
     let r;
-    for (Ke$1.lastIndex = 0; (r = Ke$1.exec(e)) !== null; )
+    for (Ge$1.lastIndex = 0; (r = Ge$1.exec(e)) !== null; )
       t.push({
         index: r.index,
         length: r[0].length,
         part: { type: "video", src: r[3], alt: r[1], thumbnail: r[2] }
       });
-    for (qe$1.lastIndex = 0; (r = qe$1.exec(e)) !== null; )
+    for (Xe.lastIndex = 0; (r = Xe.exec(e)) !== null; )
       if (!t.some((i) => r.index >= i.index && r.index < i.index + i.length)) {
         const i = r[2], u = r[1];
         let n;
-        Vt$1(i) ? n = { type: "video", src: i, alt: u } : (n = { type: "image", src: i, alt: u }, i.toLowerCase().endsWith(".gif") && (n.mimeType = "image/gif")), t.push({ index: r.index, length: r[0].length, part: n });
+        Ht$1(i) ? n = { type: "video", src: i, alt: u } : (n = { type: "image", src: i, alt: u }, i.toLowerCase().endsWith(".gif") && (n.mimeType = "image/gif")), t.push({ index: r.index, length: r[0].length, part: n });
       }
-    for (Ge$1.lastIndex = 0; (r = Ge$1.exec(e)) !== null; )
+    for (Ye$1.lastIndex = 0; (r = Ye$1.exec(e)) !== null; )
       t.some((i) => r.index >= i.index && r.index < i.index + i.length) || t.push({
         index: r.index,
         length: r[0].length,
         part: { type: "link", href: r[2], label: r[1] }
       });
-    for (Xe.lastIndex = 0; (r = Xe.exec(e)) !== null; )
+    for (Qe$1.lastIndex = 0; (r = Qe$1.exec(e)) !== null; )
       t.some((i) => r.index >= i.index && r.index < i.index + i.length) || t.push({
         index: r.index,
         length: r[0].length,
@@ -339,11 +339,11 @@
       s.index > o && a.push({ type: "text", text: e.slice(o, s.index) }), a.push(s.part), o = s.index + s.length;
     return o < e.length && a.push({ type: "text", text: e.slice(o) }), a;
   }
-  let Ye$1 = "", be$2 = [];
-  function pe$1(e) {
-    return e === Ye$1 || (Ye$1 = e, be$2 = yt$1(e)), be$2;
+  let Ze$1 = "", Le$1 = [];
+  function ye$1(e) {
+    return e === Ze$1 || (Ze$1 = e, Le$1 = St$1(e)), Le$1;
   }
-  function Ut$1(e, t) {
+  function Kt$1(e, t) {
     let r;
     return {
       promise: new Promise((o, s) => {
@@ -352,7 +352,7 @@
       clear: () => clearTimeout(r)
     };
   }
-  async function Oe$1(e, t) {
+  async function Fe$1(e, t) {
     const r = {
       limit: (t == null ? void 0 : t.limit) ?? 3,
       delayMs: (t == null ? void 0 : t.delayMs) ?? 0,
@@ -367,52 +367,52 @@
       try {
         if (!r.timeout)
           return await e();
-        const { promise: s, clear: i } = Ut$1(r.timeout, r.timeoutErrorMessage), u = e().finally(i);
+        const { promise: s, clear: i } = Kt$1(r.timeout, r.timeoutErrorMessage), u = e().finally(i);
         return await Promise.race([u, s]);
       } catch (s) {
         if (a = s, !r.shouldRetryFn(s) || o >= r.limit)
           throw s;
-        await mt$1(r.delayMs), await r.onRetry(s);
+        await ht$1(r.delayMs), await r.onRetry(s);
       }
     throw a;
   }
-  let Qe$1 = class Qe {
+  let et$1 = class et {
     constructor(t) {
       x(this, "status", 429);
       this.response = t;
     }
   };
-  const Jt$1 = (e) => Oe$1(e, {
+  const qt$1 = (e) => Fe$1(e, {
     limit: 3,
     delayMs: 1e3,
     timeout: 0,
     shouldRetryFn: (t) => t.status === 429
   });
-  function vt$1(e, t = ke$1, r, a) {
+  function Ct$1(e, t = _e$1, r, a) {
     const o = async (s, i) => {
       const { skipErrorHandler: u, ...n } = i || {}, d = n.method ?? "GET", h = performance.now();
       let f;
       try {
-        f = await Jt$1(async () => {
+        f = await qt$1(async () => {
           const g = await fetch(t + (s != null && s.startsWith("/") ? s : `/${s}`), {
             ...n,
             headers: {
               ...n.headers,
-              Authorization: ht$1(e, a),
+              Authorization: wt$1(e, a),
               "Content-Type": "application/json"
             }
           });
           if (g.status === 429)
-            throw new Qe$1(g);
+            throw new et$1(g);
           return g;
         });
       } catch (g) {
-        if (g instanceof Qe$1)
+        if (g instanceof et$1)
           f = g.response;
         else {
           if ((g == null ? void 0 : g.name) === "AbortError")
             throw g;
-          const p = new Nt$1(g, {
+          const p = new Vt$1(g, {
             endpoint: s,
             method: d,
             durationMs: Math.round(performance.now() - h),
@@ -423,7 +423,7 @@
         }
       }
       if (!f.ok) {
-        const g = await f.text().catch(() => `Failed to fetch with status ${f.status}`), l = new Ne$1(f.status, g, { endpoint: s, method: d });
+        const g = await f.text().catch(() => `Failed to fetch with status ${f.status}`), l = new Oe$1(f.status, g, { endpoint: s, method: d });
         throw u || r == null || r(l, { endpoint: s, method: d }), l;
       }
       return f.json();
@@ -443,8 +443,8 @@
       }
     };
   }
-  function Ht$1(e, t = ke$1, r, a) {
-    const o = vt$1(e, `${t}/agents`, r, a);
+  function Gt$1(e, t = _e$1, r, a) {
+    const o = Ct$1(e, `${t}/agents`, r, a);
     return {
       getRuntimeById(s, i) {
         return o.get(`/${s}/runtime`, i);
@@ -472,7 +472,7 @@
       }
     };
   }
-  function Wt$1(e) {
+  function Xt$1(e) {
     var o, s;
     const t = () => /Mobi|Android/i.test(navigator.userAgent) ? "Mobile" : "Desktop", r = () => {
       const i = navigator.platform;
@@ -483,43 +483,43 @@
       isMobile: `${t() == "Mobile"}`,
       browser: navigator.userAgent,
       origin: window.location.origin,
-      agentType: wt$1(a),
+      agentType: vt$1(a),
       agentVoice: {
         language: (s = (o = e.avatar) == null ? void 0 : o.voice) == null ? void 0 : s.language
       }
     };
   }
-  function Kt$1(e) {
+  function Yt$1(e) {
     var t;
     return {
-      agentType: wt$1(e.avatar),
-      presenterType: zt$1(e.avatar),
+      agentType: vt$1(e.avatar),
+      presenterType: Jt$1(e.avatar),
       owner_id: e.owner_id ?? "",
       starterQuestionsCount: (t = e.starter_message) == null ? void 0 : t.length,
       agentId: e.id,
       agentName: e.name
     };
   }
-  const qt$1 = (e) => {
+  const Qt$1 = (e) => {
     try {
       return String((e == null ? void 0 : e.message) ?? e ?? "").slice(0, 256);
     } catch {
       return "Unknown error";
     }
-  }, Gt$1 = (e) => e.reduce((t, r) => t + r, 0), Ze$1 = (e) => Gt$1(e) / e.length, et$1 = (e) => Math.min(...e), tt$1 = (e) => Math.max(...e), De$1 = (e, t = 0) => {
+  }, Zt$1 = (e) => e.reduce((t, r) => t + r, 0), tt$1 = (e) => Zt$1(e) / e.length, nt$1 = (e) => Math.min(...e), rt$1 = (e) => Math.max(...e), De$1 = (e, t = 0) => {
     const r = 10 ** t;
     return Math.round(e * r) / r;
-  }, Xt$1 = (e, t) => {
+  }, en$1 = (e, t) => {
     const r = [...e].sort((a, o) => a - o);
     return r[Math.min(r.length - 1, Math.floor(t * (r.length - 1)))];
-  }, Yt$1 = (e) => Xt$1(e, 0.5), Qt$1 = (e, t) => {
+  }, tn$1 = (e) => en$1(e, 0.5), nn$1 = (e, t) => {
     try {
       return e();
     } catch {
       return t;
     }
   };
-  function nt$1(e, t, r) {
+  function at$1(e, t, r) {
     var u, n;
     const { event: a, ...o } = e, { language: s } = ((u = t == null ? void 0 : t.avatar) == null ? void 0 : u.voice) || {};
     return {
@@ -528,16 +528,16 @@
       ...r
     };
   }
-  function rt$1(e) {
+  function it$1(e) {
     "requestIdleCallback" in window ? requestIdleCallback(e, { timeout: 2e3 }) : setTimeout(e, 0);
   }
-  function xe$1(e) {
-    return e instanceof q$1 ? e.toJson() : { kind: "UnknownError", message: qt$1(e) || "UnknownError" };
+  function je$1(e) {
+    return e instanceof X$1 ? e.toJson() : { kind: "UnknownError", message: Qt$1(e) || "UnknownError" };
   }
-  const Zt$1 = "3.0.3", en$1 = "https://api-js.mixpanel.com/track/?verbose=1&ip=1", St$1 = 50, Q$1 = [];
-  let Le$1 = false;
-  async function Ct$1(e) {
-    const t = await fetch(en$1, {
+  const rn$1 = "3.0.10", an$1 = "https://api-js.mixpanel.com/track/?verbose=1&ip=1", Mt$1 = 50, te$2 = [];
+  let $e$1 = false;
+  async function Dt$1(e) {
+    const t = await fetch(an$1, {
       method: "POST",
       headers: { "Content-Type": "application/x-www-form-urlencoded" },
       body: new URLSearchParams({ data: JSON.stringify(e) })
@@ -545,35 +545,35 @@
     if (!t.ok)
       throw new Error(`Mixpanel responded with ${t.status}`);
   }
-  function tn$1(e) {
-    Q$1.push(e), Q$1.splice(St$1);
+  function sn$1(e) {
+    te$2.push(e), te$2.splice(Mt$1);
   }
-  function ze$1() {
-    if (Le$1 || !Q$1.length)
+  function Ve$1() {
+    if ($e$1 || !te$2.length)
       return;
-    Le$1 = true;
-    const e = Q$1.splice(0, Q$1.length);
-    Ct$1(e).catch(() => {
-      Q$1.unshift(...e), Q$1.splice(St$1);
+    $e$1 = true;
+    const e = te$2.splice(0, te$2.length);
+    Dt$1(e).catch(() => {
+      te$2.unshift(...e), te$2.splice(Mt$1);
     }).finally(() => {
-      Le$1 = false;
+      $e$1 = false;
     });
   }
-  typeof window < "u" && typeof window.addEventListener == "function" && (window.addEventListener("online", ze$1), typeof document < "u" && document.addEventListener("visibilitychange", () => {
-    document.visibilityState === "visible" && ze$1();
+  typeof window < "u" && typeof window.addEventListener == "function" && (window.addEventListener("online", Ve$1), typeof document < "u" && document.addEventListener("visibilitychange", () => {
+    document.visibilityState === "visible" && Ve$1();
   }));
-  function nn$1(e) {
+  function on$1(e) {
     const t = window != null && window.hasOwnProperty("DID_AGENTS_API") ? "agents-ui" : "agents-sdk", r = {};
     return {
       token: e.token || "testKey",
-      distinct_id: $e$1(e.externalId),
+      distinct_id: ze$1(e.externalId),
       agentId: e.agentId,
       additionalProperties: {
-        id: $e$1(e.externalId),
+        id: ze$1(e.externalId),
         ...e.mixpanelAdditionalProperties || {}
       },
       isEnabled: e.isEnabled ?? true,
-      getRandom: Z$1,
+      getRandom: ne$1,
       enrich(a) {
         this.additionalProperties = { ...this.additionalProperties, ...a };
       },
@@ -588,7 +588,7 @@
             agentId: this.agentId,
             source: t,
             emittedBy: "agents-sdk",
-            sdkVersion: Zt$1,
+            sdkVersion: rn$1,
             token: this.token,
             time: n,
             $insert_id: this.getRandom(),
@@ -598,7 +598,7 @@
             "User Agent": navigator.userAgent
           }
         };
-        return ze$1(), Ct$1([d]).catch(() => tn$1(d)), Promise.resolve();
+        return Ve$1(), Dt$1([d]).catch(() => sn$1(d)), Promise.resolve();
       },
       linkTrack(a, o, s, i) {
         r[a] || (r[a] = { events: {}, resolvedDependencies: [] }), i.includes(s) || i.push(s);
@@ -616,7 +616,7 @@
       }
     };
   }
-  function Je$1() {
+  function We$1() {
     let e = 0;
     return {
       reset: () => e = 0,
@@ -624,25 +624,25 @@
       get: (t = false) => t ? Date.now() - e : e
     };
   }
-  const K$1 = Je$1(), Fe$1 = Je$1(), at$1 = Je$1();
-  function Mt$1(e) {
-    return e === L$1.Playground ? { headers: { [bt$1]: "true" } } : {};
+  const G$1 = We$1(), Ue$1 = We$1(), st$1 = We$1();
+  function Et$1(e) {
+    return e === L$1.Playground ? { headers: { [Lt$1]: "true" } } : {};
   }
-  async function Dt$1(e, t, r, a, o = false, s) {
-    return s ? { chat: s, chatMode: a } : (te$1(a) || (s = await t.newChat(e.id, { persist: o }, Mt$1(a)), r.track("agent-chat", {
+  async function It$1(e, t, r, a, o = false, s) {
+    return s ? { chat: s, chatMode: a } : (se$1(a) || (s = await t.newChat(e.id, { persist: o }, Et$1(a)), r.track("agent-chat", {
       event: "created",
       chatId: s.id,
       mode: a
     })), { chat: s, chatMode: (s == null ? void 0 : s.chat_mode) ?? a });
   }
-  function rn$1(e) {
+  function cn$1(e) {
     return !e || e.length === 0 ? [] : e.map(
-      (t) => Array.isArray(t.parts) && t.parts.length > 0 ? t : { ...t, parts: yt$1(typeof t.content == "string" ? t.content : "") }
+      (t) => Array.isArray(t.parts) && t.parts.length > 0 ? t : { ...t, parts: St$1(typeof t.content == "string" ? t.content : "") }
     );
   }
-  function an$1(e) {
+  function dn$1(e) {
     return new Promise((t, r) => {
-      const { callbacks: a, host: o, auth: s, externalId: i } = e, { onMessage: u = null, onOpen: n = null, onClose: d = null, onError: h = null } = a || {}, f = new WebSocket(`${o}?authorization=${encodeURIComponent(ht$1(s, i))}`);
+      const { callbacks: a, host: o, auth: s, externalId: i } = e, { onMessage: u = null, onOpen: n = null, onClose: d = null, onError: h = null } = a || {}, f = new WebSocket(`${o}?authorization=${encodeURIComponent(wt$1(s, i))}`);
       f.onmessage = u, f.onclose = d, f.onerror = (g) => {
         console.error(g), h == null || h("Websocket failed to connect", g), r(g);
       }, f.onopen = (g) => {
@@ -650,28 +650,28 @@
       };
     });
   }
-  async function sn$1(e) {
+  async function un$1(e) {
     const { retries: t = 1 } = e;
     let r = null;
     for (let a = 0; (r == null ? void 0 : r.readyState) !== WebSocket.OPEN; a++)
       try {
-        r = await an$1(e);
+        r = await dn$1(e);
       } catch (o) {
         if (a === t)
           throw o;
-        await mt$1(a * 500);
+        await ht$1(a * 500);
       }
     return r;
   }
-  async function on$1(e, t, r, a) {
-    const o = r != null && r.onMessage ? [r.onMessage] : [], s = await sn$1({
+  async function ln$2(e, t, r, a) {
+    const o = r != null && r.onMessage ? [r.onMessage] : [], s = await un$1({
       auth: e,
       host: t,
       externalId: a,
       callbacks: {
         onError: (i) => {
           var u;
-          return (u = r.onError) == null ? void 0 : u.call(r, new Ot$1(i));
+          return (u = r.onError) == null ? void 0 : u.call(r, new Ut$1(i));
         },
         onMessage(i) {
           const u = JSON.parse(i.data);
@@ -685,21 +685,21 @@
       subscribeToEvents: (i) => o.push(i)
     };
   }
-  const cn$1 = {
-    manual: he$1.Ok,
-    inactivity: he$1.Inactivity,
-    peer_disconnected: he$1.NetworkIssue,
-    shutdown: he$1.UnknownError
+  const fn$2 = {
+    manual: we$2.Ok,
+    inactivity: we$2.Inactivity,
+    peer_disconnected: we$2.NetworkIssue,
+    shutdown: we$2.UnknownError
   };
-  function dn$2(e) {
-    return cn$1[e.close_reason] ?? e.close_reason;
+  function mn$2(e) {
+    return fn$2[e.close_reason] ?? e.close_reason;
   }
-  const un$2 = [
-    k.StreamVideoDone,
-    k.StreamVideoError,
-    k.StreamVideoRejected
-  ], it$1 = [k.StreamFailed, k.StreamVideoError, k.StreamVideoRejected];
-  function st$1(e) {
+  const gn$2 = [
+    T.StreamVideoDone,
+    T.StreamVideoError,
+    T.StreamVideoRejected
+  ], ot$1 = [T.StreamFailed, T.StreamVideoError, T.StreamVideoRejected];
+  function ct$1(e) {
     if (e.answer !== void 0)
       return e.answer;
     let t = 0, r = "";
@@ -707,22 +707,22 @@
       r += e[t++];
     return r;
   }
-  function ln$2(e, t, r) {
+  function hn$2(e, t, r) {
     if (!e.content)
       return;
     const a = {
       id: e.id || `user-${Date.now()}`,
       role: e.role,
       content: e.content,
-      parts: pe$1(e.content),
+      parts: ye$1(e.content),
       createdAt: e.created_at || (/* @__PURE__ */ new Date()).toISOString(),
       transcribed: true
     };
     t.messages.push(a), r == null || r([...t.messages], "user");
   }
-  function fn$2(e, t, r, a, o, s, i) {
+  function pn$2(e, t, r, a, o, s, i) {
     if (e === F.Transcribe && t.content) {
-      ln$2(t, a, o);
+      hn$2(t, a, o);
       return;
     }
     if (!(e === F.Partial || e === F.Answer))
@@ -751,13 +751,13 @@
     if (e === F.Partial)
       r[g] = f;
     else {
-      const p = st$1(r);
+      const p = ct$1(r);
       !!(f && f.length < p.length) && (h.interrupted = true), r.answer = f;
     }
-    const l = st$1(r);
-    (h.content !== l || e === F.Answer) && (h.content = l, h.parts = pe$1(l), o == null || o([...a.messages], e));
+    const l = ct$1(r);
+    (h.content !== l || e === F.Answer) && (h.content = l, h.parts = ye$1(l), o == null || o([...a.messages], e));
   }
-  function mn$2(e, t, r, a, o) {
+  function wn$1(e, t, r, a, o) {
     const s = {}, i = () => {
       for (const d of Object.keys(s))
         delete s[d];
@@ -772,8 +772,8 @@
       onMessage: (d, h) => {
         var f, g, l;
         if ("content" in h) {
-          const p = d === k.ChatAnswer ? F.Answer : d === k.ChatAudioTranscribed ? F.Transcribe : d;
-          fn$2(
+          const p = d === T.ChatAnswer ? F.Answer : d === T.ChatAudioTranscribed ? F.Transcribe : d;
+          pn$2(
             p,
             h,
             s,
@@ -787,30 +787,30 @@
             mode: t.chatMode
           });
         } else {
-          const p = k;
+          const p = T;
           if (d = d, d === p.StreamVideoCreated) {
-            const D = nt$1(h, a, { mode: t.chatMode });
-            if (e.linkTrack("agent-video", D, p.StreamVideoCreated, ["start"]), h.sentiment) {
+            const E = at$1(h, a, { mode: t.chatMode });
+            if (e.linkTrack("agent-video", E, p.StreamVideoCreated, ["start"]), h.sentiment) {
               const S = t.messages[t.messages.length - 1];
               if ((S == null ? void 0 : S.role) === "assistant") {
-                const P = { ...S, sentiment: h.sentiment };
-                t.messages[t.messages.length - 1] = P, n == null || n([...t.messages], u ?? "answer");
+                const A = { ...S, sentiment: h.sentiment };
+                t.messages[t.messages.length - 1] = A, n == null || n([...t.messages], u ?? "answer");
               }
             }
           }
-          if (un$2.includes(d)) {
-            const D = d.split("/")[1], S = nt$1(h, a, { mode: t.chatMode });
-            it$1.includes(d) ? e.track("agent-video", { ...S, event: D }) : e.linkTrack("agent-video", { ...S, event: D }, d, ["done"]);
+          if (gn$2.includes(d)) {
+            const E = d.split("/")[1], S = at$1(h, a, { mode: t.chatMode });
+            ot$1.includes(d) ? e.track("agent-video", { ...S, event: E }) : e.linkTrack("agent-video", { ...S, event: E }, d, ["done"]);
           }
-          it$1.includes(d) && ((l = (g = r.callbacks).onError) == null || l.call(g, new pt$1(`Stream failed with event ${d}`), {
+          ot$1.includes(d) && ((l = (g = r.callbacks).onError) == null || l.call(g, new yt$1(`Stream failed with event ${d}`), {
             streamId: (f = t.streamingManager) == null ? void 0 : f.streamId
-          })), h.event === p.StreamDone && o(dn$2(h));
+          })), h.event === p.StreamDone && o(mn$2(h));
         }
       }
     };
   }
-  function gn$2(e, t, r, a) {
-    const o = vt$1(e, `${t}/agents/${r}`, a);
+  function yn$2(e, t, r, a) {
+    const o = Ct$1(e, `${t}/agents/${r}`, a);
     return {
       createStream(s, i) {
         return o.post("/streams", s, { signal: i });
@@ -852,23 +852,23 @@
       }
     };
   }
-  const hn$2 = (e, t) => (r, a) => e && console.log(`[${t}] ${r}`, a ?? ""), pn$2 = 45;
-  function wn$1(e) {
+  const vn$2 = (e, t) => (r, a) => e && console.log(`[${t}] ${r}`, a ?? ""), Sn$2 = 45;
+  function Cn$2(e) {
     const t = e.map((n) => n.av).filter((n) => !!n && n.audioPlayout > 0 && n.videoPlayout > 0);
     if (t.length < 2)
       return null;
     const r = t[0].localTs, a = t[t.length - 1].localTs - r, o = t.map((n) => n.audioPlayout - n.videoPlayout), s = o.filter(
-      (n) => n > pn$2 || n < -100
+      (n) => n > Sn$2 || n < -100
     ), i = t.filter((n) => n.localTs - r >= Math.min(5e3, a / 2)), u = (i.length ? i : t).map((n) => n.audioPlayout - n.videoPlayout);
     return {
       sampleCount: t.length,
       durationMs: De$1(a),
       desyncDurationMs: De$1(a * (s.length / o.length)),
       maxOffsetMs: De$1(o.reduce((n, d) => Math.abs(d) > Math.abs(n) ? d : n)),
-      residualOffsetMs: De$1(Yt$1(u))
+      residualOffsetMs: De$1(tn$1(u))
     };
   }
-  function yn$2(e, t, r) {
+  function Mn$1(e, t, r) {
     const a = (t.timestamp - e.timestamp) / 1e3;
     return {
       duration: a,
@@ -888,7 +888,7 @@
       lowFpsCount: r
     };
   }
-  function vn$2(e) {
+  function Dn$1(e) {
     return e.filter(
       (t) => t.freezeCount > 0 || t.framesPerSecond < 21 || t.framesDropped > 0 || t.packetsLost > 0
     ).map((t) => {
@@ -899,7 +899,7 @@
       };
     });
   }
-  function Sn$2(e) {
+  function En$2(e) {
     var n;
     let t = "", r = 0, a = null, o = null;
     const s = /* @__PURE__ */ new Map();
@@ -940,7 +940,7 @@
       localTs: i.timestamp
     }), u;
   }
-  function ot$1(e, t, r) {
+  function dt$1(e, t, r) {
     if (e.length === 0)
       return null;
     const a = e.map((n, d) => d === 0 ? r ? {
@@ -994,48 +994,48 @@
       framesPerSecond: n.framesPerSecond,
       freezeCount: n.freezeCount - e[d - 1].freezeCount,
       freezeDuration: n.freezeDuration - e[d - 1].freezeDuration
-    }), o = vn$2(a), s = o.reduce((n, d) => n + (d.causes.includes("low fps") ? 1 : 0), 0), i = a.filter((n) => !!n.avgJitterDelayInInterval).map((n) => n.avgJitterDelayInInterval), u = a.filter((n) => !!n.rtt).map((n) => n.rtt);
+    }), o = Dn$1(a), s = o.reduce((n, d) => n + (d.causes.includes("low fps") ? 1 : 0), 0), i = a.filter((n) => !!n.avgJitterDelayInInterval).map((n) => n.avgJitterDelayInInterval), u = a.filter((n) => !!n.rtt).map((n) => n.rtt);
     return {
       webRTCStats: {
         anomalies: o,
-        avSync: Qt$1(() => wn$1(e), null),
-        minRtt: et$1(u),
-        avgRtt: Ze$1(u),
-        maxRtt: tt$1(u),
-        aggregateReport: yn$2(e[0], e[e.length - 1], s),
-        minJitterDelayInInterval: et$1(i),
-        maxJitterDelayInInterval: tt$1(i),
-        avgJitterDelayInInterval: Ze$1(i)
+        avSync: nn$1(() => Cn$2(e), null),
+        minRtt: nt$1(u),
+        avgRtt: tt$1(u),
+        maxRtt: rt$1(u),
+        aggregateReport: Mn$1(e[0], e[e.length - 1], s),
+        minJitterDelayInInterval: nt$1(i),
+        maxJitterDelayInInterval: rt$1(i),
+        avgJitterDelayInInterval: tt$1(i)
       },
       codec: e[0].codec,
       resolution: `${e[0].frameWidth}x${e[0].frameHeight}`
     };
   }
-  function It$1(e, t) {
+  function Rt$1(e, t) {
     for (const r of e.values())
       if ((r == null ? void 0 : r.type) === "inbound-rtp" && r.kind === t)
         return r;
     return null;
   }
-  const me = 10;
-  function Wn$1(e, t) {
+  const he$1 = 10;
+  function Xn$1(e, t) {
     let r = false, a = false, o = null, s = 0, i = 0, u = {};
     async function n() {
       if (r) {
         try {
           const d = await e();
           if (!d) {
-            o = setTimeout(n, me);
+            o = setTimeout(n, he$1);
             return;
           }
-          const h = It$1(d, "audio");
+          const h = Rt$1(d, "audio");
           if (!h) {
-            o = setTimeout(n, me);
+            o = setTimeout(n, he$1);
             return;
           }
           const f = h.totalAudioEnergy ?? 0, g = h.totalSamplesReceived ?? 0;
           if (!a) {
-            s = f, i = g, a = !0, o = setTimeout(n, me);
+            s = f, i = g, a = !0, o = setTimeout(n, he$1);
             return;
           }
           const l = f - s, p = g - i;
@@ -1045,23 +1045,23 @@
           }
         } catch {
         }
-        r && (o = setTimeout(n, me));
+        r && (o = setTimeout(n, he$1));
       }
     }
     return {
       arm(d = {}) {
-        u = d, r = true, a = false, performance.now(), o !== null && clearTimeout(o), o = setTimeout(n, me);
+        u = d, r = true, a = false, performance.now(), o !== null && clearTimeout(o), o = setTimeout(n, he$1);
       },
       destroy() {
         r = false, o !== null && (clearTimeout(o), o = null);
       }
     };
   }
-  const Ie$1 = 100, Cn$2 = Math.max(Math.ceil(400 / Ie$1), 1), Mn$1 = 0.25, Dn$1 = 0.28;
-  function In$1() {
+  const Ee$2 = 100, In$1 = Math.max(Math.ceil(400 / Ee$2), 1), Rn$1 = 0.25, Tn$2 = 0.28;
+  function _n$1() {
     let e = 0, t, r, a = 0;
     return (o) => {
-      const s = It$1(o, "video");
+      const s = Rt$1(o, "video");
       if (!s)
         return { isReceiving: false, avgJitterDelayInInterval: a };
       const i = s.jitterBufferDelay, u = s.jitterBufferEmittedCount;
@@ -1074,38 +1074,38 @@
       return e = n, { isReceiving: d, avgJitterDelayInInterval: a, freezeCount: s.freezeCount };
     };
   }
-  function Rn$1(e, t, r, a, o) {
-    let s = null, i = [], u, n = 0, d = false, h = ge$1.Unknown, f = ge$1.Unknown, g = 0, l = 0;
-    const p = In$1();
-    async function D() {
+  function kn$1(e, t, r, a, o) {
+    let s = null, i = [], u, n = 0, d = false, h = pe$1.Unknown, f = pe$1.Unknown, g = 0, l = 0;
+    const p = _n$1();
+    async function E() {
       const S = await e();
       if (!S)
         return;
-      const { isReceiving: P, avgJitterDelayInInterval: U, freezeCount: j } = p(S), re = Sn$2(S);
-      if (P)
-        n = 0, g = j - l, f = U < Mn$1 ? ge$1.Strong : U > Dn$1 && g > 1 ? ge$1.Weak : h, f !== h && (o == null || o(f), h = f, l += g, g = 0), d || (a == null || a(C$1.Start), u = i[i.length - 1], i = [], d = true), i.push(re);
-      else if (d && (n++, n >= Cn$2)) {
-        const ae = ot$1(i, Ie$1, u);
-        a == null || a(C$1.Stop, ae ?? void 0), t() || r(), l = j, d = false;
+      const { isReceiving: A, avgJitterDelayInInterval: U, freezeCount: j } = p(S), ce = En$2(S);
+      if (A)
+        n = 0, g = j - l, f = U < Rn$1 ? pe$1.Strong : U > Tn$2 && g > 1 ? pe$1.Weak : h, f !== h && (o == null || o(f), h = f, l += g, g = 0), d || (a == null || a(M.Start), u = i[i.length - 1], i = [], d = true), i.push(ce);
+      else if (d && (n++, n >= In$1)) {
+        const de = dt$1(i, Ee$2, u);
+        a == null || a(M.Stop, de ?? void 0), t() || r(), l = j, d = false;
       }
     }
     return {
       start: () => {
-        s || (s = setInterval(D, Ie$1));
+        s || (s = setInterval(E, Ee$2));
       },
       stop: () => {
         s && (clearInterval(s), s = null);
       },
-      getReport: () => ot$1(i, Ie$1, u)
+      getReport: () => dt$1(i, Ee$2, u)
     };
   }
-  const En$1 = () => {
+  const An$1 = () => {
     const e = globalThis, t = e.RTCPeerConnection || e.webkitRTCPeerConnection || e.mozRTCPeerConnection;
     if (!t)
       throw new Error("RTCPeerConnection is not available in this environment");
     return t.bind(e);
   };
-  function ct$1(e) {
+  function ut$1(e) {
     switch (e) {
       case "connected":
         return R$1.Connected;
@@ -1125,7 +1125,7 @@
         return R$1.New;
     }
   }
-  const kn$1 = (e) => (t) => {
+  const Pn = (e) => (t) => {
     const [r, a = ""] = t.split(/:(.+)/);
     try {
       const o = JSON.parse(a);
@@ -1134,16 +1134,16 @@
       return e("Failed to parse data channel message, returning data as string", { subject: r, rawData: a, error: o }), { subject: r, data: a };
     }
   };
-  function Tn$1({
+  function bn$2({
     statsSignal: e,
     dataChannelSignal: t,
     onVideoStateChange: r,
     report: a,
     log: o
   }) {
-    e === C$1.Start && t === C$1.Start ? (o("CALLBACK: onVideoStateChange(Start)"), r == null || r(C$1.Start)) : e === C$1.Stop && t === C$1.Stop && (o("CALLBACK: onVideoStateChange(Stop)"), r == null || r(C$1.Stop, a));
+    e === M.Start && t === M.Start ? (o("CALLBACK: onVideoStateChange(Start)"), r == null || r(M.Start)) : e === M.Stop && t === M.Stop && (o("CALLBACK: onVideoStateChange(Stop)"), r == null || r(M.Stop, a));
   }
-  function _n$1({
+  function xn$1({
     statsSignal: e,
     dataChannelSignal: t,
     onVideoStateChange: r,
@@ -1151,9 +1151,9 @@
     report: o,
     log: s
   }) {
-    e === C$1.Start ? (s("CALLBACK: onVideoStateChange(Start)"), r == null || r(C$1.Start)) : e === C$1.Stop && (s("CALLBACK: onVideoStateChange(Stop)"), r == null || r(C$1.Stop, o)), t === C$1.Start ? a == null || a(we$2.Talking) : t === C$1.Stop && (a == null || a(we$2.Idle));
+    e === M.Start ? (s("CALLBACK: onVideoStateChange(Start)"), r == null || r(M.Start)) : e === M.Stop && (s("CALLBACK: onVideoStateChange(Stop)"), r == null || r(M.Stop, o)), t === M.Start ? a == null || a(ve$1.Talking) : t === M.Stop && (a == null || a(ve$1.Idle));
   }
-  function dt$1({
+  function lt$1({
     statsSignal: e,
     dataChannelSignal: t,
     onVideoStateChange: r,
@@ -1162,7 +1162,7 @@
     report: s,
     log: i
   }) {
-    o === H$1.Legacy ? Tn$1({ statsSignal: e, dataChannelSignal: t, onVideoStateChange: r, report: s, log: i }) : o === H$1.Fluent && _n$1({
+    o === W$1.Legacy ? bn$2({ statsSignal: e, dataChannelSignal: t, onVideoStateChange: r, report: s, log: i }) : o === W$1.Fluent && xn$1({
       statsSignal: e,
       dataChannelSignal: t,
       onVideoStateChange: r,
@@ -1171,47 +1171,47 @@
       log: i
     });
   }
-  async function An$2(e, t, { debug: r = false, callbacks: a, auth: o, baseURL: s = ke$1, analytics: i }, u) {
-    var fe;
-    const n = hn$2(r, "WebRTCStreamingManager"), d = kn$1(n);
-    let h = false, f = false, g = C$1.Stop, l = C$1.Stop;
-    const { startConnection: p, sendStreamRequest: D, close: S, createStream: P, addIceCandidate: U } = gn$2(
+  async function Ln$1(e, t, { debug: r = false, callbacks: a, auth: o, baseURL: s = _e$1, analytics: i }, u) {
+    var ge;
+    const n = vn$2(r, "WebRTCStreamingManager"), d = Pn(n);
+    let h = false, f = false, g = M.Stop, l = M.Stop;
+    const { startConnection: p, sendStreamRequest: E, close: S, createStream: A, addIceCandidate: U } = yn$2(
       o,
       s,
       e,
       a.onError
     ), {
       id: j,
-      offer: re,
-      ice_servers: ae,
-      session_id: O,
-      fluent: ee,
-      interrupt_enabled: ye
-    } = await P(t, u);
-    if (!O)
+      offer: ce,
+      ice_servers: de,
+      session_id: z,
+      fluent: re,
+      interrupt_enabled: ae
+    } = await A(t, u);
+    if (!z)
       throw new Error("Could not create session_id");
-    (fe = a.onStreamCreated) == null || fe.call(a, { streamId: j, sessionId: O, agentId: e });
-    const ie = (y) => {
+    (ge = a.onStreamCreated) == null || ge.call(a, { streamId: j, sessionId: z, agentId: e });
+    const ue = (y) => {
       var v;
       return (v = a.onError) == null ? void 0 : v.call(a, y, { streamId: j });
-    }, T = new (En$1())({ iceServers: ae }), G = T.createDataChannel("JanusDataChannel"), B = ee ? H$1.Fluent : H$1.Legacy;
+    }, _ = new (An$1())({ iceServers: de }), Y = _.createDataChannel("JanusDataChannel"), H = re ? W$1.Fluent : W$1.Legacy;
     i.enrich({
-      "stream-type": B
+      "stream-type": H
     });
-    const X = t.stream_warmup && !ee, ve = () => h, se = () => {
+    const V = t.stream_warmup && !re, Q = () => h, le = () => {
       var y;
       h = true, f && (n("CALLBACK: onConnectionStateChange(Connected)"), (y = a.onConnectionStateChange) == null || y.call(a, R$1.Connected));
-    }, Y = Rn$1(
-      () => T.getStats(),
-      ve,
-      se,
-      (y, v) => dt$1({
+    }, ie = kn$1(
+      () => _.getStats(),
+      Q,
+      le,
+      (y, v) => lt$1({
         statsSignal: l = y,
-        dataChannelSignal: B === H$1.Legacy ? g : void 0,
+        dataChannelSignal: H === W$1.Legacy ? g : void 0,
         onVideoStateChange: a.onVideoStateChange,
         onAgentActivityStateChange: a.onAgentActivityStateChange,
         report: v,
-        streamType: B,
+        streamType: H,
         log: n
       }),
       (y) => {
@@ -1219,7 +1219,7 @@
         return (v = a.onConnectivityStateChange) == null ? void 0 : v.call(a, y);
       }
     );
-    Y.start(), T.onicecandidate = (y) => {
+    ie.start(), _.onicecandidate = (y) => {
       n("peerConnection.onicecandidate", y);
       try {
         y.candidate && y.candidate.sdpMid && y.candidate.sdpMLineIndex !== null ? U(
@@ -1229,68 +1229,68 @@
             sdpMid: y.candidate.sdpMid,
             sdpMLineIndex: y.candidate.sdpMLineIndex
           },
-          O,
+          z,
           u
-        ) : U(j, { candidate: null }, O, u);
+        ) : U(j, { candidate: null }, z, u);
       } catch (v) {
-        ie(v);
+        ue(v);
       }
-    }, G.onopen = () => {
-      f = true, (!X || h) && se();
+    }, Y.onopen = () => {
+      f = true, (!V || h) && le();
     };
-    let V = null;
-    const oe = (y) => {
+    let Z = null;
+    const J = (y) => {
       var v;
-      V = y, (v = a.onVideoIdChange) == null || v.call(a, y);
+      Z = y, (v = a.onVideoIdChange) == null || v.call(a, y);
     };
-    function Se(y, v) {
-      if (y === k.StreamStarted && typeof v == "object" && "metadata" in v) {
-        const c = v.metadata;
-        oe(c.videoId);
+    function fe(y, v) {
+      if (y === T.StreamStarted && typeof v == "object" && "metadata" in v) {
+        const O = v.metadata;
+        J(O.videoId);
       }
-      y === k.StreamDone && oe(null), g = y === k.StreamStarted ? C$1.Start : C$1.Stop, dt$1({
-        statsSignal: B === H$1.Legacy ? l : void 0,
+      y === T.StreamDone && J(null), g = y === T.StreamStarted ? M.Start : M.Stop, lt$1({
+        statsSignal: H === W$1.Legacy ? l : void 0,
         dataChannelSignal: g,
         onVideoStateChange: a.onVideoStateChange,
         onAgentActivityStateChange: a.onAgentActivityStateChange,
-        streamType: B,
+        streamType: H,
         log: n
       });
     }
-    function ce(y, v) {
-      var m;
-      const c = typeof v == "string" ? v : v == null ? void 0 : v.metadata;
-      c && i.enrich({ streamMetadata: c }), (m = a.onStreamReady) == null || m.call(a);
+    function ke(y, v) {
+      var c;
+      const O = typeof v == "string" ? v : v == null ? void 0 : v.metadata;
+      O && i.enrich({ streamMetadata: O }), (c = a.onStreamReady) == null || c.call(a);
     }
-    const de = {
-      [k.StreamStarted]: Se,
-      [k.StreamDone]: Se,
-      [k.StreamReady]: ce
+    const ee = {
+      [T.StreamStarted]: fe,
+      [T.StreamDone]: fe,
+      [T.StreamReady]: ke
     };
-    G.onmessage = (y) => {
-      var m;
-      const { subject: v, data: c } = d(y.data);
-      (m = de[v]) == null || m.call(de, v, c);
-    }, T.oniceconnectionstatechange = () => {
+    Y.onmessage = (y) => {
+      var c;
+      const { subject: v, data: O } = d(y.data);
+      (c = ee[v]) == null || c.call(ee, v, O);
+    }, _.oniceconnectionstatechange = () => {
       var v;
-      n("peerConnection.oniceconnectionstatechange => " + T.iceConnectionState);
-      const y = ct$1(T.iceConnectionState);
-      y !== R$1.Connected && ((v = a.onConnectionStateChange) == null || v.call(a, y, `webrtc:ice-${T.iceConnectionState}`));
-    }, T.ontrack = (y) => {
+      n("peerConnection.oniceconnectionstatechange => " + _.iceConnectionState);
+      const y = ut$1(_.iceConnectionState);
+      y !== R$1.Connected && ((v = a.onConnectionStateChange) == null || v.call(a, y, `webrtc:ice-${_.iceConnectionState}`));
+    }, _.ontrack = (y) => {
       var v;
       n("peerConnection.ontrack", y), n("CALLBACK: onSrcObjectReady"), (v = a.onSrcObjectReady) == null || v.call(a, y.streams[0]);
-    }, await T.setRemoteDescription(re), n("set remote description OK");
-    const ue = await T.createAnswer();
-    n("create answer OK"), await T.setLocalDescription(ue), n("set local description OK"), await p(j, ue, O, u), n("start connection OK");
-    async function le(y, v) {
-      if (!h || G.readyState !== "open") {
-        n("Data channel is not ready for sending messages"), ie(new pt$1("Data channel is not ready for sending messages"));
+    }, await _.setRemoteDescription(ce), n("set remote description OK");
+    const Se = await _.createAnswer();
+    n("create answer OK"), await _.setLocalDescription(Se), n("set local description OK"), await p(j, Se, z, u), n("start connection OK");
+    async function me(y, v) {
+      if (!h || Y.readyState !== "open") {
+        n("Data channel is not ready for sending messages"), ue(new yt$1("Data channel is not ready for sending messages"));
         return;
       }
       try {
-        G.send(v);
-      } catch (c) {
-        n("Error sending data channel message", c), ie(c);
+        Y.send(v);
+      } catch (O) {
+        n("Error sending data channel message", O), ue(O);
       }
     }
     return {
@@ -1299,7 +1299,7 @@
        * @param payload
        */
       speak(y) {
-        return D(j, O, y);
+        return E(j, z, y);
       },
       /**
        * Method to close RTC connection
@@ -1307,59 +1307,59 @@
       async disconnect() {
         var y;
         if (j) {
-          const v = ct$1(T.iceConnectionState);
-          if (T) {
+          const v = ut$1(_.iceConnectionState);
+          if (_) {
             if (v === R$1.New) {
-              Y.stop();
+              ie.stop();
               return;
             }
-            T.close(), T.oniceconnectionstatechange = null, T.onnegotiationneeded = null, T.onicecandidate = null, T.ontrack = null;
+            _.close(), _.oniceconnectionstatechange = null, _.onnegotiationneeded = null, _.onicecandidate = null, _.ontrack = null;
           }
           try {
-            v === R$1.Connected && await S(j, O);
-          } catch (c) {
-            n("Error on close stream connection", c);
+            v === R$1.Connected && await S(j, z);
+          } catch (O) {
+            n("Error on close stream connection", O);
           }
-          (y = a.onAgentActivityStateChange) == null || y.call(a, we$2.Idle), Y.stop();
+          (y = a.onAgentActivityStateChange) == null || y.call(a, ve$1.Idle), ie.stop();
         }
       },
-      sendDataChannelMessage: le,
+      sendDataChannelMessage: me,
       /**
        * Session identifier information, should be returned in the body of all streaming requests
        */
-      sessionId: O,
+      sessionId: z,
       /**
        * Id of current RTC stream
        */
       streamId: j,
-      streamType: B,
-      interruptAvailable: ye ?? false,
+      streamType: H,
+      interruptAvailable: ae ?? false,
       isInterruptible: true,
       interrupt(y) {
-        if (!ye || B !== H$1.Fluent || !V || !h || G.readyState !== "open")
+        if (!ae || H !== W$1.Fluent || !Z || !h || Y.readyState !== "open")
           return false;
         const v = {
-          type: k.StreamInterrupt,
-          videoId: V,
+          type: T.StreamInterrupt,
+          videoId: Z,
           timestamp: Date.now()
         };
-        return le(Re$1.Interrupt, JSON.stringify(v)), true;
+        return me(Ie$1.Interrupt, JSON.stringify(v)), true;
       }
     };
   }
-  var Ee$2 = /* @__PURE__ */ ((e) => (e.V1 = "v1", e.V2 = "v2", e))(Ee$2 || {});
-  async function Pn(e, t, r, a) {
+  var Te$1 = /* @__PURE__ */ ((e) => (e.V1 = "v1", e.V2 = "v2", e))(Te$1 || {});
+  async function jn$1(e, t, r, a) {
     const o = e.id;
     switch (t.version) {
       case "v1": {
         const { version: s, ...i } = t;
-        return An$2(o, i, r, a);
+        return Ln$1(o, i, r, a);
       }
       case "v2": {
         const { version: s, ...i } = t;
         switch (i.transport.provider) {
-          case Ve$1.Livekit:
-            const { createLiveKitStreamingManager: u } = await Promise.resolve().then(function () { return livekitManagerCWngBsPu; });
+          case Je$1.Livekit:
+            const { createLiveKitStreamingManager: u } = await Promise.resolve().then(function () { return livekitManagerCz4AiwRS; });
             return u(o, i, r);
           default:
             throw new Error(`Unsupported transport provider: ${i.transport.provider}`);
@@ -1369,16 +1369,16 @@
         throw new Error(`Invalid stream version: ${t.version}`);
     }
   }
-  const bn$1 = "cht";
-  function xn$1(e) {
+  const $n$1 = "cht";
+  function Bn$1(e) {
     return {
       transport: {
-        provider: Ve$1.Livekit
+        provider: Je$1.Livekit
       },
       ...(e == null ? void 0 : e.persistentChat) !== void 0 && { chat_persist: e.persistentChat }
     };
   }
-  function Ln$1(e) {
+  function Nn$1(e) {
     var o, s;
     const { streamOptions: t } = e ?? {}, r = ((s = (o = e == null ? void 0 : e.analytics) == null ? void 0 : o.additionalProperties) == null ? void 0 : s.plan) !== void 0 ? {
       plan: e.analytics.additionalProperties.plan
@@ -1390,42 +1390,42 @@
       fluent: t == null ? void 0 : t.fluent
     }, ...r && { end_user_data: r } };
   }
-  function jn$1(e, t) {
-    return Ue$1(e.avatar.type) ? { version: Ee$2.V2, ...xn$1(t) } : { version: Ee$2.V1, ...Ln$1(t) };
+  function zn$1(e, t) {
+    return Re$2(e.avatar.type) ? { version: Te$1.V2, ...Bn$1(t) } : { version: Te$1.V1, ...Nn$1(t) };
   }
-  function Bn$1(e, t, r) {
+  function On$1(e, t, r) {
     r.track("agent-connection-state-change", { state: e, ...t && { reason: t } });
   }
-  function $n$1(e, t, r, a, o) {
-    o === H$1.Fluent ? Nn$1(e, t, r, a, o) : On$1(e, t, r, a, o);
+  function Fn$1(e, t, r, a, o) {
+    o === W$1.Fluent ? Vn$1(e, t, r, a, o) : Un$1(e, t, r, a, o);
   }
-  function Nn$1(e, t, r, a, o) {
-    e === C$1.Start ? a.track("stream-session", { event: "start", "stream-type": o }) : e === C$1.Stop && a.track("stream-session", {
+  function Vn$1(e, t, r, a, o) {
+    e === M.Start ? a.track("stream-session", { event: "start", "stream-type": o }) : e === M.Stop && a.track("stream-session", {
       event: "stop",
       "stream-type": o,
       ...r
     });
   }
-  function ut$1(e, t, r, a, o) {
-    e === C$1.Start ? r.linkTrack("agent-video", { event: "start", ...o, "stream-type": a }, "start", [
-      k.StreamVideoCreated
-    ]) : e === C$1.Stop && r.linkTrack(
+  function ft$1(e, t, r, a, o) {
+    e === M.Start ? r.linkTrack("agent-video", { event: "start", ...o, "stream-type": a }, "start", [
+      T.StreamVideoCreated
+    ]) : e === M.Stop && r.linkTrack(
       "agent-video",
       {
         event: "stop",
         "stream-type": a
       },
       "done",
-      [k.StreamVideoDone]
+      [T.StreamVideoDone]
     );
   }
-  function On$1(e, t, r, a, o) {
-    e === C$1.Start ? a.linkTrack(
+  function Un$1(e, t, r, a, o) {
+    e === M.Start ? a.linkTrack(
       "agent-video",
-      { event: "start", latency: K$1.get(true), "stream-type": o },
+      { event: "start", latency: G$1.get(true), "stream-type": o },
       "start",
-      [k.StreamVideoCreated]
-    ) : e === C$1.Stop && a.linkTrack(
+      [T.StreamVideoCreated]
+    ) : e === M.Stop && a.linkTrack(
       "agent-video",
       {
         event: "stop",
@@ -1433,37 +1433,37 @@
         ...r
       },
       "done",
-      [k.StreamVideoDone]
+      [T.StreamVideoDone]
     );
   }
-  function zn$1(e, t, r) {
+  function Jn$1(e, t, r) {
     const a = {
       call_id: t.callId,
       name: t.name
     };
-    if (e === Be$1.Started) {
+    if (e === Ne$1.Started) {
       r.track("agent-tool-call", { ...a, event: "started" });
       return;
     }
     const o = t;
     r.track("agent-tool-call", {
       ...a,
-      event: e === Be$1.Done ? "done" : "error",
+      event: e === Ne$1.Done ? "done" : "error",
       duration_ms: o.durationMs,
       extra_keys: o.extra ? Object.keys(o.extra).length : 0
     });
   }
-  function lt$1(e, t, r, a) {
-    return K$1.reset(), at$1.update(), new Promise(async (o, s) => {
+  function mt$1(e, t, r, a) {
+    return G$1.reset(), st$1.update(), new Promise(async (o, s) => {
       try {
         let i, u = !1;
-        const n = jn$1(e, t);
+        const n = zn$1(e, t);
         r.enrich({
           "stream-version": n.version.toString()
         });
         let d = null;
-        const h = n.version === Ee$2.V2;
-        i = await Pn(
+        const h = n.version === Te$1.V2;
+        i = await jn$1(
           e,
           n,
           {
@@ -1473,11 +1473,11 @@
               ...t.callbacks,
               onConnectionStateChange: (f, g) => {
                 var l, p;
-                (p = (l = t.callbacks).onConnectionStateChange) == null || p.call(l, f, g), Bn$1(f, g, r), f === R$1.Connected && (i ? o(i) : u = !0);
+                (p = (l = t.callbacks).onConnectionStateChange) == null || p.call(l, f, g), On$1(f, g, r), f === R$1.Connected && (i ? o(i) : u = !0);
               },
               onVideoStateChange: (f, g) => {
                 var l, p;
-                (p = (l = t.callbacks).onVideoStateChange) == null || p.call(l, f), $n$1(
+                (p = (l = t.callbacks).onVideoStateChange) == null || p.call(l, f), Fn$1(
                   f,
                   e,
                   g,
@@ -1487,16 +1487,16 @@
               },
               onAgentActivityStateChange: (f) => {
                 var g, l;
-                (l = (g = t.callbacks).onAgentActivityStateChange) == null || l.call(g, f), f === we$2.Talking ? (Fe$1.update(), d = (p) => {
-                  ut$1(
-                    C$1.Start,
+                (l = (g = t.callbacks).onAgentActivityStateChange) == null || l.call(g, f), f === ve$1.Talking ? (Ue$1.update(), d = (p) => {
+                  ft$1(
+                    M.Start,
                     e,
                     r,
                     i.streamType,
                     p
                   ), d = null;
-                }, h || d({ latency: K$1.get(!0) })) : (Fe$1.reset(), d = null, ut$1(
-                  C$1.Stop,
+                }, h || d({ latency: G$1.get(!0) })) : (Ue$1.reset(), d = null, ft$1(
+                  M.Stop,
                   e,
                   r,
                   i.streamType
@@ -1506,12 +1506,12 @@
                 d == null || d(f);
               },
               onStreamReady: () => {
-                const f = at$1.get(!0);
+                const f = st$1.get(!0);
                 r.track("agent-chat", { event: "ready", latency: f });
               },
               onToolEvent: ((f, g) => {
                 var l, p;
-                (p = (l = t.callbacks).onToolEvent) == null || p.call(l, f, g), zn$1(f, g, r);
+                (p = (l = t.callbacks).onToolEvent) == null || p.call(l, f, g), Jn$1(f, g, r);
               })
             }
           },
@@ -1522,11 +1522,11 @@
       }
     });
   }
-  async function Fn$1(e, t, r, a, o) {
+  async function Wn$1(e, t, r, a, o) {
     var h, f;
     const s = async () => {
-      if (Ue$1(e.avatar.type)) {
-        const g = await lt$1(e, t, a), l = `${bn$1}_${g.sessionId}`, p = (/* @__PURE__ */ new Date()).toISOString();
+      if (Re$2(e.avatar.type)) {
+        const g = await mt$1(e, t, a), l = `${$n$1}_${g.sessionId}`, p = (/* @__PURE__ */ new Date()).toISOString();
         return { chatResult: {
           chatMode: L$1.Functional,
           chat: {
@@ -1545,42 +1545,42 @@
         const g = new AbortController(), l = g.signal;
         let p;
         try {
-          const D = Dt$1(
+          const E = It$1(
             e,
             r,
             a,
             t.mode,
             t.persistentChat,
             o
-          ), S = lt$1(e, t, a, l).then((j) => (p = j, j)), [P, U] = await Promise.all([D, S]);
-          return { chatResult: P, streamingManager: U };
-        } catch (D) {
+          ), S = mt$1(e, t, a, l).then((j) => (p = j, j)), [A, U] = await Promise.all([E, S]);
+          return { chatResult: A, streamingManager: U };
+        } catch (E) {
           throw g.abort(), p && await p.disconnect().catch(() => {
-          }), D;
+          }), E;
         }
       }
     }, { chatResult: i, streamingManager: u } = await s(), { chat: n, chatMode: d } = i;
-    return d && t.mode !== void 0 && d !== t.mode && d !== L$1.Functional ? ((f = (h = t.callbacks).onError) == null || f.call(h, new Bt$1(d)), u == null || u.disconnect(), { chat: n }) : { chat: n, streamingManager: u };
+    return d && t.mode !== void 0 && d !== t.mode && d !== L$1.Functional ? ((f = (h = t.callbacks).onError) == null || f.call(h, new Ot$1(d)), u == null || u.disconnect(), { chat: n }) : { chat: n, streamingManager: u };
   }
-  const je$1 = "ChatMode.Off and ChatMode.DirectPlayback are not supported for Expressive agents", ft$1 = "callbacks.onSrcObjectReady is required in every chat mode that streams video; it is optional only in ChatMode.TextOnly, ChatMode.Playground and ChatMode.Maintenance", Vn$1 = [R$1.Disconnected, R$1.Closed, R$1.Fail];
-  async function Kn$1(e, t) {
-    var ue, le, fe, y, v;
+  const Be$1 = "ChatMode.Off and ChatMode.DirectPlayback are not supported for Expressive agents", gt$1 = "callbacks.onSrcObjectReady is required in every chat mode that streams video; it is optional only in ChatMode.TextOnly, ChatMode.Playground and ChatMode.Maintenance", Hn$1 = [R$1.Disconnected, R$1.Closed, R$1.Fail];
+  async function Yn$1(e, t) {
+    var me, ge, y, v, O;
     const r = { ...t.callbacks };
     let a = true;
-    const o = ((ue = t.analytics) == null ? void 0 : ue.mixpanelKey) || Lt$1, s = t.wsURL || xt$1, i = t.baseURL || ke$1, u = t.mode || L$1.Functional;
-    if (!r.onSrcObjectReady && !Pe$1(u))
-      throw new I$1(ft$1);
+    const o = ((me = t.analytics) == null ? void 0 : me.mixpanelKey) || Nt$1, s = t.wsURL || Bt$1, i = t.baseURL || _e$1, u = t.mode || L$1.Functional;
+    if (!r.onSrcObjectReady && !xe$1(u))
+      throw new D(gt$1);
     const n = {
       messages: [],
       chatMode: u
-    }, d = nn$1({
+    }, d = on$1({
       token: o,
       agentId: e,
-      isEnabled: (le = t.analytics) == null ? void 0 : le.enabled,
+      isEnabled: (ge = t.analytics) == null ? void 0 : ge.enabled,
       externalId: t.externalId,
-      mixpanelAdditionalProperties: (fe = t.analytics) == null ? void 0 : fe.additionalProperties
+      mixpanelAdditionalProperties: (y = t.analytics) == null ? void 0 : y.additionalProperties
     }), h = Date.now();
-    rt$1(() => {
+    it$1(() => {
       d.track("agent-sdk", { event: "init" }, h);
     });
     let f = R$1.New, g;
@@ -1588,7 +1588,7 @@
       ...r,
       onError(c, m) {
         var w;
-        d.track("agent-error", { error: xe$1(c) }), (w = r.onError) == null || w.call(r, c, m);
+        d.track("agent-error", { error: je$1(c) }), (w = r.onError) == null || w.call(r, c, m);
       },
       onConnectionStateChange(c, m) {
         var w;
@@ -1598,153 +1598,155 @@
         var m;
         g = c, (m = r.onStreamCreated) == null || m.call(r, c);
       }
-    }, p = { ...t, callbacks: l }, D = Ht$1(p.auth, i, l.onError, p.externalId), S = await D.getRuntimeById(e);
-    p.debug = p.debug || ((y = S == null ? void 0 : S.advanced_settings) == null ? void 0 : y.ui_debug_mode);
-    const P = Ue$1(S.avatar.type);
-    if (P && te$1(u))
-      throw new I$1(je$1);
-    P && Promise.resolve().then(function () { return livekitManagerCWngBsPu; }).then(({ preloadLiveKit: c }) => c()).catch(() => {
-    }), d.enrich(Kt$1(S));
-    const { onMessage: U, clearQueue: j } = mn$2(d, n, p, S, (c) => {
+    }, p = { ...t, callbacks: l }, E = Gt$1(p.auth, i, l.onError, p.externalId), S = await E.getRuntimeById(e);
+    p.debug = p.debug || ((v = S == null ? void 0 : S.advanced_settings) == null ? void 0 : v.ui_debug_mode);
+    const A = Re$2(S.avatar.type);
+    if (A && se$1(u))
+      throw new D(Be$1);
+    A && Promise.resolve().then(function () { return livekitManagerCz4AiwRS; }).then(({ preloadLiveKit: c }) => c()).catch(() => {
+    }), d.enrich(Yt$1(S));
+    const { onMessage: U, clearQueue: j } = wn$1(d, n, p, S, (c) => {
       var m, w;
       (m = n.socketManager) == null || m.disconnect(), (w = l.onConnectionStateChange) == null || w.call(l, R$1.Disconnected, c);
     });
-    n.messages = rn$1(p.initialMessages), n.messages.length && ((v = l.onNewMessage) == null || v.call(l, [...n.messages], "answer"));
-    const re = (c) => d.enrich({ videoId: c }), ae = (c) => {
-      var z;
+    n.messages = cn$1(p.initialMessages), n.messages.length && ((O = l.onNewMessage) == null || O.call(l, [...n.messages], "answer"));
+    const ce = (c) => d.enrich({ videoId: c }), de = (c) => {
+      var $;
       const m = (c == null ? void 0 : c.type) ?? "click", w = n.streamingManager;
       if (!(w != null && w.interruptAvailable) || !w.isInterruptible || !w.interrupt(m))
         return;
       d.track("agent-video-interrupt", {
         type: m,
-        video_duration_to_interrupt: Fe$1.get(true),
-        message_duration_to_interrupt: K$1.get(true)
+        video_duration_to_interrupt: Ue$1.get(true),
+        message_duration_to_interrupt: G$1.get(true)
       });
-      const E = n.messages[n.messages.length - 1];
-      E && (E.interrupted = true, (z = l.onNewMessage) == null || z.call(l, [...n.messages], "answer"));
-    }, O = /* @__PURE__ */ new Map();
-    function ee(c) {
+      const I = n.messages[n.messages.length - 1];
+      I && (I.interrupted = true, ($ = l.onNewMessage) == null || $.call(l, [...n.messages], "answer"));
+    }, z = /* @__PURE__ */ new Map(), re = /* @__PURE__ */ new Map();
+    function ae(c) {
       return async (m) => {
-        const w = O.get(c);
+        const w = z.get(c);
         if (!w)
           throw new Error(`No handler registered for client tool: ${c}`);
-        const M = JSON.parse(m.payload);
-        return w(M);
+        const C = JSON.parse(m.payload);
+        return w(C);
       };
     }
-    function ye() {
-      var c, m, w, M;
-      for (const [E] of O)
-        (m = (c = n.streamingManager) == null ? void 0 : c.unregisterRpcMethod) == null || m.call(c, E), (M = (w = n.streamingManager) == null ? void 0 : w.registerRpcMethod) == null || M.call(w, E, ee(E));
+    function ue() {
+      var c, m, w, C;
+      for (const [I] of z)
+        (m = (c = n.streamingManager) == null ? void 0 : c.unregisterRpcMethod) == null || m.call(c, I), (C = (w = n.streamingManager) == null ? void 0 : w.registerRpcMethod) == null || C.call(w, I, ae(I));
     }
-    function ie(c, m) {
-      var M, E;
-      if (!P)
-        throw new I$1("registerClientTool is only available on Expressive (V4) agents");
-      const w = !O.has(c);
-      O.set(c, m), w && ((E = (M = n.streamingManager) == null ? void 0 : M.registerRpcMethod) == null || E.call(M, c, ee(c)));
+    function _(c, m) {
+      var C, I;
+      if (!A)
+        throw new D("registerClientTool is only available on Expressive (V4) agents");
+      const w = !z.has(c);
+      z.set(c, m), w && ((I = (C = n.streamingManager) == null ? void 0 : C.registerRpcMethod) == null || I.call(C, c, ae(c)));
     }
-    function T(c) {
+    function Y(c) {
       var m, w;
-      O.delete(c), (w = (m = n.streamingManager) == null ? void 0 : m.unregisterRpcMethod) == null || w.call(m, c);
+      z.delete(c), (w = (m = n.streamingManager) == null ? void 0 : m.unregisterRpcMethod) == null || w.call(m, c);
     }
-    const G = Date.now();
-    rt$1(() => {
-      d.track("agent-sdk", { event: "loaded", ...Wt$1(S) }, G);
+    const H = Date.now();
+    it$1(() => {
+      d.track("agent-sdk", { event: "loaded", ...Xt$1(S) }, H);
     });
-    let B, X = false;
-    function ve(c) {
-      return X = false, B = Promise.resolve().then(c).finally(() => {
-        B = void 0;
-      }), B;
+    let V, Q = false;
+    function le(c) {
+      return Q = false, V = Promise.resolve().then(c).finally(() => {
+        V = void 0;
+      }), V;
     }
-    function se(c) {
-      return B || ve(() => Y(c));
+    function ie(c) {
+      return V || le(() => Z(c));
     }
-    async function Y(c) {
-      var J, Te, _e, $;
-      if (X)
+    async function Z(c) {
+      var K, Ae, Pe, B;
+      if (Q)
         return;
-      n.streamingManager && await V(), At$1(), (J = l.onConnectionStateChange) == null || J.call(l, R$1.Connecting), K$1.reset(), c && !a && (delete n.chat, (Te = l.onNewMessage) == null || Te.call(l, [...n.messages], "answer"));
-      const m = oe(n.chatMode) ? on$1(
+      n.streamingManager && await J(), bt$1(), (K = l.onConnectionStateChange) == null || K.call(l, R$1.Connecting), G$1.reset(), c && !a && (delete n.chat, (Ae = l.onNewMessage) == null || Ae.call(l, [...n.messages], "answer"));
+      const m = fe(n.chatMode) ? ln$2(
         p.auth,
         s,
         { onMessage: U, onError: l.onError },
         p.externalId
-      ) : Promise.resolve(void 0), w = Oe$1(
-        () => Fn$1(
+      ) : Promise.resolve(void 0), w = Fe$1(
+        () => Wn$1(
           S,
           {
             ...p,
             mode: n.chatMode,
             callbacks: {
               ...l,
-              onVideoIdChange: re,
+              onVideoIdChange: ce,
               onMessage: U
             },
-            rpcMethods: new Map([...O.keys()].map((N) => [N, ee(N)]))
+            rpcMethods: new Map([...z.keys()].map((N) => [N, ae(N)])),
+            participantAttributes: re
           },
-          D,
+          E,
           d,
           n.chat
         ),
         {
           limit: 3,
-          timeout: Pt$1,
+          timeout: xt$1,
           timeoutErrorMessage: "Timeout initializing the stream",
-          shouldRetryFn: (N) => !(N instanceof Ne$1 && (N.status === 429 || N.code === "InsufficientCreditsError" || N.code === "AgentUpgradingError")),
+          shouldRetryFn: (N) => !(N instanceof Oe$1 && (N.status === 429 || N.status === 409 || N.code === "InsufficientCreditsError")),
           delayMs: 1e3
         }
       ).catch(async (N) => {
         var Ce;
-        throw m.then((W) => W == null ? void 0 : W.disconnect()).catch(() => {
-        }), N instanceof Ne$1 && N.code === "AgentUpgradingError" || await ce(L$1.Maintenance), (Ce = l.onConnectionStateChange) == null || Ce.call(l, R$1.Fail), N;
-      }), M = (_e = n.chat) == null ? void 0 : _e.id, [E, { streamingManager: z, chat: _ }] = await Promise.all([m, w]), b = !!_ && _.id !== M;
-      if (_ && b && (($ = l.onNewChat) == null || $.call(l, _.id)), n.streamingManager = z, n.socketManager = E, n.chat = _, X) {
-        await V();
+        throw m.then((q) => q == null ? void 0 : q.disconnect()).catch(() => {
+        }), N instanceof Oe$1 && N.code === "NotReadyError" || await ee(L$1.Maintenance), (Ce = l.onConnectionStateChange) == null || Ce.call(l, R$1.Fail), N;
+      }), C = (Pe = n.chat) == null ? void 0 : Pe.id, [I, { streamingManager: $, chat: k }] = await Promise.all([m, w]), b = !!k && k.id !== C;
+      if (k && b && ((B = l.onNewChat) == null || B.call(l, k.id)), n.streamingManager = $, n.socketManager = I, n.chat = k, Q) {
+        await J();
         return;
       }
-      ye(), a = false, d.enrich({
-        chatId: _ == null ? void 0 : _.id,
-        streamId: z == null ? void 0 : z.streamId,
+      ue(), a = false, d.enrich({
+        chatId: k == null ? void 0 : k.id,
+        streamId: $ == null ? void 0 : $.streamId,
         mode: n.chatMode
       });
-      const A = (b ? _ == null ? void 0 : _.chat_mode : void 0) ?? n.chatMode;
-      if (P && te$1(A)) {
-        console.warn(`[AgentManager] Ignoring chat mode "${A}": ${je$1}`);
+      const P = (b ? k == null ? void 0 : k.chat_mode : void 0) ?? n.chatMode;
+      if (A && se$1(P)) {
+        console.warn(`[AgentManager] Ignoring chat mode "${P}": ${Be$1}`);
         return;
       }
-      await ce(A);
+      await ee(P);
     }
-    async function V() {
+    async function J() {
       var c, m, w;
       (c = n.socketManager) == null || c.disconnect(), await ((m = n.streamingManager) == null ? void 0 : m.disconnect()), delete n.streamingManager, delete n.socketManager, g = void 0, (w = l.onConnectionStateChange) == null || w.call(l, R$1.Disconnected);
     }
-    function oe(c) {
-      return !P && c !== L$1.DirectPlayback;
+    function fe(c) {
+      return !A && c !== L$1.DirectPlayback;
     }
-    function Se(c) {
-      const m = !te$1(c);
-      return (!oe(c) || !!n.socketManager) && (!m || !!n.chat);
+    function ke(c) {
+      const m = !se$1(c);
+      return (!fe(c) || !!n.socketManager) && (!m || !!n.chat);
     }
-    async function ce(c) {
+    async function ee(c) {
       var m;
       if (c !== n.chatMode) {
         d.track("agent-mode-change", { mode: c }), n.chatMode = c;
         const w = !!n.streamingManager || !!n.socketManager;
-        (c !== L$1.Functional || w && !Se(c)) && await V(), (m = l.onModeChange) == null || m.call(l, c);
+        (c !== L$1.Functional || w && !ke(c)) && await J(), (m = l.onModeChange) == null || m.call(l, c);
       }
     }
-    async function de(c) {
-      if (P && te$1(c))
-        throw new I$1(je$1);
-      await ce(c);
+    async function Se(c) {
+      if (A && se$1(c))
+        throw new D(Be$1);
+      await ee(c);
     }
     return {
       agent: S,
+      // A streams-V2 agent's session is always fluent, so its type is known before connect()
       getStreamType: () => {
         var c;
-        return (c = n.streamingManager) == null ? void 0 : c.streamType;
+        return Re$2(S.avatar.type) ? W$1.Fluent : (c = n.streamingManager) == null ? void 0 : c.streamType;
       },
       isInterruptAvailable: () => {
         var c;
@@ -1753,39 +1755,39 @@
       // A copy: the same array instance is held by `agent.starter_message`, and handing it out
       // made `manager.starterMessages` an alias the application could write through.
       starterMessages: [...S.starter_message ?? []],
-      getSttToken: () => D.getSttToken(S.id),
+      getSttToken: () => E.getSttToken(S.id),
       getChatMode: () => n.chatMode,
       getConnectionState: () => f,
       getSessionInfo: () => g,
-      changeMode: de,
+      changeMode: Se,
       enrichAnalytics: (c) => d.enrich(c),
       async connect() {
-        if (!l.onSrcObjectReady && !Pe$1(n.chatMode))
-          throw new I$1(ft$1);
-        if (B)
-          return X = false, B;
-        if (n.streamingManager && !Vn$1.includes(f))
-          throw new I$1("Already connected; call disconnect() first");
-        await se(true), n.streamingManager && d.track("agent-chat", {
+        if (!l.onSrcObjectReady && !xe$1(n.chatMode))
+          throw new D(gt$1);
+        if (V)
+          return Q = false, V;
+        if (n.streamingManager && !Hn$1.includes(f))
+          throw new D("Already connected; call disconnect() first");
+        await ie(true), n.streamingManager && d.track("agent-chat", {
           event: "connect",
           mode: n.chatMode
         });
       },
       async reconnect() {
-        if (B)
-          throw new I$1("A connect() is in flight; wait for it before calling reconnect()");
-        return ve(async () => {
+        if (V)
+          throw new D("A connect() is in flight; wait for it before calling reconnect()");
+        return le(async () => {
           const c = n.streamingManager;
           let m;
-          if (P && (c != null && c.reconnect))
+          if (A && (c != null && c.reconnect))
             try {
               await c.reconnect();
             } catch (w) {
-              const M = xe$1(w);
-              m = M.code ?? M.kind, await V(), await Y(false);
+              const C = je$1(w);
+              m = C.code ?? C.kind, await J(), await Z(false);
             }
           else
-            await V(), await Y(false);
+            await J(), await Z(false);
           d.track("agent-chat", {
             event: "reconnect",
             mode: n.chatMode,
@@ -1797,7 +1799,7 @@
         });
       },
       async disconnect() {
-        B && (X = true), await V(), d.track("agent-chat", {
+        V && (Q = true), await J(), d.track("agent-chat", {
           event: "disconnect",
           mode: n.chatMode
         });
@@ -1805,25 +1807,42 @@
       publishMicrophoneStream(c) {
         var m;
         return (m = n.streamingManager) != null && m.publishMicrophoneStream ? n.streamingManager.publishMicrophoneStream(c) : Promise.reject(
-          new I$1(
+          new D(
             "publishMicrophoneStream is only available on Expressive (V4) agents, after connect()"
           )
         );
       },
       setSttLanguage(c) {
-        return !P || !n.streamingManager ? Promise.reject(
-          new I$1("setSttLanguage is only available on Expressive (V4) agents, after connect()")
+        return !A || !n.streamingManager ? Promise.reject(
+          new D("setSttLanguage is only available on Expressive (V4) agents, after connect()")
         ) : (d.track("agent-stt-language-change", { language: c }), n.streamingManager.sendDataChannelMessage(
-          Re$1.SttLanguage,
+          Ie$1.SttLanguage,
           JSON.stringify({ language: c })
         ));
       },
       sendDataChannelMessage(c, m) {
-        return !P || !n.streamingManager ? Promise.reject(
-          new I$1(
+        return !A || !n.streamingManager ? Promise.reject(
+          new D(
             "sendDataChannelMessage is only available on Expressive (V4) agents, after connect()"
           )
         ) : (d.track("agent-data-message", { topic: c }), n.streamingManager.sendDataChannelMessage(c, JSON.stringify(m)));
+      },
+      setViewerState(c, m) {
+        var I, $;
+        if (!$t$1.test(c))
+          return Promise.reject(new D(`Invalid viewer state kind: ${c}`));
+        if (!A || !n.streamingManager)
+          return Promise.reject(
+            new D("setViewerState is only available on Expressive (V4) agents, after connect()")
+          );
+        const w = m === null ? "" : JSON.stringify(m);
+        if (new TextEncoder().encode(w).length > qe$1)
+          return Promise.reject(
+            new D(`Viewer state cannot be more than ${qe$1} bytes`)
+          );
+        d.track("agent-viewer-state", { kind: c });
+        const C = `${jt$1}${c}`;
+        return m === null ? re.delete(C) : re.set(C, w), (($ = (I = n.streamingManager).setParticipantAttributes) == null ? void 0 : $.call(I, { [C]: w })) ?? Promise.resolve();
       },
       unpublishMicrophoneStream() {
         var c;
@@ -1832,7 +1851,7 @@
       replaceMicrophoneTrack(c) {
         var m;
         return (m = n.streamingManager) != null && m.replaceMicrophoneTrack ? n.streamingManager.replaceMicrophoneTrack(c) : Promise.reject(
-          new I$1(
+          new D(
             "replaceMicrophoneTrack is only available on Expressive (V4) agents, after connect()"
           )
         );
@@ -1840,7 +1859,7 @@
       publishCameraStream(c) {
         var m;
         return (m = n.streamingManager) != null && m.publishCameraStream ? n.streamingManager.publishCameraStream(c) : Promise.reject(
-          new I$1(
+          new D(
             "publishCameraStream is only available on Expressive (V4) agents, after connect()"
           )
         );
@@ -1850,147 +1869,147 @@
         return (c = n.streamingManager) != null && c.unpublishCameraStream ? n.streamingManager.unpublishCameraStream() : Promise.resolve();
       },
       async chat(c) {
-        var E, z, _;
+        var I, $, k;
         const m = () => {
-          if (te$1(n.chatMode))
-            throw new I$1(`${n.chatMode} is enabled, chat is disabled`);
-          if (c.length >= We$1)
-            throw new I$1(`Message cannot be more than ${We$1} characters`);
+          if (se$1(n.chatMode))
+            throw new D(`${n.chatMode} is enabled, chat is disabled`);
+          if (c.length >= Ke$1)
+            throw new D(`Message cannot be more than ${Ke$1} characters`);
           if (c.length === 0)
-            throw new I$1("Message cannot be empty");
+            throw new D("Message cannot be empty");
           if (n.chatMode === L$1.Maintenance)
-            throw new I$1("Chat is in maintenance mode");
+            throw new D("Chat is in maintenance mode");
           if (![L$1.TextOnly, L$1.Playground].includes(n.chatMode)) {
             if (!n.streamingManager)
-              throw new I$1("Streaming manager is not initialized");
+              throw new D("Streaming manager is not initialized");
             if (!n.chat)
-              throw new I$1("Chat is not initialized");
+              throw new D("Chat is not initialized");
           }
         }, w = async () => {
           var b;
           if (!n.chat) {
-            const A = await Dt$1(
+            const P = await It$1(
               S,
-              D,
+              E,
               d,
               n.chatMode,
               p.persistentChat
             );
-            if (!A.chat)
-              throw new jt$1(n.chatMode, !!p.persistentChat);
-            n.chat = A.chat, (b = l.onNewChat) == null || b.call(l, n.chat.id);
+            if (!P.chat)
+              throw new zt$1(n.chatMode, !!p.persistentChat);
+            n.chat = P.chat, (b = l.onNewChat) == null || b.call(l, n.chat.id);
           }
           return n.chat.id;
-        }, M = async (b, A) => {
-          const J = n.chatMode === L$1.Playground;
-          return Oe$1(P && !J ? async () => {
-            var $;
-            return await (($ = n.streamingManager) == null ? void 0 : $.sendDataChannelMessage(
-              Re$1.Chat,
+        }, C = async (b, P) => {
+          const K = n.chatMode === L$1.Playground;
+          return Fe$1(A && !K ? async () => {
+            var B;
+            return await ((B = n.streamingManager) == null ? void 0 : B.sendDataChannelMessage(
+              Ie$1.Chat,
               c
             )), Promise.resolve({});
           } : async () => {
-            var $, N;
-            return D.chat(
+            var B, N;
+            return E.chat(
               S.id,
-              A,
+              P,
               {
                 chatMode: n.chatMode,
-                streamId: ($ = n.streamingManager) == null ? void 0 : $.streamId,
+                streamId: (B = n.streamingManager) == null ? void 0 : B.streamId,
                 sessionId: (N = n.streamingManager) == null ? void 0 : N.sessionId,
-                messages: b.map(({ matches: Ce, createdAt: W, ...Me }) => ({
+                messages: b.map(({ matches: Ce, createdAt: q, ...Me }) => ({
                   ...Me,
                   // A restored `initialMessages` row may carry no timestamp; the API requires one.
-                  created_at: W ?? (/* @__PURE__ */ new Date()).toISOString()
+                  created_at: q ?? (/* @__PURE__ */ new Date()).toISOString()
                 }))
               },
               {
-                ...Mt$1(n.chatMode),
+                ...Et$1(n.chatMode),
                 skipErrorHandler: !0
               }
             );
           }, {
             limit: 2,
-            shouldRetryFn: ($) => {
-              var W, Me, He;
-              const N = (W = $ == null ? void 0 : $.message) == null ? void 0 : W.includes("missing or invalid session_id");
-              return !((Me = $ == null ? void 0 : $.message) == null ? void 0 : Me.includes("Stream Error")) && !N ? ((He = l.onError) == null || He.call(l, $), false) : true;
+            shouldRetryFn: (B) => {
+              var q, Me, He;
+              const N = (q = B == null ? void 0 : B.message) == null ? void 0 : q.includes("missing or invalid session_id");
+              return !((Me = B == null ? void 0 : B.message) == null ? void 0 : Me.includes("Stream Error")) && !N ? ((He = l.onError) == null || He.call(l, B), false) : true;
             },
             onRetry: async () => {
-              await V(), await se(false);
+              await J(), await ie(false);
             }
           });
         };
         try {
           j(), m(), n.messages.push({
-            id: Z$1(),
+            id: ne$1(),
             role: "user",
             content: c,
-            parts: pe$1(c),
-            createdAt: new Date(K$1.update()).toISOString()
-          }), (E = l.onNewMessage) == null || E.call(l, [...n.messages], "user");
-          const b = await w(), A = await M([...n.messages], b);
-          return A.result && n.messages.push({
-            id: Z$1(),
+            parts: ye$1(c),
+            createdAt: new Date(G$1.update()).toISOString()
+          }), (I = l.onNewMessage) == null || I.call(l, [...n.messages], "user");
+          const b = await w(), P = await C([...n.messages], b);
+          return P.result && n.messages.push({
+            id: ne$1(),
             role: "assistant",
-            content: A.result,
-            parts: pe$1(A.result),
+            content: P.result,
+            parts: ye$1(P.result),
             createdAt: (/* @__PURE__ */ new Date()).toISOString(),
-            context: A.context,
-            matches: A.matches
+            context: P.context,
+            matches: P.matches
           }), d.track("agent-message-send", {
             event: "success",
             messages: n.messages.length + 1
-          }), A.result && ((z = l.onNewMessage) == null || z.call(l, [...n.messages], "answer"), d.track("agent-message-received", {
-            latency: K$1.get(!0),
+          }), P.result && (($ = l.onNewMessage) == null || $.call(l, [...n.messages], "answer"), d.track("agent-message-received", {
+            latency: G$1.get(!0),
             messages: n.messages.length
-          })), A;
+          })), P;
         } catch (b) {
-          throw ((_ = n.messages[n.messages.length - 1]) == null ? void 0 : _.role) === "assistant" && n.messages.pop(), d.track("agent-message-send", {
+          throw ((k = n.messages[n.messages.length - 1]) == null ? void 0 : k.role) === "assistant" && n.messages.pop(), d.track("agent-message-send", {
             event: "error",
             messages: n.messages.length,
-            error: xe$1(b)
+            error: je$1(b)
           }), b;
         }
       },
       async rate(c, m, w) {
-        var z, _, b, A;
-        const M = n.messages.find((J) => J.id === c);
+        var $, k, b, P;
+        const C = n.messages.find((K) => K.id === c);
         if (n.chat) {
-          if (!M)
-            throw new I$1("Message not found");
-        } else throw new I$1("Chat is not initialized");
-        const E = ((z = M.matches) == null ? void 0 : z.map((J) => [J.document_id, J.id])) ?? [];
+          if (!C)
+            throw new D("Message not found");
+        } else throw new D("Chat is not initialized");
+        const I = (($ = C.matches) == null ? void 0 : $.map((K) => [K.document_id, K.id])) ?? [];
         return d.track("agent-rate", {
           event: w ? "update" : "create",
           thumb: m === 1 ? "up" : "down",
-          knowledge_id: ((_ = S.knowledge) == null ? void 0 : _.id) ?? "",
-          matches: E,
+          knowledge_id: ((k = S.knowledge) == null ? void 0 : k.id) ?? "",
+          matches: I,
           score: m
-        }), w ? D.updateRating(S.id, n.chat.id, w, {
+        }), w ? E.updateRating(S.id, n.chat.id, w, {
           knowledge_id: ((b = S.knowledge) == null ? void 0 : b.id) ?? "",
           message_id: c,
-          matches: E,
+          matches: I,
           score: m
-        }) : D.createRating(S.id, n.chat.id, {
-          knowledge_id: ((A = S.knowledge) == null ? void 0 : A.id) ?? "",
+        }) : E.createRating(S.id, n.chat.id, {
+          knowledge_id: ((P = S.knowledge) == null ? void 0 : P.id) ?? "",
           message_id: c,
-          matches: E,
+          matches: I,
           score: m
         });
       },
       async deleteRate(c) {
         if (!n.chat)
-          throw new I$1("Chat is not initialized");
-        return d.track("agent-rate-delete", { type: "text" }), D.deleteRating(S.id, n.chat.id, c);
+          throw new D("Chat is not initialized");
+        return d.track("agent-rate-delete", { type: "text" }), E.deleteRating(S.id, n.chat.id, c);
       },
       async submitFeedback(c, m) {
         if (!n.chat)
-          throw new I$1("Chat is not initialized");
-        return d.track("agent-feedback", { rating: c, hasAnswer: !!m }), D.submitFeedback(S.id, n.chat.id, { rating: c, answer: m });
+          throw new D("Chat is not initialized");
+        return d.track("agent-feedback", { rating: c, hasAnswer: !!m }), E.submitFeedback(S.id, n.chat.id, { rating: c, answer: m });
       },
       async speak(c) {
-        var _, b;
+        var k, b;
         function m() {
           return typeof c == "string" ? {
             type: "text",
@@ -2004,27 +2023,38 @@
             sentiment: c.sentiment
           } : c;
         }
-        const w = Pe$1(n.chatMode);
+        const w = xe$1(n.chatMode);
         if (!w && !n.streamingManager)
-          throw new I$1("Please connect to the agent first");
-        const M = m();
-        d.track("agent-speak", M), K$1.update(), n.messages && M.type === "text" && (n.messages.push({
-          id: Z$1(),
+          throw new D("Please connect to the agent first");
+        const C = m();
+        d.track("agent-speak", C), G$1.update(), n.messages && C.type === "text" && (n.messages.push({
+          id: ne$1(),
           role: "assistant",
-          content: M.input,
-          parts: pe$1(M.input),
+          content: C.input,
+          parts: ye$1(C.input),
           createdAt: (/* @__PURE__ */ new Date()).toISOString()
-        }), (_ = l.onNewMessage) == null || _.call(l, [...n.messages], "answer"));
-        const E = { duration: 0, videoId: "", status: "success" };
-        return w || !n.streamingManager ? E : await n.streamingManager.speak({
-          script: M,
+        }), (k = l.onNewMessage) == null || k.call(l, [...n.messages], "answer"));
+        const I = { duration: 0, videoId: "", status: "success" };
+        return w || !n.streamingManager ? I : await n.streamingManager.speak({
+          script: C,
           metadata: { chat_id: (b = n.chat) == null ? void 0 : b.id, agent_id: S.id }
-        }) ?? E;
+        }) ?? I;
       },
-      interrupt: ae,
-      registerClientTool: ie,
-      unregisterClientTool: T
+      interrupt: de,
+      registerClientTool: _,
+      unregisterClientTool: Y
     };
+  }
+
+  // The D-ID SDK refuses ChatMode.DirectPlayback (and ChatMode.Off) for Expressive (V4) and
+  // image-based V4 agents: those only stream through V2 sessions, which need a chat-capable mode.
+  // Functional mode still lets us call speak() with exact text, and it does not start the
+  // microphone or make the agent talk on its own, so follow-up questions behave the same.
+  const EXPRESSIVE_MODE_ERROR = 'not supported for Expressive agents';
+
+  function isExpressiveModeError(error) {
+    const message = String((error && error.message) || error || '');
+    return message.indexOf(EXPRESSIVE_MODE_ERROR) !== -1;
   }
 
   async function createDirectPlaybackAgent(
@@ -2043,13 +2073,13 @@
 
     const streamOptions = options.streamOptions || {};
 
-    const agentManager = await Kn$1(agentId, {
+    const managerOptions = (mode) => ({
       auth: {
         type: 'key',
         clientKey: clientKey
       },
 
-      mode: L$1.DirectPlayback,
+      mode,
 
       streamOptions,
 
@@ -2071,6 +2101,27 @@
         ...(options.callbacks || {})
       }
     });
+
+    let agentManager;
+
+    try {
+      // Talks (V2) and Clips (V3) agents keep the original DirectPlayback behaviour.
+      agentManager = await Yn$1(
+        agentId,
+        managerOptions(options.mode || L$1.DirectPlayback)
+      );
+    } catch (error) {
+      if (options.mode || !isExpressiveModeError(error)) {
+        throw error;
+      }
+
+      console.log('[FireLine Prep] Expressive (V4) agent detected; using Functional mode for speak()');
+
+      agentManager = await Yn$1(
+        agentId,
+        managerOptions(L$1.Functional)
+      );
+    }
 
     await agentManager.connect();
 
@@ -2094,60 +2145,60 @@
     });
   }
 
-  function un$1() {
+  function ln$1() {
     try {
       return Intl.DateTimeFormat().resolvedOptions().timeZone ?? "";
     } catch {
       return "";
     }
   }
-  function dn$1() {
+  function pn$1() {
     if (typeof navigator > "u")
       return "";
     const r = navigator.userAgent ?? "", l = (navigator.platform ?? "").toLowerCase();
-    let s = "Unknown";
-    /android/i.test(r) ? s = "Android" : /iphone|ipad|ipod/i.test(r) ? s = "iOS" : l.includes("win") ? s = "Windows" : l.includes("mac") ? s = "Mac OS X" : l.includes("linux") && (s = "Linux");
-    const i = s === "Android" || s === "iOS" || /Mobi/i.test(r);
-    return `${s}, ${i ? "Mobile" : "Desktop"}`;
+    let u = "Unknown";
+    /android/i.test(r) ? u = "Android" : /iphone|ipad|ipod/i.test(r) ? u = "iOS" : l.includes("win") ? u = "Windows" : l.includes("mac") ? u = "Mac OS X" : l.includes("linux") && (u = "Linux");
+    const i = u === "Android" || u === "iOS" || /Mobi/i.test(r);
+    return `${u}, ${i ? "Mobile" : "Desktop"}`;
   }
-  function ln$1() {
-    const r = {}, l = un$1();
+  function fn$1() {
+    const r = {}, l = ln$1();
     l && (r.timezone = l);
-    const s = dn$1();
-    return s && (r.device = s), r;
+    const u = pn$1();
+    return u && (r.device = u), r;
   }
-  function pn$1(r, l, s, i) {
-    const I = vt$1(r, `${l}/v2/agents/${s}`, i);
+  function gn$1(r, l, u, i) {
+    const I = Ct$1(r, `${l}/v2/agents/${u}`, i);
     return {
-      async createStream(g) {
-        return I.post("/sessions", g);
+      async createStream(h) {
+        return I.post("/sessions", h);
       }
     };
   }
-  const fn$1 = {
-    [k.ChatAnswer]: F.Answer,
-    [k.ChatPartial]: F.Partial
-  }, ye$1 = 2e4, hn$1 = [];
-  let te;
-  function be$1() {
-    return te ?? (te = Promise.resolve().then(function () { return livekitClient_esmQkbCKsng; }).catch(() => {
-      throw te = void 0, new Error(
+  const hn$1 = {
+    [T.ChatAnswer]: F.Answer,
+    [T.ChatPartial]: F.Partial
+  }, be$1 = 2e4, mn$1 = [];
+  let te$1;
+  function Re$1() {
+    return te$1 ?? (te$1 = Promise.resolve().then(function () { return livekitClient_esmCxTfqbSV; }).catch(() => {
+      throw te$1 = void 0, new Error(
         "LiveKit client is required for this streaming manager. Please install it using: npm install livekit-client"
       );
-    })), te;
+    })), te$1;
   }
-  function yn$1() {
-    be$1().catch(() => {
+  function bn$1() {
+    Re$1().catch(() => {
     });
   }
-  const gn$1 = {
-    excellent: ge$1.Strong,
-    good: ge$1.Strong,
-    poor: ge$1.Weak,
-    lost: ge$1.Unknown,
-    unknown: ge$1.Unknown
-  }, j$1 = (r = "Stream Error") => new pt$1(r), mn$1 = new TextDecoder();
-  function Cn$1(r) {
+  const Cn$1 = {
+    excellent: pe$1.Strong,
+    good: pe$1.Strong,
+    poor: pe$1.Weak,
+    lost: pe$1.Unknown,
+    unknown: pe$1.Unknown
+  }, N = (r = "Stream Error") => new yt$1(r), Sn$1 = new TextDecoder();
+  function vn$1(r) {
     return {
       callId: r.call_id,
       name: r.name,
@@ -2158,10 +2209,11 @@
       interruptible: r.interruptible === true,
       executionMode: r.execution_mode === "async" ? "async" : "blocking",
       ...r.turn_id !== void 0 ? { turnId: r.turn_id } : {},
+      ...r.unlisted === true ? { unlisted: true } : {},
       timestamp: r.timestamp
     };
   }
-  function we$1(r) {
+  function Pe$1(r) {
     return {
       callId: r.call_id,
       name: r.name,
@@ -2169,26 +2221,27 @@
       output: r.output,
       durationMs: r.duration_ms,
       extra: r.extra,
+      ...r.unlisted === true ? { unlisted: true } : {},
       timestamp: r.timestamp
     };
   }
-  function Sn$1(r) {
-    var s;
-    const l = (s = r.extra) == null ? void 0 : s.error;
+  function Tn$1(r) {
+    var u;
+    const l = (u = r.extra) == null ? void 0 : u.error;
     return typeof (l == null ? void 0 : l.message) == "string" && l.message ? l.message : typeof r.output == "string" && r.output ? r.output : void 0;
   }
-  function vn$1(r) {
-    const l = Sn$1(r);
+  function yn$1(r) {
+    const l = Tn$1(r);
     return {
-      ...we$1(r),
+      ...Pe$1(r),
       output: r.output,
       ...l !== void 0 ? { error: l } : {}
     };
   }
-  function Ae$1(r, l) {
-    return async (s) => {
+  function Ee$1(r, l) {
+    return async (u) => {
       try {
-        return await l(s);
+        return await l(u);
       } catch (i) {
         throw i instanceof r ? i : new r(
           r.ErrorCode.APPLICATION_ERROR,
@@ -2197,261 +2250,270 @@
       }
     };
   }
-  function Ee$1(r, l, s) {
+  function we$1(r, l, u) {
     var i, I;
-    throw l("Failed to connect to LiveKit room:", r), (i = s.onConnectionStateChange) == null || i.call(s, R$1.Fail, "internal:init-error"), (I = s.onError) == null || I.call(s, r, {}), r;
+    throw l("Failed to connect to LiveKit room:", r), (i = u.onConnectionStateChange) == null || i.call(u, R$1.Fail, "internal:init-error"), (I = u.onError) == null || I.call(u, r, {}), r;
   }
-  async function An$1(r, l, s) {
-    var he;
-    const i = hn$2(s.debug || false, "LiveKitStreamingManager"), { Room: I, RoomEvent: g, ConnectionState: M, RpcError: ie, Track: oe } = await be$1(), { callbacks: t, auth: Re, baseURL: Pe, analytics: re } = s;
-    let c = null, y = false;
-    const ae = H$1.Fluent;
+  async function En$1(r, l, u) {
+    var me;
+    const i = vn$2(u.debug || false, "LiveKitStreamingManager"), { Room: I, RoomEvent: h, ConnectionState: M$1, RpcError: ie, Track: oe } = await Re$1(), { callbacks: t, auth: Le, baseURL: Ie, analytics: re } = u;
+    let c = null, T$1 = false;
+    const ae = W$1.Fluent;
     let R = null;
     const P = { isPublishing: false, publication: null }, W = { isPublishing: false, publication: null };
-    let m = null, v = null, N = null, D = false;
+    let m = null, v = null, U = null, D = false;
     c = new I({
       adaptiveStream: false,
       // Must be false to use mediaStreamTrack directly
       dynacast: true
     });
-    for (const [e, n] of s.rpcMethods ?? [])
-      c.registerRpcMethod(e, Ae$1(ie, n));
-    let b = null, L = we$2.Idle, q = true;
-    const T = /* @__PURE__ */ new Map();
+    for (const [e, n] of u.rpcMethods ?? [])
+      c.registerRpcMethod(e, Ee$1(ie, n));
+    let E = null, L = ve$1.Idle, q = true;
+    const y = /* @__PURE__ */ new Map();
     let K = null, H = null;
-    const Le = pn$1(Re, Pe || ke$1, r, t.onError);
-    let k$1, _, x, ce = true;
+    const Me = gn$1(Le, Ie || _e$1, r, t.onError);
+    let k, _, $, ce = true;
     try {
-      const e = await Le.createStream({
+      const e = await Me.createStream({
         transport: l.transport,
         chat_persist: l.chat_persist ?? !1,
-        verbose: s.verbose ?? !1
+        verbose: u.verbose ?? !1
       }), { id: n, session_token: o, session_url: a, interrupt_enabled: d } = e;
-      (he = t.onStreamCreated) == null || he.call(t, { sessionId: n, streamId: n, agentId: r }), k$1 = n, _ = o, x = a, ce = d ?? !0, await c.prepareConnection(x, _);
+      (me = t.onStreamCreated) == null || me.call(t, { sessionId: n, streamId: n, agentId: r }), k = n, _ = o, $ = a, ce = d ?? !0, await c.prepareConnection($, _);
     } catch (e) {
-      Ee$1(e, i, t);
+      we$1(e, i, t);
     }
-    if (!x || !_ || !k$1)
+    if (!$ || !_ || !k)
       return Promise.reject(new Error("Failed to initialize LiveKit stream"));
     const F$1 = (e) => {
       var n;
-      return (n = t.onError) == null ? void 0 : n.call(t, e, { sessionId: k$1 });
+      return (n = t.onError) == null ? void 0 : n.call(t, e, { sessionId: k });
     };
-    c.on(g.ConnectionStateChanged, ke).on(g.ConnectionQualityChanged, _e).on(g.ParticipantConnected, xe).on(g.ParticipantDisconnected, $e).on(g.TrackSubscribed, Ke).on(g.TrackUnsubscribed, Fe).on(g.DataReceived, Be).on(g.MediaDevicesError, Je).on(g.TranscriptionReceived, Ie).on(g.EncryptionError, Qe).on(g.TrackSubscriptionFailed, We);
-    function Ie(e, n) {
-      n != null && n.isLocal && K$1.update();
+    c.on(h.ConnectionStateChanged, $e).on(h.ConnectionQualityChanged, xe).on(h.ParticipantConnected, De).on(h.ParticipantDisconnected, Ke).on(h.TrackSubscribed, Ve).on(h.TrackUnsubscribed, Oe).on(h.DataReceived, Qe).on(h.MediaDevicesError, We).on(h.TranscriptionReceived, ke).on(h.EncryptionError, qe).on(h.TrackSubscriptionFailed, He);
+    function ke(e, n) {
+      n != null && n.isLocal && G$1.update();
     }
-    async function Me() {
-      const e = ln$1();
+    async function ue(e) {
       if (!(!c || Object.keys(e).length === 0))
         try {
           await c.localParticipant.setAttributes(e);
         } catch (n) {
-          i("Failed to set user context attributes", n);
+          i("Failed to set participant attributes", n);
         }
     }
+    function se() {
+      return ue({
+        ...fn$1(),
+        ...Object.fromEntries(u.participantAttributes ?? [])
+      });
+    }
+    function _e(e) {
+      return T$1 ? ue(e) : (i("Room is not connected for setting attributes"), Promise.resolve());
+    }
     try {
-      await c.connect(x, _), i("LiveKit room joined successfully"), Me(), b = setTimeout(() => {
+      await c.connect($, _), i("LiveKit room joined successfully"), se(), E = setTimeout(() => {
         i(
-          `Track subscription timeout - no track subscribed within ${ye$1 / 1e3} seconds after connect`
-        ), b = null;
-        const e = j$1("Track subscription timeout");
+          `Track subscription timeout - no track subscribed within ${be$1 / 1e3} seconds after connect`
+        ), E = null;
+        const e = N("Track subscription timeout");
         re.track("connectivity-error", {
-          error: xe$1(e),
-          sessionId: k$1
+          error: je$1(e),
+          sessionId: k
         }), F$1(e), ee("internal:track-subscription-timeout");
-      }, ye$1);
+      }, be$1);
     } catch (e) {
-      Ee$1(e, i, t);
+      we$1(e, i, t);
     }
     re.enrich({
       "stream-type": ae
     });
-    function ke(e) {
+    function $e(e) {
       var n, o, a, d;
       switch (i("Connection state changed:", e), e) {
-        case M.Connecting:
+        case M$1.Connecting:
           i("CALLBACK: onConnectionStateChange(Connecting)"), (n = t.onConnectionStateChange) == null || n.call(t, R$1.Connecting, "livekit:connecting");
           break;
-        case M.Connected:
-          i("LiveKit room connected successfully"), y = true;
+        case M$1.Connected:
+          i("LiveKit room connected successfully"), T$1 = true;
           break;
-        case M.Disconnected:
-          i("LiveKit room disconnected"), y = false, D = false, P.publication = null, W.publication = null, (o = t.onConnectionStateChange) == null || o.call(
+        case M$1.Disconnected:
+          i("LiveKit room disconnected"), T$1 = false, D = false, P.publication = null, W.publication = null, (o = t.onConnectionStateChange) == null || o.call(
             t,
             R$1.Disconnected,
             H ?? "livekit:disconnected"
           );
           break;
-        case M.Reconnecting:
+        case M$1.Reconnecting:
           i("LiveKit room reconnecting..."), (a = t.onConnectionStateChange) == null || a.call(t, R$1.Connecting, "livekit:reconnecting");
           break;
-        case M.SignalReconnecting:
+        case M$1.SignalReconnecting:
           i("LiveKit room signal reconnecting..."), (d = t.onConnectionStateChange) == null || d.call(t, R$1.Connecting, "livekit:signal-reconnecting");
           break;
       }
     }
-    function _e(e, n) {
+    function xe(e, n) {
       var o;
-      i("Connection quality:", e), n != null && n.isLocal && ((o = t.onConnectivityStateChange) == null || o.call(t, gn$1[e]));
+      i("Connection quality:", e), n != null && n.isLocal && ((o = t.onConnectivityStateChange) == null || o.call(t, Cn$1[e]));
     }
-    function xe(e) {
+    function De(e) {
       i("Participant connected:", e.identity);
     }
-    function $e(e) {
+    function Ke(e) {
       i("Participant disconnected:", e.identity), ee("livekit:participant-disconnected");
     }
-    function De() {
+    function Fe() {
       var e;
-      N !== C$1.Start && (i("CALLBACK: onVideoStateChange(Start)"), N = C$1.Start, (e = t.onVideoStateChange) == null || e.call(t, C$1.Start));
+      U !== M.Start && (i("CALLBACK: onVideoStateChange(Start)"), U = M.Start, (e = t.onVideoStateChange) == null || e.call(t, M.Start));
     }
-    function se(e) {
+    function de(e) {
       var n;
-      N !== C$1.Stop && (i("CALLBACK: onVideoStateChange(Stop)"), N = C$1.Stop, (n = t.onVideoStateChange) == null || n.call(t, C$1.Stop, e));
+      U !== M.Stop && (i("CALLBACK: onVideoStateChange(Stop)"), U = M.Stop, (n = t.onVideoStateChange) == null || n.call(t, M.Stop, e));
     }
-    function Ke(e, n, o) {
-      var d, p, u;
+    function Ve(e, n, o) {
+      var d, p, s;
       i(`Track subscribed: ${e.kind} from ${o.identity}`);
       const a = e.mediaStreamTrack;
       if (!a) {
         i(`No mediaStreamTrack available for ${e.kind}`);
         return;
       }
-      R ? (R.addTrack(a), i(`Added ${e.kind} track to shared MediaStream`)) : (R = new MediaStream([a]), i(`Created shared MediaStream with ${e.kind} track`)), e.kind === "audio" && (v = Wn$1(
+      R ? (R.addTrack(a), i(`Added ${e.kind} track to shared MediaStream`)) : (R = new MediaStream([a]), i(`Created shared MediaStream with ${e.kind} track`)), e.kind === "audio" && (v = Xn$1(
         () => e.getRTCStatsReport(),
-        ({ sttLatency: h, serviceLatency: C }) => {
-          var ge, me, Ce;
-          const V = K$1.get(!0);
+        ({ sttLatency: g, serviceLatency: C }) => {
+          var Ce, Se, ve;
+          const V = G$1.get(!0);
           let O = 0;
-          if (h) {
-            const Se = ((me = (ge = m == null ? void 0 : m.getReport()) == null ? void 0 : ge.webRTCStats) == null ? void 0 : me.avgRtt) ?? 0;
-            O = Se > 0 ? Math.round(Se * 1e3) : 0;
+          if (g) {
+            const Te = ((Se = (Ce = m == null ? void 0 : m.getReport()) == null ? void 0 : Ce.webRTCStats) == null ? void 0 : Se.avgRtt) ?? 0;
+            O = Te > 0 ? Math.round(Te * 1e3) : 0;
           }
-          const $ = V > 0 ? V + (h ?? 0) + O : void 0, A = $ !== void 0 && C !== void 0 ? $ - C : void 0;
-          (Ce = t.onFirstAudioDetected) == null || Ce.call(t, { latency: $, networkLatency: A });
+          const x = V > 0 ? V + (g ?? 0) + O : void 0, A = x !== void 0 && C !== void 0 ? x - C : void 0;
+          (ve = t.onFirstAudioDetected) == null || ve.call(t, { latency: x, networkLatency: A });
         }
-      )), e.kind === "video" && ((d = t.onStreamReady) == null || d.call(t), i("CALLBACK: onSrcObjectReady"), (p = t.onSrcObjectReady) == null || p.call(t, R), D || (D = true, i("CALLBACK: onConnectionStateChange(Connected)"), (u = t.onConnectionStateChange) == null || u.call(t, R$1.Connected, "livekit:track-subscribed")), m = Rn$1(
+      )), e.kind === "video" && ((d = t.onStreamReady) == null || d.call(t), i("CALLBACK: onSrcObjectReady"), (p = t.onSrcObjectReady) == null || p.call(t, R), D || (D = true, i("CALLBACK: onConnectionStateChange(Connected)"), (s = t.onConnectionStateChange) == null || s.call(t, R$1.Connected, "livekit:track-subscribed")), m = kn$1(
         () => e.getRTCStatsReport(),
-        () => y,
-        Jn$1,
-        (h, C) => {
-          i(`Video state change: ${h}`), h === C$1.Start ? (b && (clearTimeout(b), b = null, i("Track subscription timeout cleared")), De()) : h === C$1.Stop && se(C);
+        () => T$1,
+        qn$1,
+        (g, C) => {
+          i(`Video state change: ${g}`), g === M.Start ? (E && (clearTimeout(E), E = null, i("Track subscription timeout cleared")), Fe()) : g === M.Stop && de(C);
         }
       ), m.start());
     }
-    function Fe(e, n, o) {
-      i(`Track unsubscribed: ${e.kind} from ${o.identity}`), e.kind === "audio" && (v == null || v.destroy(), v = null), e.kind === "video" && (se((m == null ? void 0 : m.getReport()) ?? void 0), m == null || m.stop(), m = null);
+    function Oe(e, n, o) {
+      i(`Track unsubscribed: ${e.kind} from ${o.identity}`), e.kind === "audio" && (v == null || v.destroy(), v = null), e.kind === "video" && (de((m == null ? void 0 : m.getReport()) ?? void 0), m == null || m.stop(), m = null);
     }
-    function ue(e, n) {
+    function le(e, n) {
       var a;
-      const o = fn$1[e];
+      const o = hn$1[e];
       o && ((a = t.onMessage) == null || a.call(t, o, { event: o, ...n }));
     }
     function G(e, n) {
       var o, a, d, p;
-      if (e === k.ToolCallStarted) {
-        const u = Cn$1(n);
-        T.set(u.callId, {
+      if (e === T.ToolCallStarted) {
+        const s = vn$1(n);
+        y.set(s.callId, {
           call: {
-            callId: u.callId,
-            name: u.name,
-            executionMode: u.executionMode
+            callId: s.callId,
+            name: s.name,
+            executionMode: s.executionMode,
+            ...s.unlisted ? { unlisted: true } : {}
           },
-          interruptible: u.interruptible,
-          turnId: u.turnId ?? K
-        }), z(), B(), L = we$2.ToolActive, (o = t.onAgentActivityStateChange) == null || o.call(t, we$2.ToolActive), (a = t.onToolEvent) == null || a.call(t, Be$1.Started, u);
+          interruptible: s.interruptible,
+          turnId: s.turnId ?? K
+        }), z(), B(), L = ve$1.ToolActive, (o = t.onAgentActivityStateChange) == null || o.call(t, ve$1.ToolActive), (a = t.onToolEvent) == null || a.call(t, Ne$1.Started, s);
         return;
       }
-      if (e === k.ToolCallDone) {
-        const u = we$1(n);
-        de(u.callId), (d = t.onToolEvent) == null || d.call(t, Be$1.Done, u);
+      if (e === T.ToolCallDone) {
+        const s = Pe$1(n);
+        pe(s.callId), (d = t.onToolEvent) == null || d.call(t, Ne$1.Done, s);
         return;
       }
-      if (e === k.ToolCallError) {
-        const u = vn$1(n);
-        de(u.callId), (p = t.onToolEvent) == null || p.call(t, Be$1.Error, u);
+      if (e === T.ToolCallError) {
+        const s = yn$1(n);
+        pe(s.callId), (p = t.onToolEvent) == null || p.call(t, Ne$1.Error, s);
       }
     }
-    function de(e) {
-      T.delete(e) && (z(), B());
+    function pe(e) {
+      y.delete(e) && (z(), B());
     }
-    function Ve(e) {
+    function je(e) {
       let n = false;
-      for (const [o, a] of T)
-        a.call.executionMode === "blocking" && (e !== null && a.turnId !== null && a.turnId !== e || (T.delete(o), n = true));
+      for (const [o, a] of y)
+        a.call.executionMode === "blocking" && (e !== null && a.turnId !== null && a.turnId !== e || (y.delete(o), n = true));
       n && (z(), B());
     }
     function z() {
       var n;
-      const e = ![...T.values()].some(({ call: o }) => o.executionMode === "blocking");
+      const e = ![...y.values()].some(({ call: o }) => o.executionMode === "blocking");
       e !== q && (q = e, (n = t.onInterruptibleChange) == null || n.call(t, e));
     }
     function B() {
       var e;
       (e = t.onRunningToolCallsChange) == null || e.call(
         t,
-        T.size === 0 ? hn$1 : [...T.values()].map(({ call: n }) => n)
+        y.size === 0 ? mn$1 : [...y.values()].map(({ call: n }) => n)
       );
     }
-    function Oe(e, n) {
+    function Ne(e, n) {
       var o, a, d;
-      if (e === k.StreamVideoCreated) {
-        L = we$2.Talking, (o = t.onAgentActivityStateChange) == null || o.call(t, we$2.Talking), v == null || v.arm({
+      if (e === T.StreamVideoCreated) {
+        L = ve$1.Talking, (o = t.onAgentActivityStateChange) == null || o.call(t, ve$1.Talking), v == null || v.arm({
           sttLatency: (a = n == null ? void 0 : n.stt) == null ? void 0 : a.latency,
           serviceLatency: n == null ? void 0 : n.serviceLatency
         });
         return;
       }
-      if (T.size > 0) {
-        L !== we$2.ToolActive && (L = we$2.ToolActive, (d = t.onAgentActivityStateChange) == null || d.call(t, we$2.ToolActive));
+      if (y.size > 0) {
+        L !== ve$1.ToolActive && (L = ve$1.ToolActive, (d = t.onAgentActivityStateChange) == null || d.call(t, ve$1.ToolActive));
         return;
       }
     }
     function J(e, n) {
-      var p, u, h, C;
-      const o = ((u = (p = m == null ? void 0 : m.getReport()) == null ? void 0 : p.webRTCStats) == null ? void 0 : u.avgRtt) ?? 0, a = o > 0 ? Math.round(o / 2 * 1e3) : 0, d = { ...n, downstreamNetworkLatency: a };
-      s.debug && ((h = n == null ? void 0 : n.metadata) != null && h.sentiment) && (d.sentiment = {
+      var p, s, g, C;
+      const o = ((s = (p = m == null ? void 0 : m.getReport()) == null ? void 0 : p.webRTCStats) == null ? void 0 : s.avgRtt) ?? 0, a = o > 0 ? Math.round(o / 2 * 1e3) : 0, d = { ...n, downstreamNetworkLatency: a };
+      u.debug && ((g = n == null ? void 0 : n.metadata) != null && g.sentiment) && (d.sentiment = {
         id: n.metadata.sentiment.id,
         name: n.metadata.sentiment.sentiment
-      }), (C = t.onMessage) == null || C.call(t, e, d), Oe(e, n);
+      }), (C = t.onMessage) == null || C.call(t, e, d), Ne(e, n);
     }
     function Ue(e, n) {
       var o;
       (o = t.onMessage) == null || o.call(t, F.Transcribe, { event: F.Transcribe, ...n }), queueMicrotask(() => {
         var a;
-        (a = t.onAgentActivityStateChange) == null || a.call(t, we$2.Loading);
+        (a = t.onAgentActivityStateChange) == null || a.call(t, ve$1.Loading);
       });
     }
-    function je(e, n) {
+    function ze(e, n) {
       var o;
-      K = (n == null ? void 0 : n.turn_id) ?? null, L = we$2.Loading, (o = t.onAgentActivityStateChange) == null || o.call(t, we$2.Loading);
+      K = (n == null ? void 0 : n.turn_id) ?? null, L = ve$1.Loading, (o = t.onAgentActivityStateChange) == null || o.call(t, ve$1.Loading);
     }
-    function Ne(e, n) {
+    function Be(e, n) {
       var a;
       const o = (n == null ? void 0 : n.turn_id) ?? null;
-      K !== null && o !== null && o < K || (Ve(o), L = we$2.Idle, (a = t.onAgentActivityStateChange) == null || a.call(t, we$2.Idle));
+      K !== null && o !== null && o < K || (je(o), L = ve$1.Idle, (a = t.onAgentActivityStateChange) == null || a.call(t, ve$1.Idle));
     }
-    function le(e, n) {
+    function fe(e, n) {
       H = (n == null ? void 0 : n.reason) ?? null;
     }
-    const ze = {
-      [k.ChatAnswer]: ue,
-      [k.ChatPartial]: ue,
-      [k.ToolCallStarted]: G,
-      [k.ToolCallDone]: G,
-      [k.ToolCallError]: G,
-      [k.StreamVideoCreated]: J,
-      [k.StreamVideoDone]: J,
-      [k.StreamVideoError]: J,
-      [k.StreamVideoRejected]: J,
-      [k.ChatAudioTranscribed]: Ue,
-      [k.TurnStarted]: je,
-      [k.TurnEnded]: Ne,
-      [k.StreamDone]: le,
-      [k.StreamFailed]: le
+    const Je = {
+      [T.ChatAnswer]: le,
+      [T.ChatPartial]: le,
+      [T.ToolCallStarted]: G,
+      [T.ToolCallDone]: G,
+      [T.ToolCallError]: G,
+      [T.StreamVideoCreated]: J,
+      [T.StreamVideoDone]: J,
+      [T.StreamVideoError]: J,
+      [T.StreamVideoRejected]: J,
+      [T.ChatAudioTranscribed]: Ue,
+      [T.TurnStarted]: ze,
+      [T.TurnEnded]: Be,
+      [T.StreamDone]: fe,
+      [T.StreamFailed]: fe
     };
-    function Be(e, n, o, a) {
-      const d = mn$1.decode(e);
+    function Qe(e, n, o, a) {
+      const d = Sn$1.decode(e);
       let p;
       try {
         p = JSON.parse(d);
@@ -2459,26 +2521,26 @@
         i("Failed to parse data channel message:", C);
         return;
       }
-      const u = a || p.subject;
-      if (i("Data received:", { subject: u, data: p }), !u) return;
-      const h = ze[u];
-      if (h)
+      const s = a || p.subject;
+      if (i("Data received:", { subject: s, data: p }), !s) return;
+      const g = Je[s];
+      if (g)
         try {
-          h(u, p);
+          g(s, p);
         } catch (C) {
-          console.warn("[LiveKitStreamingManager] Data channel handler failed", { subject: u, error: C });
+          console.warn("[LiveKitStreamingManager] Data channel handler failed", { subject: s, error: C });
         }
     }
-    function Je(e) {
-      i("Media devices error:", e), F$1(j$1());
+    function We(e) {
+      i("Media devices error:", e), F$1(N());
     }
-    function Qe(e) {
-      i("Encryption error:", e), F$1(j$1());
+    function qe(e) {
+      i("Encryption error:", e), F$1(N());
     }
-    function We(e, n, o) {
+    function He(e, n, o) {
       i("Track subscription failed:", { trackSid: e, participant: n, reason: o });
     }
-    function qe(e, n, o) {
+    function Ge(e, n, o) {
       for (const [a, d] of o)
         if (d.source === n && d.track) {
           const p = d.track.mediaStreamTrack;
@@ -2487,39 +2549,39 @@
         }
       return null;
     }
-    async function pe(e, n, o, a, d, p) {
-      var V, O, $;
-      if (!y || !c)
+    async function ge(e, n, o, a, d, p) {
+      var V, O, x;
+      if (!T$1 || !c)
         throw i(`Room is not connected, cannot publish ${a} stream`), new Error("Room is not connected");
       if (e.isPublishing) {
         i(`${a} publish already in progress, skipping`);
         return;
       }
-      const u = o(n);
-      if (u.length === 0)
+      const s = o(n);
+      if (s.length === 0)
         throw new Error(`No ${a} track found in the provided MediaStream`);
-      const h = u[0], C = qe(h, a, d());
+      const g = s[0], C = Ge(g, a, d());
       if (C) {
         i(`${a} track is already published, skipping`, {
-          trackId: h.id,
+          trackId: g.id,
           publishedTrackId: (O = (V = C.track) == null ? void 0 : V.mediaStreamTrack) == null ? void 0 : O.id
         }), e.publication = C;
         return;
       }
-      if (($ = e.publication) != null && $.track) {
+      if ((x = e.publication) != null && x.track) {
         const A = e.publication.track.mediaStreamTrack;
-        A !== h && (A == null ? void 0 : A.id) !== h.id && (i(`Unpublishing existing ${a} track before publishing new one`), await p());
+        A !== g && (A == null ? void 0 : A.id) !== g.id && (i(`Unpublishing existing ${a} track before publishing new one`), await p());
       }
-      i(`Publishing ${a} track from provided MediaStream`, { trackId: h.id }), e.isPublishing = true;
+      i(`Publishing ${a} track from provided MediaStream`, { trackId: g.id }), e.isPublishing = true;
       try {
-        e.publication = await c.localParticipant.publishTrack(h, { source: a }), i(`${a} track published successfully`, { trackSid: e.publication.trackSid });
+        e.publication = await c.localParticipant.publishTrack(g, { source: a }), i(`${a} track published successfully`, { trackSid: e.publication.trackSid });
       } catch (A) {
         throw i(`Failed to publish ${a} track:`, A), A;
       } finally {
         e.isPublishing = false;
       }
     }
-    async function fe(e, n) {
+    async function he(e, n) {
       if (!(!e.publication || !e.publication.track))
         try {
           c && (await c.localParticipant.unpublishTrack(e.publication.track, !1), i(`${n} track unpublished`));
@@ -2529,8 +2591,8 @@
           e.publication = null;
         }
     }
-    async function He(e) {
-      return pe(
+    async function Xe(e) {
+      return ge(
         P,
         e,
         (n) => n.getAudioTracks(),
@@ -2540,10 +2602,10 @@
       );
     }
     async function X() {
-      return fe(P, "Microphone");
+      return he(P, "Microphone");
     }
-    async function Ge(e) {
-      if (!y || !c)
+    async function Ze(e) {
+      if (!T$1 || !c)
         throw i("Cannot replace microphone track: room is not connected"), new Error("Room is not connected");
       if (e.kind !== "audio")
         throw i("Cannot replace microphone track: not an audio track", { kind: e.kind }), new Error("Microphone track must be an audio track");
@@ -2558,8 +2620,8 @@
         P.isPublishing = false;
       }
     }
-    async function Xe(e) {
-      return pe(
+    async function Ye(e) {
+      return ge(
         W,
         e,
         (n) => n.getVideoTracks(),
@@ -2569,50 +2631,50 @@
       );
     }
     async function Z() {
-      return fe(W, "Camera");
+      return he(W, "Camera");
     }
-    function Ze() {
+    function en() {
       R && (R.getTracks().forEach((e) => e.stop()), R = null);
     }
     async function Y(e, n) {
-      if (!y || !c) {
-        i("Room is not connected for sending messages"), F$1(j$1());
+      if (!T$1 || !c) {
+        i("Room is not connected for sending messages"), F$1(N());
         return;
       }
       try {
         await c.localParticipant.sendText(n, { topic: e }), i("Message sent successfully:", n);
       } catch (o) {
-        i("Failed to send message:", o), F$1(j$1());
+        i("Failed to send message:", o), F$1(N());
       }
     }
     async function ee(e) {
       var n, o;
-      b && (clearTimeout(b), b = null), v == null || v.destroy(), v = null, c && ((n = t.onConnectionStateChange) == null || n.call(t, R$1.Disconnecting, e), await Promise.all([X(), Z()]), await c.disconnect()), Ze(), y = false, D = false, T.size > 0 && (T.clear(), z(), B()), K = null, (o = t.onAgentActivityStateChange) == null || o.call(t, we$2.Idle), L = we$2.Idle;
+      E && (clearTimeout(E), E = null), v == null || v.destroy(), v = null, c && ((n = t.onConnectionStateChange) == null || n.call(t, R$1.Disconnecting, e), await Promise.all([X(), Z()]), await c.disconnect()), en(), T$1 = false, D = false, y.size > 0 && (y.clear(), z(), B()), K = null, (o = t.onAgentActivityStateChange) == null || o.call(t, ve$1.Idle), L = ve$1.Idle;
     }
     return {
       speak(e) {
         const n = typeof e == "string" ? e : JSON.stringify(e);
-        return Y(Re$1.Speak, n);
+        return Y(Ie$1.Speak, n);
       },
       disconnect: () => ee("user:disconnect"),
       async reconnect() {
         var e, n;
-        if ((c == null ? void 0 : c.state) === M.Connected) {
+        if ((c == null ? void 0 : c.state) === M$1.Connected) {
           i("Room is already connected");
           return;
         }
-        if (!c || !x || !_)
+        if (!c || !$ || !_)
           throw i("Cannot reconnect: missing room, URL or token"), new Error("Cannot reconnect: session not available");
         i("Reconnecting to LiveKit room, state:", c.state), D = false, H = null, (e = t.onConnectionStateChange) == null || e.call(t, R$1.Connecting, "user:reconnect");
         try {
-          if (await c.connect(x, _), i("Room reconnected"), y = !0, c.remoteParticipants.size === 0) {
+          if (await c.connect($, _), i("Room reconnected"), T$1 = !0, se(), c.remoteParticipants.size === 0) {
             if (i("Waiting for agent to join..."), !await new Promise((a) => {
               const d = setTimeout(() => {
-                c == null || c.off(g.ParticipantConnected, p), a(!1);
+                c == null || c.off(h.ParticipantConnected, p), a(!1);
               }, 5e3), p = () => {
-                clearTimeout(d), c == null || c.off(g.ParticipantConnected, p), a(!0);
+                clearTimeout(d), c == null || c.off(h.ParticipantConnected, p), a(!0);
               };
-              c == null || c.on(g.ParticipantConnected, p);
+              c == null || c.on(h.ParticipantConnected, p);
             }))
               throw i("Agent did not join within timeout"), await c.disconnect(), new Error("Agent did not rejoin the room");
             i("Agent joined, reconnection successful");
@@ -2622,22 +2684,23 @@
         }
       },
       sendDataChannelMessage: Y,
-      publishMicrophoneStream: He,
+      setParticipantAttributes: _e,
+      publishMicrophoneStream: Xe,
       unpublishMicrophoneStream: X,
-      replaceMicrophoneTrack: Ge,
-      publishCameraStream: Xe,
+      replaceMicrophoneTrack: Ze,
+      publishCameraStream: Ye,
       unpublishCameraStream: Z,
       interrupt(e) {
-        return e === "text" || !y || !c ? false : (Y(Re$1.Interrupt, ""), true);
+        return e === "text" || !T$1 || !c ? false : (Y(Ie$1.Interrupt, ""), true);
       },
       registerRpcMethod(e, n) {
-        c == null || c.registerRpcMethod(e, Ae$1(ie, n));
+        c == null || c.registerRpcMethod(e, Ee$1(ie, n));
       },
       unregisterRpcMethod(e) {
         c == null || c.unregisterRpcMethod(e);
       },
-      sessionId: k$1,
-      streamId: k$1,
+      sessionId: k,
+      streamId: k,
       streamType: ae,
       interruptAvailable: ce,
       // A getter, not a snapshot: currentInterruptible changes as blocking tool calls come and go.
@@ -2647,13 +2710,13 @@
     };
   }
 
-  var livekitManagerCWngBsPu = /*#__PURE__*/Object.freeze({
+  var livekitManagerCz4AiwRS = /*#__PURE__*/Object.freeze({
     __proto__: null,
-    createLiveKitStreamingManager: An$1,
-    preloadLiveKit: yn$1
+    createLiveKitStreamingManager: En$1,
+    preloadLiveKit: bn$1
   });
 
-  function Hc(i, e) {
+  function Gc(i, e) {
     return e.forEach(function(t) {
       t && typeof t != "string" && !Array.isArray(t) && Object.keys(t).forEach(function(n) {
         if (n !== "default" && !(n in i)) {
@@ -2665,15 +2728,15 @@
       });
     }), Object.freeze(i);
   }
-  var Kc = Object.defineProperty, Gc = (i, e, t) => e in i ? Kc(i, e, {
+  var Jc = Object.defineProperty, zc = (i, e, t) => e in i ? Jc(i, e, {
     enumerable: true,
     configurable: true,
     writable: true,
     value: t
-  }) : i[e] = t, ur = (i, e, t) => Gc(i, typeof e != "symbol" ? e + "" : e, t);
+  }) : i[e] = t, hr = (i, e, t) => zc(i, typeof e != "symbol" ? e + "" : e, t);
   class ce {
     constructor() {
-      ur(this, "_locking"), ur(this, "_locks"), this._locking = Promise.resolve(), this._locks = 0;
+      hr(this, "_locking"), hr(this, "_locks"), this._locking = Promise.resolve(), this._locks = 0;
     }
     isLocked() {
       return this._locks > 0;
@@ -2687,40 +2750,40 @@
       return this._locking = this._locking.then(() => t), n;
     }
   }
-  function $(i, e) {
+  function Z(i, e) {
     if (!i)
       throw new Error(e);
   }
-  const Jc = 34028234663852886e22, zc = -34028234663852886e22, Yc = 4294967295, Qc = 2147483647, Xc = -2147483648;
+  const Yc = 34028234663852886e22, Qc = -34028234663852886e22, Xc = 4294967295, $c = 2147483647, Zc = -2147483648;
   function On(i) {
     if (typeof i != "number") throw new Error("invalid int 32: " + typeof i);
-    if (!Number.isInteger(i) || i > Qc || i < Xc) throw new Error("invalid int 32: " + i);
+    if (!Number.isInteger(i) || i > $c || i < Zc) throw new Error("invalid int 32: " + i);
   }
-  function $i(i) {
+  function Zi(i) {
     if (typeof i != "number") throw new Error("invalid uint 32: " + typeof i);
-    if (!Number.isInteger(i) || i > Yc || i < 0) throw new Error("invalid uint 32: " + i);
+    if (!Number.isInteger(i) || i > Xc || i < 0) throw new Error("invalid uint 32: " + i);
   }
-  function Oa(i) {
+  function Ma(i) {
     if (typeof i != "number") throw new Error("invalid float 32: " + typeof i);
-    if (Number.isFinite(i) && (i > Jc || i < zc))
+    if (Number.isFinite(i) && (i > Yc || i < Qc))
       throw new Error("invalid float 32: " + i);
   }
-  const Ma = Symbol("@bufbuild/protobuf/enum-type");
-  function $c(i) {
-    const e = i[Ma];
-    return $(e, "missing enum type on enum object"), e;
+  const Da = Symbol("@bufbuild/protobuf/enum-type");
+  function ed(i) {
+    const e = i[Da];
+    return Z(e, "missing enum type on enum object"), e;
   }
-  function Da(i, e, t, n) {
-    i[Ma] = Aa(e, t.map((s) => ({
+  function Aa(i, e, t, n) {
+    i[Da] = xa(e, t.map((s) => ({
       no: s.no,
       name: s.name,
       localName: i[s.no]
     })));
   }
-  function Aa(i, e, t) {
+  function xa(i, e, t) {
     const n = /* @__PURE__ */ Object.create(null), s = /* @__PURE__ */ Object.create(null), r = [];
     for (const a of e) {
-      const o = xa(a);
+      const o = Na(a);
       r.push(o), n[a.name] = o, s[a.no] = o;
     }
     return {
@@ -2736,20 +2799,20 @@
       }
     };
   }
-  function Zc(i, e, t) {
+  function td(i, e, t) {
     const n = {};
     for (const s of e) {
-      const r = xa(s);
+      const r = Na(s);
       n[r.localName] = r.no, n[r.no] = r.localName;
     }
-    return Da(n, i, e), n;
+    return Aa(n, i, e), n;
   }
-  function xa(i) {
+  function Na(i) {
     return "localName" in i ? i : Object.assign(Object.assign({}, i), {
       localName: i.name
     });
   }
-  class Os {
+  class Ms {
     /**
      * Compare with a message of the same type.
      * Note that this function disregards extensions and unknown fields.
@@ -2847,14 +2910,14 @@
       return Object.getPrototypeOf(this).constructor;
     }
   }
-  function ed(i, e, t, n) {
+  function nd(i, e, t, n) {
     var s;
     const r = (s = n == null ? void 0 : n.localName) !== null && s !== void 0 ? s : e.substring(e.lastIndexOf(".") + 1), a = {
       [r]: function(o) {
         i.util.initFields(this), i.util.initPartial(o, this);
       }
     }[r];
-    return Object.setPrototypeOf(a.prototype, new Os()), Object.assign(a, {
+    return Object.setPrototypeOf(a.prototype, new Ms()), Object.assign(a, {
       runtime: i,
       typeName: e,
       fields: i.util.newFieldList(t),
@@ -2872,7 +2935,7 @@
       }
     }), a;
   }
-  function td() {
+  function id() {
     let i = 0, e = 0;
     for (let n = 0; n < 28; n += 7) {
       let s = this.buf[this.pos++];
@@ -2889,7 +2952,7 @@
     }
     throw new Error("invalid varint");
   }
-  function Oi(i, e, t) {
+  function Mi(i, e, t) {
     for (let r = 0; r < 28; r = r + 7) {
       const a = i >>> r, o = !(!(a >>> 7) && e == 0), d = (o ? a | 128 : a) & 255;
       if (t.push(d), !o)
@@ -2906,7 +2969,7 @@
     }
   }
   const Mn = 4294967296;
-  function hr(i) {
+  function fr(i) {
     const e = i[0] === "-";
     e && (i = i.slice(1));
     const t = 1e6;
@@ -2915,46 +2978,46 @@
       const d = Number(i.slice(a, o));
       s *= t, n = n * t + d, n >= Mn && (s = s + (n / Mn | 0), n = n % Mn);
     }
-    return r(-24, -18), r(-18, -12), r(-12, -6), r(-6), e ? La(n, s) : Ms(n, s);
+    return r(-24, -18), r(-18, -12), r(-12, -6), r(-6), e ? Ua(n, s) : Ds(n, s);
   }
-  function nd(i, e) {
-    let t = Ms(i, e);
+  function sd(i, e) {
+    let t = Ds(i, e);
     const n = t.hi & 2147483648;
-    n && (t = La(t.lo, t.hi));
-    const s = Na(t.lo, t.hi);
+    n && (t = Ua(t.lo, t.hi));
+    const s = La(t.lo, t.hi);
     return n ? "-" + s : s;
   }
-  function Na(i, e) {
+  function La(i, e) {
     if ({
       lo: i,
       hi: e
-    } = id(i, e), e <= 2097151)
+    } = rd(i, e), e <= 2097151)
       return String(Mn * e + i);
     const t = i & 16777215, n = (i >>> 24 | e << 8) & 16777215, s = e >> 16 & 65535;
     let r = t + n * 6777216 + s * 6710656, a = n + s * 8147497, o = s * 2;
     const d = 1e7;
-    return r >= d && (a += Math.floor(r / d), r %= d), a >= d && (o += Math.floor(a / d), a %= d), o.toString() + fr(a) + fr(r);
+    return r >= d && (a += Math.floor(r / d), r %= d), a >= d && (o += Math.floor(a / d), a %= d), o.toString() + mr(a) + mr(r);
   }
-  function id(i, e) {
+  function rd(i, e) {
     return {
       lo: i >>> 0,
       hi: e >>> 0
     };
   }
-  function Ms(i, e) {
+  function Ds(i, e) {
     return {
       lo: i | 0,
       hi: e | 0
     };
   }
-  function La(i, e) {
-    return e = ~e, i ? i = ~i + 1 : e += 1, Ms(i, e);
+  function Ua(i, e) {
+    return e = ~e, i ? i = ~i + 1 : e += 1, Ds(i, e);
   }
-  const fr = (i) => {
+  const mr = (i) => {
     const e = String(i);
     return "0000000".slice(e.length) + e;
   };
-  function mr(i, e) {
+  function pr(i, e) {
     if (i >= 0) {
       for (; i > 127; )
         e.push(i & 127 | 128), i = i >>> 7;
@@ -2965,7 +3028,7 @@
       e.push(1);
     }
   }
-  function sd() {
+  function ad() {
     let i = this.buf[this.pos++], e = i & 127;
     if ((i & 128) == 0)
       return this.assertBounds(), e;
@@ -2980,7 +3043,7 @@
     if ((i & 128) != 0) throw new Error("invalid varint");
     return this.assertBounds(), e >>> 0;
   }
-  function rd() {
+  function od() {
     const i = new DataView(new ArrayBuffer(8));
     if (typeof BigInt == "function" && typeof i.getBigInt64 == "function" && typeof i.getBigUint64 == "function" && typeof i.setBigInt64 == "function" && typeof i.setBigUint64 == "function" && (typeof process != "object" || typeof process.env != "object" || process.env.BUF_BIGINT_DISABLE !== "1")) {
       const s = BigInt("-9223372036854775808"), r = BigInt("9223372036854775807"), a = BigInt("0"), o = BigInt("18446744073709551615");
@@ -3019,7 +3082,7 @@
         }
       };
     }
-    const t = (s) => $(/^-?[0-9]+$/.test(s), "int64 invalid: ".concat(s)), n = (s) => $(/^[0-9]+$/.test(s), "uint64 invalid: ".concat(s));
+    const t = (s) => Z(/^-?[0-9]+$/.test(s), "int64 invalid: ".concat(s)), n = (s) => Z(/^[0-9]+$/.test(s), "uint64 invalid: ".concat(s));
     return {
       zero: "0",
       supported: false,
@@ -3030,32 +3093,32 @@
         return typeof s != "string" && (s = s.toString()), n(s), s;
       },
       enc(s) {
-        return typeof s != "string" && (s = s.toString()), t(s), hr(s);
+        return typeof s != "string" && (s = s.toString()), t(s), fr(s);
       },
       uEnc(s) {
-        return typeof s != "string" && (s = s.toString()), n(s), hr(s);
+        return typeof s != "string" && (s = s.toString()), n(s), fr(s);
       },
       dec(s, r) {
-        return nd(s, r);
+        return sd(s, r);
       },
       uDec(s, r) {
-        return Na(s, r);
+        return La(s, r);
       }
     };
   }
-  const Y = rd();
-  var E;
+  const Y = od();
+  var w;
   (function(i) {
     i[i.DOUBLE = 1] = "DOUBLE", i[i.FLOAT = 2] = "FLOAT", i[i.INT64 = 3] = "INT64", i[i.UINT64 = 4] = "UINT64", i[i.INT32 = 5] = "INT32", i[i.FIXED64 = 6] = "FIXED64", i[i.FIXED32 = 7] = "FIXED32", i[i.BOOL = 8] = "BOOL", i[i.STRING = 9] = "STRING", i[i.BYTES = 12] = "BYTES", i[i.UINT32 = 13] = "UINT32", i[i.SFIXED32 = 15] = "SFIXED32", i[i.SFIXED64 = 16] = "SFIXED64", i[i.SINT32 = 17] = "SINT32", i[i.SINT64 = 18] = "SINT64";
-  })(E || (E = {}));
-  var ft;
+  })(w || (w = {}));
+  var mt;
   (function(i) {
     i[i.BIGINT = 0] = "BIGINT", i[i.STRING = 1] = "STRING";
-  })(ft || (ft = {}));
-  function rt(i, e, t) {
+  })(mt || (mt = {}));
+  function at(i, e, t) {
     if (e === t)
       return true;
-    if (i == E.BYTES) {
+    if (i == w.BYTES) {
       if (!(e instanceof Uint8Array) || !(t instanceof Uint8Array) || e.length !== t.length)
         return false;
       for (let n = 0; n < e.length; n++)
@@ -3064,43 +3127,43 @@
       return true;
     }
     switch (i) {
-      case E.UINT64:
-      case E.FIXED64:
-      case E.INT64:
-      case E.SFIXED64:
-      case E.SINT64:
+      case w.UINT64:
+      case w.FIXED64:
+      case w.INT64:
+      case w.SFIXED64:
+      case w.SINT64:
         return e == t;
     }
     return false;
   }
   function Kt(i, e) {
     switch (i) {
-      case E.BOOL:
+      case w.BOOL:
         return false;
-      case E.UINT64:
-      case E.FIXED64:
-      case E.INT64:
-      case E.SFIXED64:
-      case E.SINT64:
+      case w.UINT64:
+      case w.FIXED64:
+      case w.INT64:
+      case w.SFIXED64:
+      case w.SINT64:
         return e == 0 ? Y.zero : "0";
-      case E.DOUBLE:
-      case E.FLOAT:
+      case w.DOUBLE:
+      case w.FLOAT:
         return 0;
-      case E.BYTES:
+      case w.BYTES:
         return new Uint8Array(0);
-      case E.STRING:
+      case w.STRING:
         return "";
       default:
         return 0;
     }
   }
-  function Ua(i, e) {
+  function Fa(i, e) {
     switch (i) {
-      case E.BOOL:
+      case w.BOOL:
         return e === false;
-      case E.STRING:
+      case w.STRING:
         return e === "";
-      case E.BYTES:
+      case w.BYTES:
         return e instanceof Uint8Array && !e.byteLength;
       default:
         return e == 0;
@@ -3110,7 +3173,7 @@
   (function(i) {
     i[i.Varint = 0] = "Varint", i[i.Bit64 = 1] = "Bit64", i[i.LengthDelimited = 2] = "LengthDelimited", i[i.StartGroup = 3] = "StartGroup", i[i.EndGroup = 4] = "EndGroup", i[i.Bit32 = 5] = "Bit32";
   })(ne || (ne = {}));
-  class ad {
+  class cd {
     constructor(e) {
       this.stack = [], this.textEncoder = e ?? new TextEncoder(), this.chunks = [], this.buf = [];
     }
@@ -3167,7 +3230,7 @@
      * Write a `uint32` value, an unsigned 32 bit varint.
      */
     uint32(e) {
-      for ($i(e); e > 127; )
+      for (Zi(e); e > 127; )
         this.buf.push(e & 127 | 128), e = e >>> 7;
       return this.buf.push(e), this;
     }
@@ -3175,7 +3238,7 @@
      * Write a `int32` value, a signed 32 bit varint.
      */
     int32(e) {
-      return On(e), mr(e, this.buf), this;
+      return On(e), pr(e, this.buf), this;
     }
     /**
      * Write a `bool` value, a variant.
@@ -3200,7 +3263,7 @@
      * Write a `float` value, 32-bit floating point number.
      */
     float(e) {
-      Oa(e);
+      Ma(e);
       let t = new Uint8Array(4);
       return new DataView(t.buffer).setFloat32(0, e, true), this.raw(t);
     }
@@ -3215,7 +3278,7 @@
      * Write a `fixed32` value, an unsigned, fixed-length 32-bit integer.
      */
     fixed32(e) {
-      $i(e);
+      Zi(e);
       let t = new Uint8Array(4);
       return new DataView(t.buffer).setUint32(0, e, true), this.raw(t);
     }
@@ -3231,7 +3294,7 @@
      * Write a `sint32` value, a signed, zigzag-encoded 32-bit varint.
      */
     sint32(e) {
-      return On(e), e = (e << 1 ^ e >> 31) >>> 0, mr(e, this.buf), this;
+      return On(e), e = (e << 1 ^ e >> 31) >>> 0, pr(e, this.buf), this;
     }
     /**
      * Write a `fixed64` value, a signed, fixed-length 64-bit integer.
@@ -3252,26 +3315,26 @@
      */
     int64(e) {
       let t = Y.enc(e);
-      return Oi(t.lo, t.hi, this.buf), this;
+      return Mi(t.lo, t.hi, this.buf), this;
     }
     /**
      * Write a `sint64` value, a signed, zig-zag-encoded 64-bit varint.
      */
     sint64(e) {
       let t = Y.enc(e), n = t.hi >> 31, s = t.lo << 1 ^ n, r = (t.hi << 1 | t.lo >>> 31) ^ n;
-      return Oi(s, r, this.buf), this;
+      return Mi(s, r, this.buf), this;
     }
     /**
      * Write a `uint64` value, an unsigned 64-bit varint.
      */
     uint64(e) {
       let t = Y.uEnc(e);
-      return Oi(t.lo, t.hi, this.buf), this;
+      return Mi(t.lo, t.hi, this.buf), this;
     }
   }
-  class od {
+  class dd {
     constructor(e, t) {
-      this.varint64 = td, this.uint32 = sd, this.buf = e, this.len = e.length, this.pos = 0, this.view = new DataView(e.buffer, e.byteOffset, e.byteLength), this.textDecoder = t ?? new TextDecoder();
+      this.varint64 = id, this.uint32 = ad, this.buf = e, this.len = e.length, this.pos = 0, this.view = new DataView(e.buffer, e.byteOffset, e.byteLength), this.textDecoder = t ?? new TextDecoder();
     }
     /**
      * Reads a tag - field number and wire type.
@@ -3418,7 +3481,7 @@
       return this.textDecoder.decode(this.bytes());
     }
   }
-  function cd(i, e, t, n) {
+  function ld(i, e, t, n) {
     let s;
     return {
       typeName: e,
@@ -3433,11 +3496,11 @@
       runtime: i
     };
   }
-  function Fa(i) {
+  function Ba(i) {
     const e = i.field.localName, t = /* @__PURE__ */ Object.create(null);
-    return t[e] = dd(i), [t, () => t[e]];
+    return t[e] = ud(i), [t, () => t[e]];
   }
-  function dd(i) {
+  function ud(i) {
     const e = i.field;
     if (e.repeated)
       return [];
@@ -3455,7 +3518,7 @@
         throw "map fields are not allowed to be extensions";
     }
   }
-  function ld(i, e) {
+  function hd(i, e) {
     if (!e.repeated && (e.kind == "enum" || e.kind == "scalar")) {
       for (let t = i.length - 1; t >= 0; --t)
         if (i[t].no == e.no)
@@ -3464,11 +3527,11 @@
     }
     return i.filter((t) => t.no === e.no);
   }
-  let it = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/".split(""), ii = [];
-  for (let i = 0; i < it.length; i++) ii[it[i].charCodeAt(0)] = i;
-  ii[45] = it.indexOf("+");
-  ii[95] = it.indexOf("/");
-  const Ba = {
+  let st = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/".split(""), si = [];
+  for (let i = 0; i < st.length; i++) si[st[i].charCodeAt(0)] = i;
+  si[45] = st.indexOf("+");
+  si[95] = st.indexOf("/");
+  const ja = {
     /**
      * Decodes a base64 string to a byte array.
      *
@@ -3485,7 +3548,7 @@
       i[i.length - 2] == "=" ? e -= 2 : i[i.length - 1] == "=" && (e -= 1);
       let t = new Uint8Array(e), n = 0, s = 0, r, a = 0;
       for (let o = 0; o < i.length; o++) {
-        if (r = ii[i.charCodeAt(o)], r === void 0)
+        if (r = si[i.charCodeAt(o)], r === void 0)
           switch (i[o]) {
             // @ts-ignore TS7029: Fallthrough case in switch
             case "=":
@@ -3528,29 +3591,29 @@
       for (let r = 0; r < i.length; r++)
         switch (n = i[r], t) {
           case 0:
-            e += it[n >> 2], s = (n & 3) << 4, t = 1;
+            e += st[n >> 2], s = (n & 3) << 4, t = 1;
             break;
           case 1:
-            e += it[s | n >> 4], s = (n & 15) << 2, t = 2;
+            e += st[s | n >> 4], s = (n & 15) << 2, t = 2;
             break;
           case 2:
-            e += it[s | n >> 6], e += it[n & 63], t = 0;
+            e += st[s | n >> 6], e += st[n & 63], t = 0;
             break;
         }
-      return t && (e += it[s], e += "=", t == 1 && (e += "=")), e;
+      return t && (e += st[s], e += "=", t == 1 && (e += "=")), e;
     }
   };
-  function ud(i, e, t) {
-    qa(e, i);
-    const n = e.runtime.bin.makeReadOptions(t), s = ld(i.getType().runtime.bin.listUnknownFields(i), e.field), [r, a] = Fa(e);
+  function fd(i, e, t) {
+    Va(e, i);
+    const n = e.runtime.bin.makeReadOptions(t), s = hd(i.getType().runtime.bin.listUnknownFields(i), e.field), [r, a] = Ba(e);
     for (const o of s)
       e.runtime.bin.readField(r, n.readerFactory(o.data), e.field, o.wireType, n);
     return a();
   }
-  function hd(i, e, t, n) {
-    qa(e, i);
+  function md(i, e, t, n) {
+    Va(e, i);
     const s = e.runtime.bin.makeReadOptions(n), r = e.runtime.bin.makeWriteOptions(n);
-    if (ja(i, e)) {
+    if (qa(i, e)) {
       const c = i.getType().runtime.bin.listUnknownFields(i).filter((l) => l.no != e.field.no);
       i.getType().runtime.bin.discardUnknownFields(i);
       for (const l of c)
@@ -3567,14 +3630,14 @@
       i.getType().runtime.bin.onUnknownField(i, c, l, u);
     }
   }
-  function ja(i, e) {
+  function qa(i, e) {
     const t = i.getType();
     return e.extendee.typeName === t.typeName && !!t.runtime.bin.listUnknownFields(i).find((n) => n.no == e.field.no);
   }
-  function qa(i, e) {
-    $(i.extendee.typeName == e.getType().typeName, "extension ".concat(i.typeName, " can only be applied to message ").concat(i.extendee.typeName));
-  }
   function Va(i, e) {
+    Z(i.extendee.typeName == e.getType().typeName, "extension ".concat(i.typeName, " can only be applied to message ").concat(i.extendee.typeName));
+  }
+  function Wa(i, e) {
     const t = i.localName;
     if (i.repeated)
       return e[t].length > 0;
@@ -3583,14 +3646,14 @@
     switch (i.kind) {
       case "enum":
       case "scalar":
-        return i.opt || i.req ? e[t] !== void 0 : i.kind == "enum" ? e[t] !== i.T.values[0].no : !Ua(i.T, e[t]);
+        return i.opt || i.req ? e[t] !== void 0 : i.kind == "enum" ? e[t] !== i.T.values[0].no : !Fa(i.T, e[t]);
       case "message":
         return e[t] !== void 0;
       case "map":
         return Object.keys(e[t]).length > 0;
     }
   }
-  function pr(i, e) {
+  function gr(i, e) {
     const t = i.localName, n = !i.opt && !i.req;
     if (i.repeated)
       e[t] = [];
@@ -3614,35 +3677,35 @@
           break;
       }
   }
-  function st(i, e) {
-    if (i === null || typeof i != "object" || !Object.getOwnPropertyNames(Os.prototype).every((n) => n in i && typeof i[n] == "function"))
+  function rt(i, e) {
+    if (i === null || typeof i != "object" || !Object.getOwnPropertyNames(Ms.prototype).every((n) => n in i && typeof i[n] == "function"))
       return false;
     const t = i.getType();
     return t === null || typeof t != "function" || !("typeName" in t) || typeof t.typeName != "string" ? false : e === void 0 ? true : t.typeName == e.typeName;
   }
-  function Wa(i, e) {
-    return st(e) || !i.fieldWrapper ? e : i.fieldWrapper.wrapField(e);
+  function Ha(i, e) {
+    return rt(e) || !i.fieldWrapper ? e : i.fieldWrapper.wrapField(e);
   }
-  E.DOUBLE, E.FLOAT, E.INT64, E.UINT64, E.INT32, E.UINT32, E.BOOL, E.STRING, E.BYTES;
-  const gr = {
+  w.DOUBLE, w.FLOAT, w.INT64, w.UINT64, w.INT32, w.UINT32, w.BOOL, w.STRING, w.BYTES;
+  const vr = {
     ignoreUnknownFields: false
-  }, vr = {
+  }, br = {
     emitDefaultValues: false,
     enumAsInteger: false,
     useProtoFieldName: false,
     prettySpaces: 0
   };
-  function fd(i) {
-    return i ? Object.assign(Object.assign({}, gr), i) : gr;
-  }
-  function md(i) {
+  function pd(i) {
     return i ? Object.assign(Object.assign({}, vr), i) : vr;
   }
+  function gd(i) {
+    return i ? Object.assign(Object.assign({}, br), i) : br;
+  }
   const Wn = Symbol(), Dn = Symbol();
-  function pd() {
+  function vd() {
     return {
-      makeReadOptions: fd,
-      makeWriteOptions: md,
+      makeReadOptions: pd,
+      makeWriteOptions: gd,
       readMessage(i, e, t, n) {
         if (e == null || Array.isArray(e) || typeof e != "object")
           throw new Error("cannot decode message ".concat(i.typeName, " from JSON: ").concat(Ge(e)));
@@ -3659,15 +3722,15 @@
                 throw new Error("cannot decode message ".concat(i.typeName, ' from JSON: multiple keys for oneof "').concat(d.oneof.name, '" present: "').concat(c, '", "').concat(a, '"'));
               s.set(d.oneof, a);
             }
-            br(n, o, d, t, i);
+            yr(n, o, d, t, i);
           } else {
             let c = false;
             if (r != null && r.findExtension && a.startsWith("[") && a.endsWith("]")) {
               const l = r.findExtension(a.substring(1, a.length - 1));
               if (l && l.extendee.typeName == i.typeName) {
                 c = true;
-                const [u, h] = Fa(l);
-                br(u, o, l.field, t, l), hd(n, l, h(), t);
+                const [u, h] = Ba(l);
+                yr(u, o, l.field, t, l), md(n, l, h(), t);
               }
             }
             if (!c && !t.ignoreUnknownFields)
@@ -3681,21 +3744,21 @@
         let s;
         try {
           for (s of t.fields.byNumber()) {
-            if (!Va(s, i)) {
+            if (!Wa(s, i)) {
               if (s.req)
                 throw "required field not set";
-              if (!e.emitDefaultValues || !vd(s))
+              if (!e.emitDefaultValues || !yd(s))
                 continue;
             }
-            const a = s.oneof ? i[s.oneof.localName].value : i[s.localName], o = yr(s, a, e);
+            const a = s.oneof ? i[s.oneof.localName].value : i[s.localName], o = kr(s, a, e);
             o !== void 0 && (n[e.useProtoFieldName ? s.name : s.jsonName] = o);
           }
           const r = e.typeRegistry;
           if (r != null && r.findExtensionFor)
             for (const a of t.runtime.bin.listUnknownFields(i)) {
               const o = r.findExtensionFor(t.typeName, a.no);
-              if (o && ja(i, o)) {
-                const d = ud(i, o, e), c = yr(o.field, d, e);
+              if (o && qa(i, o)) {
+                const d = fd(i, o, e), c = kr(o.field, d, e);
                 c !== void 0 && (n[o.field.jsonName] = c);
               }
             }
@@ -3706,10 +3769,10 @@
         return n;
       },
       readScalar(i, e, t) {
-        return rn(i, e, t ?? ft.BIGINT, true);
+        return rn(i, e, t ?? mt.BIGINT, true);
       },
       writeScalar(i, e, t) {
-        if (e !== void 0 && (t || Ua(i, e)))
+        if (e !== void 0 && (t || Fa(i, e)))
           return An(i, e);
       },
       debug: Ge
@@ -3727,10 +3790,10 @@
         return String(i);
     }
   }
-  function br(i, e, t, n, s) {
+  function yr(i, e, t, n, s) {
     let r = t.localName;
     if (t.repeated) {
-      if ($(t.kind != "map"), e === null)
+      if (Z(t.kind != "map"), e === null)
         return;
       if (!Array.isArray(e))
         throw new Error("cannot decode field ".concat(s.typeName, ".").concat(t.name, " from JSON: ").concat(Ge(e)));
@@ -3743,7 +3806,7 @@
             a.push(t.T.fromJson(o, n));
             break;
           case "enum":
-            const d = Mi(t.T, o, n.ignoreUnknownFields, true);
+            const d = Di(t.T, o, n.ignoreUnknownFields, true);
             d !== Dn && a.push(d);
             break;
           case "scalar":
@@ -3767,7 +3830,7 @@
           throw new Error("cannot decode field ".concat(s.typeName, ".").concat(t.name, " from JSON: map value null"));
         let c;
         try {
-          c = gd(t.K, o);
+          c = bd(t.K, o);
         } catch (l) {
           let u = "cannot decode map key for field ".concat(s.typeName, ".").concat(t.name, " from JSON: ").concat(Ge(e));
           throw l instanceof Error && l.message.length > 0 && (u += ": ".concat(l.message)), new Error(u);
@@ -3777,12 +3840,12 @@
             a[c] = t.V.T.fromJson(d, n);
             break;
           case "enum":
-            const l = Mi(t.V.T, d, n.ignoreUnknownFields, true);
+            const l = Di(t.V.T, d, n.ignoreUnknownFields, true);
             l !== Dn && (a[c] = l);
             break;
           case "scalar":
             try {
-              a[c] = rn(t.V.T, d, ft.BIGINT, !0);
+              a[c] = rn(t.V.T, d, mt.BIGINT, !0);
             } catch (u) {
               let h = "cannot decode map value for field ".concat(s.typeName, ".").concat(t.name, " from JSON: ").concat(Ge(e));
               throw u instanceof Error && u.message.length > 0 && (h += ": ".concat(u.message)), new Error(h);
@@ -3799,13 +3862,13 @@
           if (e === null && a.typeName != "google.protobuf.Value")
             return;
           let o = i[r];
-          st(o) ? o.fromJson(e, n) : (i[r] = o = a.fromJson(e, n), a.fieldWrapper && !t.oneof && (i[r] = a.fieldWrapper.unwrapField(o)));
+          rt(o) ? o.fromJson(e, n) : (i[r] = o = a.fromJson(e, n), a.fieldWrapper && !t.oneof && (i[r] = a.fieldWrapper.unwrapField(o)));
           break;
         case "enum":
-          const d = Mi(t.T, e, n.ignoreUnknownFields, false);
+          const d = Di(t.T, e, n.ignoreUnknownFields, false);
           switch (d) {
             case Wn:
-              pr(t, i);
+              gr(t, i);
               break;
             case Dn:
               break;
@@ -3819,7 +3882,7 @@
             const c = rn(t.T, e, t.L, !1);
             switch (c) {
               case Wn:
-                pr(t, i);
+                gr(t, i);
                 break;
               default:
                 i[r] = c;
@@ -3832,8 +3895,8 @@
           break;
       }
   }
-  function gd(i, e) {
-    if (i === E.BOOL)
+  function bd(i, e) {
+    if (i === w.BOOL)
       switch (e) {
         case "true":
           e = true;
@@ -3842,7 +3905,7 @@
           e = false;
           break;
       }
-    return rn(i, e, ft.BIGINT, true).toString();
+    return rn(i, e, mt.BIGINT, true).toString();
   }
   function rn(i, e, t, n) {
     if (e === null)
@@ -3850,8 +3913,8 @@
     switch (i) {
       // float, double: JSON value will be a number or one of the special string values "NaN", "Infinity", and "-Infinity".
       // Either numbers or strings are accepted. Exponent notation is also accepted.
-      case E.DOUBLE:
-      case E.FLOAT:
+      case w.DOUBLE:
+      case w.FLOAT:
         if (e === "NaN") return Number.NaN;
         if (e === "Infinity") return Number.POSITIVE_INFINITY;
         if (e === "-Infinity") return Number.NEGATIVE_INFINITY;
@@ -3860,34 +3923,34 @@
         const s = Number(e);
         if (Number.isNaN(s) || !Number.isFinite(s))
           break;
-        return i == E.FLOAT && Oa(s), s;
+        return i == w.FLOAT && Ma(s), s;
       // int32, fixed32, uint32: JSON value will be a decimal number. Either numbers or strings are accepted.
-      case E.INT32:
-      case E.FIXED32:
-      case E.SFIXED32:
-      case E.SINT32:
-      case E.UINT32:
+      case w.INT32:
+      case w.FIXED32:
+      case w.SFIXED32:
+      case w.SINT32:
+      case w.UINT32:
         let r;
         if (typeof e == "number" ? r = e : typeof e == "string" && e.length > 0 && e.trim().length === e.length && (r = Number(e)), r === void 0) break;
-        return i == E.UINT32 || i == E.FIXED32 ? $i(r) : On(r), r;
+        return i == w.UINT32 || i == w.FIXED32 ? Zi(r) : On(r), r;
       // int64, fixed64, uint64: JSON value will be a decimal string. Either numbers or strings are accepted.
-      case E.INT64:
-      case E.SFIXED64:
-      case E.SINT64:
+      case w.INT64:
+      case w.SFIXED64:
+      case w.SINT64:
         if (typeof e != "number" && typeof e != "string") break;
         const a = Y.parse(e);
         return t ? a.toString() : a;
-      case E.FIXED64:
-      case E.UINT64:
+      case w.FIXED64:
+      case w.UINT64:
         if (typeof e != "number" && typeof e != "string") break;
         const o = Y.uParse(e);
         return t ? o.toString() : o;
       // bool:
-      case E.BOOL:
+      case w.BOOL:
         if (typeof e != "boolean") break;
         return e;
       // string:
-      case E.STRING:
+      case w.STRING:
         if (typeof e != "string")
           break;
         try {
@@ -3898,14 +3961,14 @@
         return e;
       // bytes: JSON value will be the data encoded as a string using standard base64 encoding with paddings.
       // Either standard or URL-safe base64 encoding with/without paddings are accepted.
-      case E.BYTES:
+      case w.BYTES:
         if (e === "") return new Uint8Array(0);
         if (typeof e != "string") break;
-        return Ba.dec(e);
+        return ja.dec(e);
     }
     throw new Error();
   }
-  function Mi(i, e, t, n) {
+  function Di(i, e, t, n) {
     if (e === null)
       return i.typeName == "google.protobuf.NullValue" ? 0 : n ? i.values[0].no : Wn;
     switch (typeof e) {
@@ -3923,12 +3986,12 @@
     }
     throw new Error("cannot decode enum ".concat(i.typeName, " from JSON: ").concat(Ge(e)));
   }
-  function vd(i) {
+  function yd(i) {
     return i.repeated || i.kind == "map" ? true : !(i.oneof || i.kind == "message" || i.opt || i.req);
   }
-  function yr(i, e, t) {
+  function kr(i, e, t) {
     if (i.kind == "map") {
-      $(typeof e == "object" && e != null);
+      Z(typeof e == "object" && e != null);
       const n = {}, s = Object.entries(e);
       switch (i.V.kind) {
         case "scalar":
@@ -3942,13 +4005,13 @@
         case "enum":
           const r = i.V.T;
           for (const [a, o] of s)
-            n[a.toString()] = Di(r, o, t.enumAsInteger);
+            n[a.toString()] = Ai(r, o, t.enumAsInteger);
           break;
       }
       return t.emitDefaultValues || s.length > 0 ? n : void 0;
     }
     if (i.repeated) {
-      $(Array.isArray(e));
+      Z(Array.isArray(e));
       const n = [];
       switch (i.kind) {
         case "scalar":
@@ -3957,7 +4020,7 @@
           break;
         case "enum":
           for (let s = 0; s < e.length; s++)
-            n.push(Di(i.T, e[s], t.enumAsInteger));
+            n.push(Ai(i.T, e[s], t.enumAsInteger));
           break;
         case "message":
           for (let s = 0; s < e.length; s++)
@@ -3970,14 +4033,14 @@
       case "scalar":
         return An(i.T, e);
       case "enum":
-        return Di(i.T, e, t.enumAsInteger);
+        return Ai(i.T, e, t.enumAsInteger);
       case "message":
-        return Wa(i.T, e).toJson(t);
+        return Ha(i.T, e).toJson(t);
     }
   }
-  function Di(i, e, t) {
+  function Ai(i, e, t) {
     var n;
-    if ($(typeof e == "number"), i.typeName == "google.protobuf.NullValue")
+    if (Z(typeof e == "number"), i.typeName == "google.protobuf.NullValue")
       return null;
     if (t)
       return e;
@@ -3987,54 +4050,54 @@
   function An(i, e) {
     switch (i) {
       // int32, fixed32, uint32: JSON value will be a decimal number. Either numbers or strings are accepted.
-      case E.INT32:
-      case E.SFIXED32:
-      case E.SINT32:
-      case E.FIXED32:
-      case E.UINT32:
-        return $(typeof e == "number"), e;
+      case w.INT32:
+      case w.SFIXED32:
+      case w.SINT32:
+      case w.FIXED32:
+      case w.UINT32:
+        return Z(typeof e == "number"), e;
       // float, double: JSON value will be a number or one of the special string values "NaN", "Infinity", and "-Infinity".
       // Either numbers or strings are accepted. Exponent notation is also accepted.
-      case E.FLOAT:
+      case w.FLOAT:
       // assertFloat32(value);
-      case E.DOUBLE:
-        return $(typeof e == "number"), Number.isNaN(e) ? "NaN" : e === Number.POSITIVE_INFINITY ? "Infinity" : e === Number.NEGATIVE_INFINITY ? "-Infinity" : e;
+      case w.DOUBLE:
+        return Z(typeof e == "number"), Number.isNaN(e) ? "NaN" : e === Number.POSITIVE_INFINITY ? "Infinity" : e === Number.NEGATIVE_INFINITY ? "-Infinity" : e;
       // string:
-      case E.STRING:
-        return $(typeof e == "string"), e;
+      case w.STRING:
+        return Z(typeof e == "string"), e;
       // bool:
-      case E.BOOL:
-        return $(typeof e == "boolean"), e;
+      case w.BOOL:
+        return Z(typeof e == "boolean"), e;
       // JSON value will be a decimal string. Either numbers or strings are accepted.
-      case E.UINT64:
-      case E.FIXED64:
-      case E.INT64:
-      case E.SFIXED64:
-      case E.SINT64:
-        return $(typeof e == "bigint" || typeof e == "string" || typeof e == "number"), e.toString();
+      case w.UINT64:
+      case w.FIXED64:
+      case w.INT64:
+      case w.SFIXED64:
+      case w.SINT64:
+        return Z(typeof e == "bigint" || typeof e == "string" || typeof e == "number"), e.toString();
       // bytes: JSON value will be the data encoded as a string using standard base64 encoding with paddings.
       // Either standard or URL-safe base64 encoding with/without paddings are accepted.
-      case E.BYTES:
-        return $(e instanceof Uint8Array), Ba.enc(e);
+      case w.BYTES:
+        return Z(e instanceof Uint8Array), ja.enc(e);
     }
   }
-  const xt = Symbol("@bufbuild/protobuf/unknown-fields"), kr = {
+  const xt = Symbol("@bufbuild/protobuf/unknown-fields"), Tr = {
     readUnknownFields: true,
-    readerFactory: (i) => new od(i)
-  }, Tr = {
+    readerFactory: (i) => new dd(i)
+  }, Sr = {
     writeUnknownFields: true,
-    writerFactory: () => new ad()
+    writerFactory: () => new cd()
   };
-  function bd(i) {
-    return i ? Object.assign(Object.assign({}, kr), i) : kr;
-  }
-  function yd(i) {
+  function kd(i) {
     return i ? Object.assign(Object.assign({}, Tr), i) : Tr;
   }
-  function kd() {
+  function Td(i) {
+    return i ? Object.assign(Object.assign({}, Sr), i) : Sr;
+  }
+  function Sd() {
     return {
-      makeReadOptions: bd,
-      makeWriteOptions: yd,
+      makeReadOptions: kd,
+      makeWriteOptions: Td,
       listUnknownFields(i) {
         var e;
         return (e = i[xt]) !== null && e !== void 0 ? e : [];
@@ -4066,32 +4129,32 @@
             n.readUnknownFields && this.onUnknownField(i, o, d, l);
             continue;
           }
-          Sr(i, e, c, d, n);
+          Cr(i, e, c, d, n);
         }
         if (s && // eslint-disable-line @typescript-eslint/strict-boolean-expressions
         (d != ne.EndGroup || o !== t))
           throw new Error("invalid end group tag");
       },
-      readField: Sr,
+      readField: Cr,
       writeMessage(i, e, t) {
         const n = i.getType();
         for (const s of n.fields.byNumber()) {
-          if (!Va(s, i)) {
+          if (!Wa(s, i)) {
             if (s.req)
               throw new Error("cannot encode field ".concat(n.typeName, ".").concat(s.name, " to binary: required field not set"));
             continue;
           }
           const r = s.oneof ? i[s.oneof.localName].value : i[s.localName];
-          Cr(s, r, e, t);
+          Er(s, r, e, t);
         }
         return t.writeUnknownFields && this.writeUnknownFields(i, e), e;
       },
       writeField(i, e, t, n) {
-        e !== void 0 && Cr(i, e, t, n);
+        e !== void 0 && Er(i, e, t, n);
       }
     };
   }
-  function Sr(i, e, t, n, s) {
+  function Cr(i, e, t, n, s) {
     let {
       repeated: r,
       localName: a
@@ -4099,11 +4162,11 @@
     switch (t.oneof && (i = i[t.oneof.localName], i.case != a && delete i.value, i.case = a, a = "value"), t.kind) {
       case "scalar":
       case "enum":
-        const o = t.kind == "enum" ? E.INT32 : t.T;
+        const o = t.kind == "enum" ? w.INT32 : t.T;
         let d = Hn;
-        if (t.kind == "scalar" && t.L > 0 && (d = Sd), r) {
+        if (t.kind == "scalar" && t.L > 0 && (d = Ed), r) {
           let h = i[a];
-          if (n == ne.LengthDelimited && o != E.STRING && o != E.BYTES) {
+          if (n == ne.LengthDelimited && o != w.STRING && o != w.BYTES) {
             let v = e.uint32() + e.pos;
             for (; e.pos < v; )
               h.push(d(e, o));
@@ -4114,10 +4177,10 @@
         break;
       case "message":
         const c = t.T;
-        r ? i[a].push(xn(e, new c(), s, t)) : st(i[a]) ? xn(e, i[a], s, t) : (i[a] = xn(e, new c(), s, t), c.fieldWrapper && !t.oneof && !t.repeated && (i[a] = c.fieldWrapper.unwrapField(i[a])));
+        r ? i[a].push(xn(e, new c(), s, t)) : rt(i[a]) ? xn(e, i[a], s, t) : (i[a] = xn(e, new c(), s, t), c.fieldWrapper && !t.oneof && !t.repeated && (i[a] = c.fieldWrapper.unwrapField(i[a])));
         break;
       case "map":
-        let [l, u] = Td(t, e, s);
+        let [l, u] = Cd(t, e, s);
         i[a][l] = u;
         break;
     }
@@ -4133,7 +4196,7 @@
       r
     ), e;
   }
-  function Td(i, e, t) {
+  function Cd(i, e, t) {
     const n = e.uint32(), s = e.pos + n;
     let r, a;
     for (; e.pos < s; ) {
@@ -4157,10 +4220,10 @@
           break;
       }
     }
-    if (r === void 0 && (r = Kt(i.K, ft.BIGINT)), typeof r != "string" && typeof r != "number" && (r = r.toString()), a === void 0)
+    if (r === void 0 && (r = Kt(i.K, mt.BIGINT)), typeof r != "string" && typeof r != "number" && (r = r.toString()), a === void 0)
       switch (i.V.kind) {
         case "scalar":
-          a = Kt(i.V.T, ft.BIGINT);
+          a = Kt(i.V.T, mt.BIGINT);
           break;
         case "enum":
           a = i.V.T.values[0].no;
@@ -4171,54 +4234,54 @@
       }
     return [r, a];
   }
-  function Sd(i, e) {
+  function Ed(i, e) {
     const t = Hn(i, e);
     return typeof t == "bigint" ? t.toString() : t;
   }
   function Hn(i, e) {
     switch (e) {
-      case E.STRING:
+      case w.STRING:
         return i.string();
-      case E.BOOL:
+      case w.BOOL:
         return i.bool();
-      case E.DOUBLE:
+      case w.DOUBLE:
         return i.double();
-      case E.FLOAT:
+      case w.FLOAT:
         return i.float();
-      case E.INT32:
+      case w.INT32:
         return i.int32();
-      case E.INT64:
+      case w.INT64:
         return i.int64();
-      case E.UINT64:
+      case w.UINT64:
         return i.uint64();
-      case E.FIXED64:
+      case w.FIXED64:
         return i.fixed64();
-      case E.BYTES:
+      case w.BYTES:
         return i.bytes();
-      case E.FIXED32:
+      case w.FIXED32:
         return i.fixed32();
-      case E.SFIXED32:
+      case w.SFIXED32:
         return i.sfixed32();
-      case E.SFIXED64:
+      case w.SFIXED64:
         return i.sfixed64();
-      case E.SINT64:
+      case w.SINT64:
         return i.sint64();
-      case E.UINT32:
+      case w.UINT32:
         return i.uint32();
-      case E.SINT32:
+      case w.SINT32:
         return i.sint32();
     }
   }
-  function Cr(i, e, t, n) {
-    $(e !== void 0);
+  function Er(i, e, t, n) {
+    Z(e !== void 0);
     const s = i.repeated;
     switch (i.kind) {
       case "scalar":
       case "enum":
-        let r = i.kind == "enum" ? E.INT32 : i.T;
+        let r = i.kind == "enum" ? w.INT32 : i.T;
         if (s)
-          if ($(Array.isArray(e)), i.packed)
-            Ed(t, r, i.no, e);
+          if (Z(Array.isArray(e)), i.packed)
+            Pd(t, r, i.no, e);
           else
             for (const a of e)
               an(t, r, i.no, a);
@@ -4227,32 +4290,32 @@
         break;
       case "message":
         if (s) {
-          $(Array.isArray(e));
+          Z(Array.isArray(e));
           for (const a of e)
-            Er(t, n, i, a);
+            wr(t, n, i, a);
         } else
-          Er(t, n, i, e);
+          wr(t, n, i, e);
         break;
       case "map":
-        $(typeof e == "object" && e != null);
+        Z(typeof e == "object" && e != null);
         for (const [a, o] of Object.entries(e))
-          Cd(t, n, i, a, o);
+          wd(t, n, i, a, o);
         break;
     }
   }
-  function Cd(i, e, t, n, s) {
+  function wd(i, e, t, n, s) {
     i.tag(t.no, ne.LengthDelimited), i.fork();
     let r = n;
     switch (t.K) {
-      case E.INT32:
-      case E.FIXED32:
-      case E.UINT32:
-      case E.SFIXED32:
-      case E.SINT32:
+      case w.INT32:
+      case w.FIXED32:
+      case w.UINT32:
+      case w.SFIXED32:
+      case w.SINT32:
         r = Number.parseInt(n);
         break;
-      case E.BOOL:
-        $(n == "true" || n == "false"), r = n == "true";
+      case w.BOOL:
+        Z(n == "true" || n == "false"), r = n == "true";
         break;
     }
     switch (an(i, t.K, 1, r), t.V.kind) {
@@ -4260,56 +4323,56 @@
         an(i, t.V.T, 2, s);
         break;
       case "enum":
-        an(i, E.INT32, 2, s);
+        an(i, w.INT32, 2, s);
         break;
       case "message":
-        $(s !== void 0), i.tag(2, ne.LengthDelimited).bytes(s.toBinary(e));
+        Z(s !== void 0), i.tag(2, ne.LengthDelimited).bytes(s.toBinary(e));
         break;
     }
     i.join();
   }
-  function Er(i, e, t, n) {
-    const s = Wa(t.T, n);
+  function wr(i, e, t, n) {
+    const s = Ha(t.T, n);
     t.delimited ? i.tag(t.no, ne.StartGroup).raw(s.toBinary(e)).tag(t.no, ne.EndGroup) : i.tag(t.no, ne.LengthDelimited).bytes(s.toBinary(e));
   }
   function an(i, e, t, n) {
-    $(n !== void 0);
-    let [s, r] = Ha(e);
+    Z(n !== void 0);
+    let [s, r] = Ka(e);
     i.tag(t, s)[r](n);
   }
-  function Ed(i, e, t, n) {
+  function Pd(i, e, t, n) {
     if (!n.length)
       return;
     i.tag(t, ne.LengthDelimited).fork();
-    let [, s] = Ha(e);
+    let [, s] = Ka(e);
     for (let r = 0; r < n.length; r++)
       i[s](n[r]);
     i.join();
   }
-  function Ha(i) {
+  function Ka(i) {
     let e = ne.Varint;
     switch (i) {
-      case E.BYTES:
-      case E.STRING:
+      case w.BYTES:
+      case w.STRING:
         e = ne.LengthDelimited;
         break;
-      case E.DOUBLE:
-      case E.FIXED64:
-      case E.SFIXED64:
+      case w.DOUBLE:
+      case w.FIXED64:
+      case w.SFIXED64:
         e = ne.Bit64;
         break;
-      case E.FIXED32:
-      case E.SFIXED32:
-      case E.FLOAT:
+      case w.FIXED32:
+      case w.SFIXED32:
+      case w.FLOAT:
         e = ne.Bit32;
         break;
     }
-    const t = E[i].toLowerCase();
+    const t = w[i].toLowerCase();
     return [e, t];
   }
-  function wd() {
+  function _d() {
     return {
-      setEnumType: Da,
+      setEnumType: Aa,
       initPartial(i, e) {
         if (i === void 0)
           return;
@@ -4324,7 +4387,7 @@
                   continue;
                 const d = n.findField(o);
                 let c = a[s].value;
-                d && d.kind == "message" && !st(c, d.T) ? c = new d.T(c) : d && d.kind === "scalar" && d.T === E.BYTES && (c = Qt(c)), r[s] = {
+                d && d.kind == "message" && !rt(c, d.T) ? c = new d.T(c) : d && d.kind === "scalar" && d.T === w.BYTES && (c = Qt(c)), r[s] = {
                   case: o,
                   value: c
                 };
@@ -4332,23 +4395,23 @@
               case "scalar":
               case "enum":
                 let l = a[s];
-                n.T === E.BYTES && (l = n.repeated ? l.map(Qt) : Qt(l)), r[s] = l;
+                n.T === w.BYTES && (l = n.repeated ? l.map(Qt) : Qt(l)), r[s] = l;
                 break;
               case "map":
                 switch (n.V.kind) {
                   case "scalar":
                   case "enum":
-                    if (n.V.T === E.BYTES)
-                      for (const [f, v] of Object.entries(a[s]))
-                        r[s][f] = Qt(v);
+                    if (n.V.T === w.BYTES)
+                      for (const [m, v] of Object.entries(a[s]))
+                        r[s][m] = Qt(v);
                     else
                       Object.assign(r[s], a[s]);
                     break;
                   case "message":
                     const h = n.V.T;
-                    for (const f of Object.keys(a[s])) {
-                      let v = a[s][f];
-                      h.fieldWrapper || (v = new h(v)), r[s][f] = v;
+                    for (const m of Object.keys(a[s])) {
+                      let v = a[s][m];
+                      h.fieldWrapper || (v = new h(v)), r[s][m] = v;
                     }
                     break;
                 }
@@ -4356,10 +4419,10 @@
               case "message":
                 const u = n.T;
                 if (n.repeated)
-                  r[s] = a[s].map((h) => st(h, u) ? h : new u(h));
+                  r[s] = a[s].map((h) => rt(h, u) ? h : new u(h));
                 else {
                   const h = a[s];
-                  u.fieldWrapper ? /* We can't use BytesValue.typeName as that will create a circular import */ u.typeName === "google.protobuf.BytesValue" ? r[s] = Qt(h) : r[s] = h : r[s] = st(h, u) ? h : new u(h);
+                  u.fieldWrapper ? /* We can't use BytesValue.typeName as that will create a circular import */ u.typeName === "google.protobuf.BytesValue" ? r[s] = Qt(h) : r[s] = h : r[s] = rt(h, u) ? h : new u(h);
                 }
                 break;
             }
@@ -4376,20 +4439,20 @@
               case "message":
                 return s.every((a, o) => n.T.equals(a, r[o]));
               case "scalar":
-                return s.every((a, o) => rt(n.T, a, r[o]));
+                return s.every((a, o) => at(n.T, a, r[o]));
               case "enum":
-                return s.every((a, o) => rt(E.INT32, a, r[o]));
+                return s.every((a, o) => at(w.INT32, a, r[o]));
             }
             throw new Error("repeated cannot contain ".concat(n.kind));
           }
           switch (n.kind) {
             case "message":
               let a = s, o = r;
-              return n.T.fieldWrapper && (a !== void 0 && !st(a) && (a = n.T.fieldWrapper.wrapField(a)), o !== void 0 && !st(o) && (o = n.T.fieldWrapper.wrapField(o))), n.T.equals(a, o);
+              return n.T.fieldWrapper && (a !== void 0 && !rt(a) && (a = n.T.fieldWrapper.wrapField(a)), o !== void 0 && !rt(o) && (o = n.T.fieldWrapper.wrapField(o))), n.T.equals(a, o);
             case "enum":
-              return rt(E.INT32, s, r);
+              return at(w.INT32, s, r);
             case "scalar":
-              return rt(n.T, s, r);
+              return at(n.T, s, r);
             case "oneof":
               if (s.case !== r.case)
                 return false;
@@ -4400,9 +4463,9 @@
                 case "message":
                   return d.T.equals(s.value, r.value);
                 case "enum":
-                  return rt(E.INT32, s.value, r.value);
+                  return at(w.INT32, s.value, r.value);
                 case "scalar":
-                  return rt(d.T, s.value, r.value);
+                  return at(d.T, s.value, r.value);
               }
               throw new Error("oneof cannot contain ".concat(d.kind));
             case "map":
@@ -4412,10 +4475,10 @@
                   const l = n.V.T;
                   return c.every((h) => l.equals(s[h], r[h]));
                 case "enum":
-                  return c.every((h) => rt(E.INT32, s[h], r[h]));
+                  return c.every((h) => at(w.INT32, s[h], r[h]));
                 case "scalar":
                   const u = n.V.T;
-                  return c.every((h) => rt(u, s[h], r[h]));
+                  return c.every((h) => at(u, s[h], r[h]));
               }
               break;
           }
@@ -4450,7 +4513,7 @@
   function _n(i) {
     if (i === void 0)
       return i;
-    if (st(i))
+    if (rt(i))
       return i.clone();
     if (i instanceof Uint8Array) {
       const e = new Uint8Array(i.byteLength);
@@ -4461,27 +4524,27 @@
   function Qt(i) {
     return i instanceof Uint8Array ? i : new Uint8Array(i);
   }
-  function Pd(i, e, t) {
+  function Rd(i, e, t) {
     return {
       syntax: i,
-      json: pd(),
-      bin: kd(),
-      util: Object.assign(Object.assign({}, wd()), {
+      json: vd(),
+      bin: Sd(),
+      util: Object.assign(Object.assign({}, _d()), {
         newFieldList: e,
         initFields: t
       }),
       makeMessageType(n, s, r) {
-        return ed(this, n, s, r);
+        return nd(this, n, s, r);
       },
-      makeEnum: Zc,
-      makeEnumType: Aa,
-      getEnumType: $c,
+      makeEnum: td,
+      makeEnumType: xa,
+      getEnumType: ed,
       makeExtension(n, s, r) {
-        return cd(this, n, s, r);
+        return ld(this, n, s, r);
       }
     };
   }
-  class _d {
+  class Id {
     constructor(e, t) {
       this._fields = e, this._normalizer = t;
     }
@@ -4520,15 +4583,15 @@
       return this.members;
     }
   }
-  function Ka(i, e) {
-    const t = Ga(i);
-    return e ? t : Ad(Dd(t));
+  function Ga(i, e) {
+    const t = Ja(i);
+    return e ? t : Nd(xd(t));
   }
-  function Rd(i) {
-    return Ka(i, false);
+  function Od(i) {
+    return Ga(i, false);
   }
-  const Id = Ga;
-  function Ga(i) {
+  const Md = Ja;
+  function Ja(i) {
     let e = false;
     const t = [];
     for (let n = 0; n < i.length; n++) {
@@ -4556,13 +4619,13 @@
     }
     return t.join("");
   }
-  const Od = /* @__PURE__ */ new Set([
+  const Dd = /* @__PURE__ */ new Set([
     // names reserved by JavaScript
     "constructor",
     "toString",
     "toJSON",
     "valueOf"
-  ]), Md = /* @__PURE__ */ new Set([
+  ]), Ad = /* @__PURE__ */ new Set([
     // names reserved by the runtime
     "getType",
     "clone",
@@ -4575,13 +4638,13 @@
     "toJsonString",
     // names reserved by the runtime for the future
     "toObject"
-  ]), Ja = (i) => "".concat(i, "$"), Dd = (i) => Md.has(i) ? Ja(i) : i, Ad = (i) => Od.has(i) ? Ja(i) : i;
-  class xd {
+  ]), za = (i) => "".concat(i, "$"), xd = (i) => Ad.has(i) ? za(i) : i, Nd = (i) => Dd.has(i) ? za(i) : i;
+  class Ld {
     constructor(e) {
-      this.kind = "oneof", this.repeated = false, this.packed = false, this.opt = false, this.req = false, this.default = void 0, this.fields = [], this.name = e, this.localName = Rd(e);
+      this.kind = "oneof", this.repeated = false, this.packed = false, this.opt = false, this.req = false, this.default = void 0, this.fields = [], this.name = e, this.localName = Od(e);
     }
     addField(e) {
-      $(e.oneof === this, "field ".concat(e.name, " not one of ").concat(this.name)), this.fields.push(e);
+      Z(e.oneof === this, "field ".concat(e.name, " not one of ").concat(this.name)), this.fields.push(e);
     }
     findField(e) {
       if (!this._lookup) {
@@ -4592,23 +4655,23 @@
       return this._lookup[e];
     }
   }
-  function Nd(i, e) {
+  function Ud(i, e) {
     var t, n, s, r, a, o;
     const d = [];
     let c;
     for (const l of typeof i == "function" ? i() : i) {
       const u = l;
-      if (u.localName = Ka(l.name, l.oneof !== void 0), u.jsonName = (t = l.jsonName) !== null && t !== void 0 ? t : Id(l.name), u.repeated = (n = l.repeated) !== null && n !== void 0 ? n : false, l.kind == "scalar" && (u.L = (s = l.L) !== null && s !== void 0 ? s : ft.BIGINT), u.delimited = (r = l.delimited) !== null && r !== void 0 ? r : false, u.req = (a = l.req) !== null && a !== void 0 ? a : false, u.opt = (o = l.opt) !== null && o !== void 0 ? o : false, l.packed === void 0 && (u.packed = l.kind == "enum" || l.kind == "scalar" && l.T != E.BYTES && l.T != E.STRING), l.oneof !== void 0) {
+      if (u.localName = Ga(l.name, l.oneof !== void 0), u.jsonName = (t = l.jsonName) !== null && t !== void 0 ? t : Md(l.name), u.repeated = (n = l.repeated) !== null && n !== void 0 ? n : false, l.kind == "scalar" && (u.L = (s = l.L) !== null && s !== void 0 ? s : mt.BIGINT), u.delimited = (r = l.delimited) !== null && r !== void 0 ? r : false, u.req = (a = l.req) !== null && a !== void 0 ? a : false, u.opt = (o = l.opt) !== null && o !== void 0 ? o : false, l.packed === void 0 && (u.packed = l.kind == "enum" || l.kind == "scalar" && l.T != w.BYTES && l.T != w.STRING), l.oneof !== void 0) {
         const h = typeof l.oneof == "string" ? l.oneof : l.oneof.name;
-        (!c || c.name != h) && (c = new xd(h)), u.oneof = c, c.addField(u);
+        (!c || c.name != h) && (c = new Ld(h)), u.oneof = c, c.addField(u);
       }
       d.push(u);
     }
     return d;
   }
-  const p = Pd(
+  const p = Rd(
     "proto3",
-    (i) => new _d(i, (e) => Nd(e)),
+    (i) => new Id(i, (e) => Ud(e)),
     // TODO merge with proto2 and initExtensionField, also see initPartial, equals, clone
     (i) => {
       for (const e of i.getType().fields.byMember()) {
@@ -4638,7 +4701,7 @@
       }
     }
   );
-  class ke extends Os {
+  class Te extends Ms {
     constructor(e) {
       super(), this.seconds = Y.zero, this.nanos = 0, p.util.initPartial(e, this);
     }
@@ -4672,31 +4735,31 @@
       return new Date(Number(this.seconds) * 1e3 + Math.ceil(this.nanos / 1e6));
     }
     static now() {
-      return ke.fromDate(/* @__PURE__ */ new Date());
+      return Te.fromDate(/* @__PURE__ */ new Date());
     }
     static fromDate(e) {
       const t = e.getTime();
-      return new ke({
+      return new Te({
         seconds: Y.parse(Math.floor(t / 1e3)),
         nanos: t % 1e3 * 1e6
       });
     }
     static fromBinary(e, t) {
-      return new ke().fromBinary(e, t);
+      return new Te().fromBinary(e, t);
     }
     static fromJson(e, t) {
-      return new ke().fromJson(e, t);
+      return new Te().fromJson(e, t);
     }
     static fromJsonString(e, t) {
-      return new ke().fromJsonString(e, t);
+      return new Te().fromJsonString(e, t);
     }
     static equals(e, t) {
-      return p.util.equals(ke, e, t);
+      return p.util.equals(Te, e, t);
     }
   }
-  ke.runtime = p;
-  ke.typeName = "google.protobuf.Timestamp";
-  ke.fields = p.util.newFieldList(() => [{
+  Te.runtime = p;
+  Te.typeName = "google.protobuf.Timestamp";
+  Te.fields = p.util.newFieldList(() => [{
     no: 1,
     name: "seconds",
     kind: "scalar",
@@ -4709,7 +4772,7 @@
     T: 5
     /* ScalarType.INT32 */
   }]);
-  const Ld = /* @__PURE__ */ p.makeMessageType("livekit.MetricsBatch", () => [{
+  const Fd = /* @__PURE__ */ p.makeMessageType("livekit.MetricsBatch", () => [{
     no: 1,
     name: "timestamp_ms",
     kind: "scalar",
@@ -4719,7 +4782,7 @@
     no: 2,
     name: "normalized_timestamp",
     kind: "message",
-    T: ke
+    T: Te
   }, {
     no: 3,
     name: "str_data",
@@ -4730,15 +4793,15 @@
     no: 4,
     name: "time_series",
     kind: "message",
-    T: Ud,
+    T: Bd,
     repeated: true
   }, {
     no: 5,
     name: "events",
     kind: "message",
-    T: Bd,
+    T: qd,
     repeated: true
-  }]), Ud = /* @__PURE__ */ p.makeMessageType("livekit.TimeSeriesMetric", () => [{
+  }]), Bd = /* @__PURE__ */ p.makeMessageType("livekit.TimeSeriesMetric", () => [{
     no: 1,
     name: "label",
     kind: "scalar",
@@ -4760,7 +4823,7 @@
     no: 4,
     name: "samples",
     kind: "message",
-    T: Fd,
+    T: jd,
     repeated: true
   }, {
     no: 5,
@@ -4768,7 +4831,7 @@
     kind: "scalar",
     T: 13
     /* ScalarType.UINT32 */
-  }]), Fd = /* @__PURE__ */ p.makeMessageType("livekit.MetricSample", () => [{
+  }]), jd = /* @__PURE__ */ p.makeMessageType("livekit.MetricSample", () => [{
     no: 1,
     name: "timestamp_ms",
     kind: "scalar",
@@ -4778,14 +4841,14 @@
     no: 2,
     name: "normalized_timestamp",
     kind: "message",
-    T: ke
+    T: Te
   }, {
     no: 3,
     name: "value",
     kind: "scalar",
     T: 2
     /* ScalarType.FLOAT */
-  }]), Bd = /* @__PURE__ */ p.makeMessageType("livekit.EventMetric", () => [{
+  }]), qd = /* @__PURE__ */ p.makeMessageType("livekit.EventMetric", () => [{
     no: 1,
     name: "label",
     kind: "scalar",
@@ -4819,12 +4882,12 @@
     no: 6,
     name: "normalized_start_timestamp",
     kind: "message",
-    T: ke
+    T: Te
   }, {
     no: 7,
     name: "normalized_end_timestamp",
     kind: "message",
-    T: ke,
+    T: Te,
     opt: true
   }, {
     no: 8,
@@ -4838,7 +4901,7 @@
     kind: "scalar",
     T: 13
     /* ScalarType.UINT32 */
-  }]), jd = /* @__PURE__ */ p.makeEnum("livekit.AudioCodec", [{
+  }]), Vd = /* @__PURE__ */ p.makeEnum("livekit.AudioCodec", [{
     no: 0,
     name: "DEFAULT_AC"
   }, {
@@ -4850,7 +4913,7 @@
   }, {
     no: 3,
     name: "AC_MP3"
-  }]), qd = /* @__PURE__ */ p.makeEnum("livekit.VideoCodec", [{
+  }]), Wd = /* @__PURE__ */ p.makeEnum("livekit.VideoCodec", [{
     no: 0,
     name: "DEFAULT_VC"
   }, {
@@ -4865,13 +4928,13 @@
   }, {
     no: 4,
     name: "VP8"
-  }]), Vd = /* @__PURE__ */ p.makeEnum("livekit.ImageCodec", [{
+  }]), Hd = /* @__PURE__ */ p.makeEnum("livekit.ImageCodec", [{
     no: 0,
     name: "IC_DEFAULT"
   }, {
     no: 1,
     name: "IC_JPEG"
-  }]), za = /* @__PURE__ */ p.makeEnum("livekit.BackupCodecPolicy", [{
+  }]), Ya = /* @__PURE__ */ p.makeEnum("livekit.BackupCodecPolicy", [{
     no: 0,
     name: "PREFER_REGRESSION"
   }, {
@@ -4904,7 +4967,7 @@
   }, {
     no: 4,
     name: "SCREEN_SHARE_AUDIO"
-  }]), Ds = /* @__PURE__ */ p.makeEnum("livekit.VideoQuality", [{
+  }]), As = /* @__PURE__ */ p.makeEnum("livekit.VideoQuality", [{
     no: 0,
     name: "LOW"
   }, {
@@ -4988,7 +5051,7 @@
   }, {
     no: 16,
     name: "AGENT_ERROR"
-  }]), vt = /* @__PURE__ */ p.makeEnum("livekit.ReconnectReason", [{
+  }]), bt = /* @__PURE__ */ p.makeEnum("livekit.ReconnectReason", [{
     no: 0,
     name: "RR_UNKNOWN"
   }, {
@@ -5003,7 +5066,7 @@
   }, {
     no: 4,
     name: "RR_SWITCH_CANDIDATE"
-  }]), Wd = /* @__PURE__ */ p.makeEnum("livekit.SubscriptionError", [{
+  }]), Kd = /* @__PURE__ */ p.makeEnum("livekit.SubscriptionError", [{
     no: 0,
     name: "SE_UNKNOWN"
   }, {
@@ -5033,13 +5096,13 @@
   }, {
     no: 6,
     name: "TF_PRECONNECT_BUFFER"
-  }]), Ya = /* @__PURE__ */ p.makeEnum("livekit.PacketTrailerFeature", [{
+  }]), Qa = /* @__PURE__ */ p.makeEnum("livekit.PacketTrailerFeature", [{
     no: 0,
     name: "PTF_USER_TIMESTAMP"
   }, {
     no: 1,
     name: "PTF_FRAME_ID"
-  }]), si = /* @__PURE__ */ p.makeMessageType("livekit.Room", () => [{
+  }]), ri = /* @__PURE__ */ p.makeMessageType("livekit.Room", () => [{
     no: 1,
     name: "sid",
     kind: "scalar",
@@ -5121,7 +5184,7 @@
     no: 13,
     name: "version",
     kind: "message",
-    T: co
+    T: lo
   }]), Kn = /* @__PURE__ */ p.makeMessageType("livekit.Codec", () => [{
     no: 1,
     name: "mime",
@@ -5134,7 +5197,7 @@
     kind: "scalar",
     T: 9
     /* ScalarType.STRING */
-  }]), Hd = /* @__PURE__ */ p.makeMessageType("livekit.ParticipantPermission", () => [{
+  }]), Gd = /* @__PURE__ */ p.makeMessageType("livekit.ParticipantPermission", () => [{
     no: 1,
     name: "can_subscribe",
     kind: "scalar",
@@ -5251,7 +5314,7 @@
     no: 11,
     name: "permission",
     kind: "message",
-    T: Hd
+    T: Gd
   }, {
     no: 12,
     name: "region",
@@ -5288,13 +5351,13 @@
     no: 18,
     name: "kind_details",
     kind: "enum",
-    T: p.getEnumType(Kd),
+    T: p.getEnumType(Jd),
     repeated: true
   }, {
     no: 19,
     name: "data_tracks",
     kind: "message",
-    T: ri,
+    T: ai,
     repeated: true
   }, {
     no: 20,
@@ -5335,7 +5398,7 @@
   }, {
     no: 8,
     name: "BRIDGE"
-  }]), Kd = /* @__PURE__ */ p.makeEnum("livekit.ParticipantInfo.KindDetail", [{
+  }]), Jd = /* @__PURE__ */ p.makeEnum("livekit.ParticipantInfo.KindDetail", [{
     no: 0,
     name: "CLOUD_AGENT"
   }, {
@@ -5359,7 +5422,7 @@
   }, {
     no: 2,
     name: "CUSTOM"
-  }]), Gd = /* @__PURE__ */ p.makeMessageType("livekit.SimulcastCodecInfo", () => [{
+  }]), zd = /* @__PURE__ */ p.makeMessageType("livekit.SimulcastCodecInfo", () => [{
     no: 1,
     name: "mime_type",
     kind: "scalar",
@@ -5387,7 +5450,7 @@
     no: 5,
     name: "video_layer_mode",
     kind: "enum",
-    T: p.getEnumType(Qa)
+    T: p.getEnumType(Xa)
   }, {
     no: 6,
     name: "sdp_cid",
@@ -5468,7 +5531,7 @@
     no: 13,
     name: "codecs",
     kind: "message",
-    T: Gd,
+    T: zd,
     repeated: true
   }, {
     no: 14,
@@ -5497,7 +5560,7 @@
     no: 18,
     name: "version",
     kind: "message",
-    T: co
+    T: lo
   }, {
     no: 19,
     name: "audio_features",
@@ -5508,14 +5571,14 @@
     no: 20,
     name: "backup_codec_policy",
     kind: "enum",
-    T: p.getEnumType(za)
+    T: p.getEnumType(Ya)
   }, {
     no: 21,
     name: "packet_trailer_features",
     kind: "enum",
-    T: p.getEnumType(Ya),
+    T: p.getEnumType(Qa),
     repeated: true
-  }]), ri = /* @__PURE__ */ p.makeMessageType("livekit.DataTrackInfo", () => [{
+  }]), ai = /* @__PURE__ */ p.makeMessageType("livekit.DataTrackInfo", () => [{
     no: 1,
     name: "pub_handle",
     kind: "scalar",
@@ -5538,7 +5601,7 @@
     name: "encryption",
     kind: "enum",
     T: p.getEnumType(J)
-  }]), Jd = /* @__PURE__ */ p.makeMessageType("livekit.DataTrackSubscriptionOptions", () => [{
+  }]), Yd = /* @__PURE__ */ p.makeMessageType("livekit.DataTrackSubscriptionOptions", () => [{
     no: 1,
     name: "target_fps",
     kind: "scalar",
@@ -5548,7 +5611,7 @@
     no: 1,
     name: "quality",
     kind: "enum",
-    T: p.getEnumType(Ds)
+    T: p.getEnumType(As)
   }, {
     no: 2,
     name: "width",
@@ -5591,7 +5654,7 @@
     kind: "scalar",
     T: 13
     /* ScalarType.UINT32 */
-  }]), Qa = /* @__PURE__ */ p.makeEnum("livekit.VideoLayer.Mode", [{
+  }]), Xa = /* @__PURE__ */ p.makeEnum("livekit.VideoLayer.Mode", [{
     no: 0,
     name: "MODE_UNUSED"
   }, {
@@ -5607,7 +5670,7 @@
     no: 1,
     name: "kind",
     kind: "enum",
-    T: p.getEnumType(Et)
+    T: p.getEnumType(wt)
   }, {
     no: 4,
     name: "participant_identity",
@@ -5624,31 +5687,31 @@
     no: 2,
     name: "user",
     kind: "message",
-    T: As,
+    T: xs,
     oneof: "value"
   }, {
     no: 3,
     name: "speaker",
     kind: "message",
-    T: zd,
+    T: Qd,
     oneof: "value"
   }, {
     no: 6,
     name: "sip_dtmf",
     kind: "message",
-    T: eo,
+    T: to,
     oneof: "value"
   }, {
     no: 7,
     name: "transcription",
     kind: "message",
-    T: Yd,
+    T: Xd,
     oneof: "value"
   }, {
     no: 8,
     name: "metrics",
     kind: "message",
-    T: Ld,
+    T: Fd,
     oneof: "value"
   }, {
     no: 9,
@@ -5660,19 +5723,19 @@
     no: 10,
     name: "rpc_request",
     kind: "message",
-    T: xs,
+    T: Ns,
     oneof: "value"
   }, {
     no: 11,
     name: "rpc_ack",
     kind: "message",
-    T: Ns,
+    T: Ls,
     oneof: "value"
   }, {
     no: 12,
     name: "rpc_response",
     kind: "message",
-    T: Ls,
+    T: Us,
     oneof: "value"
   }, {
     no: 13,
@@ -5696,7 +5759,7 @@
     no: 18,
     name: "encrypted_packet",
     kind: "message",
-    T: Xa,
+    T: $a,
     oneof: "value"
   }, {
     no: 16,
@@ -5710,13 +5773,13 @@
     kind: "scalar",
     T: 9
     /* ScalarType.STRING */
-  }]), Et = /* @__PURE__ */ p.makeEnum("livekit.DataPacket.Kind", [{
+  }]), wt = /* @__PURE__ */ p.makeEnum("livekit.DataPacket.Kind", [{
     no: 0,
     name: "RELIABLE"
   }, {
     no: 1,
     name: "LOSSY"
-  }]), Xa = /* @__PURE__ */ p.makeMessageType("livekit.EncryptedPacket", () => [{
+  }]), $a = /* @__PURE__ */ p.makeMessageType("livekit.EncryptedPacket", () => [{
     no: 1,
     name: "encryption_type",
     kind: "enum",
@@ -5739,11 +5802,11 @@
     kind: "scalar",
     T: 12
     /* ScalarType.BYTES */
-  }]), $a = /* @__PURE__ */ p.makeMessageType("livekit.EncryptedPacketPayload", () => [{
+  }]), Za = /* @__PURE__ */ p.makeMessageType("livekit.EncryptedPacketPayload", () => [{
     no: 1,
     name: "user",
     kind: "message",
-    T: As,
+    T: xs,
     oneof: "value"
   }, {
     no: 3,
@@ -5755,19 +5818,19 @@
     no: 4,
     name: "rpc_request",
     kind: "message",
-    T: xs,
+    T: Ns,
     oneof: "value"
   }, {
     no: 5,
     name: "rpc_ack",
     kind: "message",
-    T: Ns,
+    T: Ls,
     oneof: "value"
   }, {
     no: 6,
     name: "rpc_response",
     kind: "message",
-    T: Ls,
+    T: Us,
     oneof: "value"
   }, {
     no: 7,
@@ -5787,13 +5850,13 @@
     kind: "message",
     T: Yn,
     oneof: "value"
-  }]), zd = /* @__PURE__ */ p.makeMessageType("livekit.ActiveSpeakerUpdate", () => [{
+  }]), Qd = /* @__PURE__ */ p.makeMessageType("livekit.ActiveSpeakerUpdate", () => [{
     no: 1,
     name: "speakers",
     kind: "message",
-    T: Za,
+    T: eo,
     repeated: true
-  }]), Za = /* @__PURE__ */ p.makeMessageType("livekit.SpeakerInfo", () => [{
+  }]), eo = /* @__PURE__ */ p.makeMessageType("livekit.SpeakerInfo", () => [{
     no: 1,
     name: "sid",
     kind: "scalar",
@@ -5811,7 +5874,7 @@
     kind: "scalar",
     T: 8
     /* ScalarType.BOOL */
-  }]), As = /* @__PURE__ */ p.makeMessageType("livekit.UserPacket", () => [{
+  }]), xs = /* @__PURE__ */ p.makeMessageType("livekit.UserPacket", () => [{
     no: 1,
     name: "participant_sid",
     kind: "scalar",
@@ -5871,7 +5934,7 @@
     kind: "scalar",
     T: 12
     /* ScalarType.BYTES */
-  }]), eo = /* @__PURE__ */ p.makeMessageType("livekit.SipDTMF", () => [{
+  }]), to = /* @__PURE__ */ p.makeMessageType("livekit.SipDTMF", () => [{
     no: 3,
     name: "code",
     kind: "scalar",
@@ -5883,7 +5946,7 @@
     kind: "scalar",
     T: 9
     /* ScalarType.STRING */
-  }]), Yd = /* @__PURE__ */ p.makeMessageType("livekit.Transcription", () => [{
+  }]), Xd = /* @__PURE__ */ p.makeMessageType("livekit.Transcription", () => [{
     no: 2,
     name: "transcribed_participant_identity",
     kind: "scalar",
@@ -5899,9 +5962,9 @@
     no: 4,
     name: "segments",
     kind: "message",
-    T: Qd,
+    T: $d,
     repeated: true
-  }]), Qd = /* @__PURE__ */ p.makeMessageType("livekit.TranscriptionSegment", () => [{
+  }]), $d = /* @__PURE__ */ p.makeMessageType("livekit.TranscriptionSegment", () => [{
     no: 1,
     name: "id",
     kind: "scalar",
@@ -5973,7 +6036,7 @@
     kind: "scalar",
     T: 8
     /* ScalarType.BOOL */
-  }]), xs = /* @__PURE__ */ p.makeMessageType("livekit.RpcRequest", () => [{
+  }]), Ns = /* @__PURE__ */ p.makeMessageType("livekit.RpcRequest", () => [{
     no: 1,
     name: "id",
     kind: "scalar",
@@ -6009,13 +6072,13 @@
     kind: "scalar",
     T: 12
     /* ScalarType.BYTES */
-  }]), Ns = /* @__PURE__ */ p.makeMessageType("livekit.RpcAck", () => [{
+  }]), Ls = /* @__PURE__ */ p.makeMessageType("livekit.RpcAck", () => [{
     no: 1,
     name: "request_id",
     kind: "scalar",
     T: 9
     /* ScalarType.STRING */
-  }]), Ls = /* @__PURE__ */ p.makeMessageType("livekit.RpcResponse", () => [{
+  }]), Us = /* @__PURE__ */ p.makeMessageType("livekit.RpcResponse", () => [{
     no: 1,
     name: "request_id",
     kind: "scalar",
@@ -6031,7 +6094,7 @@
     no: 3,
     name: "error",
     kind: "message",
-    T: to,
+    T: no,
     oneof: "value"
   }, {
     no: 4,
@@ -6039,7 +6102,7 @@
     kind: "scalar",
     T: 12,
     oneof: "value"
-  }]), to = /* @__PURE__ */ p.makeMessageType("livekit.RpcError", () => [{
+  }]), no = /* @__PURE__ */ p.makeMessageType("livekit.RpcError", () => [{
     no: 1,
     name: "code",
     kind: "scalar",
@@ -6057,7 +6120,7 @@
     kind: "scalar",
     T: 9
     /* ScalarType.STRING */
-  }]), no = /* @__PURE__ */ p.makeMessageType("livekit.ParticipantTracks", () => [{
+  }]), io = /* @__PURE__ */ p.makeMessageType("livekit.ParticipantTracks", () => [{
     no: 1,
     name: "participant_sid",
     kind: "scalar",
@@ -6069,11 +6132,11 @@
     kind: "scalar",
     T: 9,
     repeated: true
-  }]), io = /* @__PURE__ */ p.makeMessageType("livekit.ServerInfo", () => [{
+  }]), so = /* @__PURE__ */ p.makeMessageType("livekit.ServerInfo", () => [{
     no: 1,
     name: "edition",
     kind: "enum",
-    T: p.getEnumType(so)
+    T: p.getEnumType(ro)
   }, {
     no: 2,
     name: "version",
@@ -6110,17 +6173,17 @@
     kind: "scalar",
     T: 5
     /* ScalarType.INT32 */
-  }]), so = /* @__PURE__ */ p.makeEnum("livekit.ServerInfo.Edition", [{
+  }]), ro = /* @__PURE__ */ p.makeEnum("livekit.ServerInfo.Edition", [{
     no: 0,
     name: "Standard"
   }, {
     no: 1,
     name: "Cloud"
-  }]), ro = /* @__PURE__ */ p.makeMessageType("livekit.ClientInfo", () => [{
+  }]), ao = /* @__PURE__ */ p.makeMessageType("livekit.ClientInfo", () => [{
     no: 1,
     name: "sdk",
     kind: "enum",
-    T: p.getEnumType(ao)
+    T: p.getEnumType(oo)
   }, {
     no: 2,
     name: "version",
@@ -6187,7 +6250,7 @@
     kind: "scalar",
     T: 5
     /* ScalarType.INT32 */
-  }]), ao = /* @__PURE__ */ p.makeEnum("livekit.ClientInfo.SDK", [{
+  }]), oo = /* @__PURE__ */ p.makeEnum("livekit.ClientInfo.SDK", [{
     no: 0,
     name: "UNKNOWN"
   }, {
@@ -6232,16 +6295,16 @@
   }, {
     no: 14,
     name: "ESP32"
-  }]), oo = /* @__PURE__ */ p.makeMessageType("livekit.ClientConfiguration", () => [{
+  }]), co = /* @__PURE__ */ p.makeMessageType("livekit.ClientConfiguration", () => [{
     no: 1,
     name: "video",
     kind: "message",
-    T: wr
+    T: Pr
   }, {
     no: 2,
     name: "screen",
     kind: "message",
-    T: wr
+    T: Pr
   }, {
     no: 3,
     name: "resume_connection",
@@ -6251,18 +6314,18 @@
     no: 4,
     name: "disabled_codecs",
     kind: "message",
-    T: Xd
+    T: Zd
   }, {
     no: 5,
     name: "force_relay",
     kind: "enum",
     T: p.getEnumType(hn)
-  }]), wr = /* @__PURE__ */ p.makeMessageType("livekit.VideoConfiguration", () => [{
+  }]), Pr = /* @__PURE__ */ p.makeMessageType("livekit.VideoConfiguration", () => [{
     no: 1,
     name: "hardware_encoder",
     kind: "enum",
     T: p.getEnumType(hn)
-  }]), Xd = /* @__PURE__ */ p.makeMessageType("livekit.DisabledCodecs", () => [{
+  }]), Zd = /* @__PURE__ */ p.makeMessageType("livekit.DisabledCodecs", () => [{
     no: 1,
     name: "codecs",
     kind: "message",
@@ -6274,7 +6337,7 @@
     kind: "message",
     T: Kn,
     repeated: true
-  }]), co = /* @__PURE__ */ p.makeMessageType("livekit.TimedVersion", () => [{
+  }]), lo = /* @__PURE__ */ p.makeMessageType("livekit.TimedVersion", () => [{
     no: 1,
     name: "unix_micro",
     kind: "scalar",
@@ -6286,7 +6349,7 @@
     kind: "scalar",
     T: 5
     /* ScalarType.INT32 */
-  }]), Zi = /* @__PURE__ */ p.makeEnum("livekit.DataStream.OperationType", [{
+  }]), es = /* @__PURE__ */ p.makeEnum("livekit.DataStream.OperationType", [{
     no: 0,
     name: "CREATE"
   }, {
@@ -6298,11 +6361,11 @@
   }, {
     no: 3,
     name: "REACTION"
-  }]), lo = /* @__PURE__ */ p.makeMessageType("livekit.DataStream.TextHeader", () => [{
+  }]), uo = /* @__PURE__ */ p.makeMessageType("livekit.DataStream.TextHeader", () => [{
     no: 1,
     name: "operation_type",
     kind: "enum",
-    T: p.getEnumType(Zi)
+    T: p.getEnumType(es)
   }, {
     no: 2,
     name: "version",
@@ -6329,7 +6392,7 @@
     /* ScalarType.BOOL */
   }], {
     localName: "DataStream_TextHeader"
-  }), uo = /* @__PURE__ */ p.makeMessageType("livekit.DataStream.ByteHeader", () => [{
+  }), ho = /* @__PURE__ */ p.makeMessageType("livekit.DataStream.ByteHeader", () => [{
     no: 1,
     name: "name",
     kind: "scalar",
@@ -6386,13 +6449,13 @@
     no: 9,
     name: "text_header",
     kind: "message",
-    T: lo,
+    T: uo,
     oneof: "content_header"
   }, {
     no: 10,
     name: "byte_header",
     kind: "message",
-    T: uo,
+    T: ho,
     oneof: "content_header"
   }], {
     localName: "DataStream_Header"
@@ -6452,7 +6515,7 @@
     }
   }], {
     localName: "DataStream_Trailer"
-  }), $d = /* @__PURE__ */ p.makeMessageType("livekit.FilterParams", () => [{
+  }), el = /* @__PURE__ */ p.makeMessageType("livekit.FilterParams", () => [{
     no: 1,
     name: "include_events",
     kind: "scalar",
@@ -6464,7 +6527,7 @@
     kind: "scalar",
     T: 9,
     repeated: true
-  }]), Zd = /* @__PURE__ */ p.makeMessageType("livekit.WebhookConfig", () => [{
+  }]), tl = /* @__PURE__ */ p.makeMessageType("livekit.WebhookConfig", () => [{
     no: 1,
     name: "url",
     kind: "scalar",
@@ -6480,8 +6543,8 @@
     no: 3,
     name: "filter_params",
     kind: "message",
-    T: $d
-  }]), el = /* @__PURE__ */ p.makeMessageType("livekit.SubscribedAudioCodec", () => [{
+    T: el
+  }]), nl = /* @__PURE__ */ p.makeMessageType("livekit.SubscribedAudioCodec", () => [{
     no: 1,
     name: "codec",
     kind: "scalar",
@@ -6493,13 +6556,13 @@
     kind: "scalar",
     T: 8
     /* ScalarType.BOOL */
-  }]), tl = /* @__PURE__ */ p.makeEnum("livekit.JobRestartPolicy", [{
+  }]), il = /* @__PURE__ */ p.makeEnum("livekit.JobRestartPolicy", [{
     no: 0,
     name: "JRP_ON_FAILURE"
   }, {
     no: 1,
     name: "JRP_NEVER"
-  }]), es = /* @__PURE__ */ p.makeMessageType("livekit.RoomAgentDispatch", () => [{
+  }]), ts = /* @__PURE__ */ p.makeMessageType("livekit.RoomAgentDispatch", () => [{
     no: 1,
     name: "agent_name",
     kind: "scalar",
@@ -6515,20 +6578,20 @@
     no: 3,
     name: "restart_policy",
     kind: "enum",
-    T: p.getEnumType(tl)
+    T: p.getEnumType(il)
   }]), Le = /* @__PURE__ */ p.makeEnum("livekit.SignalTarget", [{
     no: 0,
     name: "PUBLISHER"
   }, {
     no: 1,
     name: "SUBSCRIBER"
-  }]), ts = /* @__PURE__ */ p.makeEnum("livekit.StreamState", [{
+  }]), ns = /* @__PURE__ */ p.makeEnum("livekit.StreamState", [{
     no: 0,
     name: "ACTIVE"
   }, {
     no: 1,
     name: "PAUSED"
-  }]), nl = /* @__PURE__ */ p.makeEnum("livekit.CandidateProtocol", [{
+  }]), sl = /* @__PURE__ */ p.makeEnum("livekit.CandidateProtocol", [{
     no: 0,
     name: "UDP"
   }, {
@@ -6537,23 +6600,23 @@
   }, {
     no: 2,
     name: "TLS"
-  }]), il = /* @__PURE__ */ p.makeMessageType("livekit.SignalRequest", () => [{
+  }]), rl = /* @__PURE__ */ p.makeMessageType("livekit.SignalRequest", () => [{
     no: 1,
     name: "offer",
     kind: "message",
-    T: mt,
+    T: pt,
     oneof: "message"
   }, {
     no: 2,
     name: "answer",
     kind: "message",
-    T: mt,
+    T: pt,
     oneof: "message"
   }, {
     no: 3,
     name: "trickle",
     kind: "message",
-    T: ai,
+    T: oi,
     oneof: "message"
   }, {
     no: 4,
@@ -6565,43 +6628,43 @@
     no: 5,
     name: "mute",
     kind: "message",
-    T: oi,
+    T: ci,
     oneof: "message"
   }, {
     no: 6,
     name: "subscription",
     kind: "message",
-    T: ci,
+    T: di,
     oneof: "message"
   }, {
     no: 7,
     name: "track_setting",
     kind: "message",
-    T: mo,
+    T: po,
     oneof: "message"
   }, {
     no: 8,
     name: "leave",
     kind: "message",
-    T: di,
+    T: li,
     oneof: "message"
   }, {
     no: 10,
     name: "update_layers",
     kind: "message",
-    T: go,
+    T: vo,
     oneof: "message"
   }, {
     no: 11,
     name: "subscription_permission",
     kind: "message",
-    T: yo,
+    T: ko,
     oneof: "message"
   }, {
     no: 12,
     name: "sync_state",
     kind: "message",
-    T: Hs,
+    T: Ks,
     oneof: "message"
   }, {
     no: 13,
@@ -6619,127 +6682,127 @@
     no: 15,
     name: "update_metadata",
     kind: "message",
-    T: Vs,
+    T: Ws,
     oneof: "message"
   }, {
     no: 16,
     name: "ping_req",
     kind: "message",
-    T: So,
+    T: Co,
     oneof: "message"
   }, {
     no: 17,
     name: "update_audio_track",
     kind: "message",
-    T: qs,
+    T: Vs,
     oneof: "message"
   }, {
     no: 18,
     name: "update_video_track",
     kind: "message",
-    T: po,
+    T: go,
     oneof: "message"
   }, {
     no: 19,
     name: "publish_data_track_request",
     kind: "message",
-    T: Us,
+    T: Fs,
     oneof: "message"
   }, {
     no: 20,
     name: "unpublish_data_track_request",
     kind: "message",
-    T: Bs,
+    T: js,
     oneof: "message"
   }, {
     no: 21,
     name: "update_data_subscription",
     kind: "message",
-    T: ho,
+    T: fo,
     oneof: "message"
-  }]), Pr = /* @__PURE__ */ p.makeMessageType("livekit.SignalResponse", () => [{
+  }]), _r = /* @__PURE__ */ p.makeMessageType("livekit.SignalResponse", () => [{
     no: 1,
     name: "join",
     kind: "message",
-    T: ol,
+    T: dl,
     oneof: "message"
   }, {
     no: 2,
     name: "answer",
     kind: "message",
-    T: mt,
+    T: pt,
     oneof: "message"
   }, {
     no: 3,
     name: "offer",
     kind: "message",
-    T: mt,
+    T: pt,
     oneof: "message"
   }, {
     no: 4,
     name: "trickle",
     kind: "message",
-    T: ai,
+    T: oi,
     oneof: "message"
   }, {
     no: 5,
     name: "update",
     kind: "message",
-    T: ll,
+    T: hl,
     oneof: "message"
   }, {
     no: 6,
     name: "track_published",
     kind: "message",
-    T: js,
+    T: qs,
     oneof: "message"
   }, {
     no: 8,
     name: "leave",
     kind: "message",
-    T: di,
+    T: li,
     oneof: "message"
   }, {
     no: 9,
     name: "mute",
     kind: "message",
-    T: oi,
+    T: ci,
     oneof: "message"
   }, {
     no: 10,
     name: "speakers_changed",
     kind: "message",
-    T: ul,
+    T: fl,
     oneof: "message"
   }, {
     no: 11,
     name: "room_update",
     kind: "message",
-    T: hl,
+    T: ml,
     oneof: "message"
   }, {
     no: 12,
     name: "connection_quality",
     kind: "message",
-    T: ml,
+    T: gl,
     oneof: "message"
   }, {
     no: 13,
     name: "stream_state_update",
     kind: "message",
-    T: gl,
+    T: bl,
     oneof: "message"
   }, {
     no: 14,
     name: "subscribed_quality_update",
     kind: "message",
-    T: bl,
+    T: kl,
     oneof: "message"
   }, {
     no: 15,
     name: "subscription_permission_update",
     kind: "message",
-    T: kl,
+    T: Sl,
     oneof: "message"
   }, {
     no: 16,
@@ -6751,7 +6814,7 @@
     no: 17,
     name: "track_unpublished",
     kind: "message",
-    T: dl,
+    T: ul,
     oneof: "message"
   }, {
     no: 18,
@@ -6763,69 +6826,69 @@
     no: 19,
     name: "reconnect",
     kind: "message",
-    T: cl,
+    T: ll,
     oneof: "message"
   }, {
     no: 20,
     name: "pong_resp",
     kind: "message",
-    T: Sl,
+    T: El,
     oneof: "message"
   }, {
     no: 21,
     name: "subscription_response",
     kind: "message",
-    T: wl,
+    T: _l,
     oneof: "message"
   }, {
     no: 22,
     name: "request_response",
     kind: "message",
-    T: Pl,
+    T: Rl,
     oneof: "message"
   }, {
     no: 23,
     name: "track_subscribed",
     kind: "message",
-    T: _l,
+    T: Il,
     oneof: "message"
   }, {
     no: 24,
     name: "room_moved",
     kind: "message",
-    T: Tl,
+    T: Cl,
     oneof: "message"
   }, {
     no: 25,
     name: "media_sections_requirement",
     kind: "message",
-    T: Ol,
+    T: Dl,
     oneof: "message"
   }, {
     no: 26,
     name: "subscribed_audio_codec_update",
     kind: "message",
-    T: yl,
+    T: Tl,
     oneof: "message"
   }, {
     no: 27,
     name: "publish_data_track_response",
     kind: "message",
-    T: Fs,
+    T: Bs,
     oneof: "message"
   }, {
     no: 28,
     name: "unpublish_data_track_response",
     kind: "message",
-    T: sl,
+    T: al,
     oneof: "message"
   }, {
     no: 29,
     name: "data_track_subscriber_handles",
     kind: "message",
-    T: rl,
+    T: ol,
     oneof: "message"
-  }]), ns = /* @__PURE__ */ p.makeMessageType("livekit.SimulcastCodec", () => [{
+  }]), is = /* @__PURE__ */ p.makeMessageType("livekit.SimulcastCodec", () => [{
     no: 1,
     name: "codec",
     kind: "scalar",
@@ -6847,7 +6910,7 @@
     no: 5,
     name: "video_layer_mode",
     kind: "enum",
-    T: p.getEnumType(Qa)
+    T: p.getEnumType(Xa)
   }]), mn = /* @__PURE__ */ p.makeMessageType("livekit.AddTrackRequest", () => [{
     no: 1,
     name: "cid",
@@ -6904,7 +6967,7 @@
     no: 10,
     name: "simulcast_codecs",
     kind: "message",
-    T: ns,
+    T: is,
     repeated: true
   }, {
     no: 11,
@@ -6939,7 +7002,7 @@
     no: 16,
     name: "backup_codec_policy",
     kind: "enum",
-    T: p.getEnumType(za)
+    T: p.getEnumType(Ya)
   }, {
     no: 17,
     name: "audio_features",
@@ -6950,9 +7013,9 @@
     no: 18,
     name: "packet_trailer_features",
     kind: "enum",
-    T: p.getEnumType(Ya),
+    T: p.getEnumType(Qa),
     repeated: true
-  }]), Us = /* @__PURE__ */ p.makeMessageType("livekit.PublishDataTrackRequest", () => [{
+  }]), Fs = /* @__PURE__ */ p.makeMessageType("livekit.PublishDataTrackRequest", () => [{
     no: 1,
     name: "pub_handle",
     kind: "scalar",
@@ -6969,32 +7032,32 @@
     name: "encryption",
     kind: "enum",
     T: p.getEnumType(J)
-  }]), Fs = /* @__PURE__ */ p.makeMessageType("livekit.PublishDataTrackResponse", () => [{
+  }]), Bs = /* @__PURE__ */ p.makeMessageType("livekit.PublishDataTrackResponse", () => [{
     no: 1,
     name: "info",
     kind: "message",
-    T: ri
-  }]), Bs = /* @__PURE__ */ p.makeMessageType("livekit.UnpublishDataTrackRequest", () => [{
+    T: ai
+  }]), js = /* @__PURE__ */ p.makeMessageType("livekit.UnpublishDataTrackRequest", () => [{
     no: 1,
     name: "pub_handle",
     kind: "scalar",
     T: 13
     /* ScalarType.UINT32 */
-  }]), sl = /* @__PURE__ */ p.makeMessageType("livekit.UnpublishDataTrackResponse", () => [{
+  }]), al = /* @__PURE__ */ p.makeMessageType("livekit.UnpublishDataTrackResponse", () => [{
     no: 1,
     name: "info",
     kind: "message",
-    T: ri
-  }]), rl = /* @__PURE__ */ p.makeMessageType("livekit.DataTrackSubscriberHandles", () => [{
+    T: ai
+  }]), ol = /* @__PURE__ */ p.makeMessageType("livekit.DataTrackSubscriberHandles", () => [{
     no: 1,
     name: "sub_handles",
     kind: "map",
     K: 13,
     V: {
       kind: "message",
-      T: al
+      T: cl
     }
-  }]), al = /* @__PURE__ */ p.makeMessageType("livekit.DataTrackSubscriberHandles.PublishedDataTrack", () => [{
+  }]), cl = /* @__PURE__ */ p.makeMessageType("livekit.DataTrackSubscriberHandles.PublishedDataTrack", () => [{
     no: 1,
     name: "publisher_identity",
     kind: "scalar",
@@ -7014,7 +7077,7 @@
     /* ScalarType.STRING */
   }], {
     localName: "DataTrackSubscriberHandles_PublishedDataTrack"
-  }), ai = /* @__PURE__ */ p.makeMessageType("livekit.TrickleRequest", () => [{
+  }), oi = /* @__PURE__ */ p.makeMessageType("livekit.TrickleRequest", () => [{
     no: 1,
     name: "candidateInit",
     kind: "scalar",
@@ -7031,7 +7094,7 @@
     kind: "scalar",
     T: 8
     /* ScalarType.BOOL */
-  }]), oi = /* @__PURE__ */ p.makeMessageType("livekit.MuteTrackRequest", () => [{
+  }]), ci = /* @__PURE__ */ p.makeMessageType("livekit.MuteTrackRequest", () => [{
     no: 1,
     name: "sid",
     kind: "scalar",
@@ -7043,11 +7106,11 @@
     kind: "scalar",
     T: 8
     /* ScalarType.BOOL */
-  }]), ol = /* @__PURE__ */ p.makeMessageType("livekit.JoinResponse", () => [{
+  }]), dl = /* @__PURE__ */ p.makeMessageType("livekit.JoinResponse", () => [{
     no: 1,
     name: "room",
     kind: "message",
-    T: si
+    T: ri
   }, {
     no: 2,
     name: "participant",
@@ -7069,7 +7132,7 @@
     no: 5,
     name: "ice_servers",
     kind: "message",
-    T: vo,
+    T: bo,
     repeated: true
   }, {
     no: 6,
@@ -7087,7 +7150,7 @@
     no: 8,
     name: "client_configuration",
     kind: "message",
-    T: oo
+    T: co
   }, {
     no: 9,
     name: "server_region",
@@ -7110,7 +7173,7 @@
     no: 12,
     name: "server_info",
     kind: "message",
-    T: io
+    T: so
   }, {
     no: 13,
     name: "sif_trailer",
@@ -7129,29 +7192,29 @@
     kind: "scalar",
     T: 8
     /* ScalarType.BOOL */
-  }]), cl = /* @__PURE__ */ p.makeMessageType("livekit.ReconnectResponse", () => [{
+  }]), ll = /* @__PURE__ */ p.makeMessageType("livekit.ReconnectResponse", () => [{
     no: 1,
     name: "ice_servers",
     kind: "message",
-    T: vo,
+    T: bo,
     repeated: true
   }, {
     no: 2,
     name: "client_configuration",
     kind: "message",
-    T: oo
+    T: co
   }, {
     no: 3,
     name: "server_info",
     kind: "message",
-    T: io
+    T: so
   }, {
     no: 4,
     name: "last_message_seq",
     kind: "scalar",
     T: 13
     /* ScalarType.UINT32 */
-  }]), js = /* @__PURE__ */ p.makeMessageType("livekit.TrackPublishedResponse", () => [{
+  }]), qs = /* @__PURE__ */ p.makeMessageType("livekit.TrackPublishedResponse", () => [{
     no: 1,
     name: "cid",
     kind: "scalar",
@@ -7162,13 +7225,13 @@
     name: "track",
     kind: "message",
     T: Lt
-  }]), dl = /* @__PURE__ */ p.makeMessageType("livekit.TrackUnpublishedResponse", () => [{
+  }]), ul = /* @__PURE__ */ p.makeMessageType("livekit.TrackUnpublishedResponse", () => [{
     no: 1,
     name: "track_sid",
     kind: "scalar",
     T: 9
     /* ScalarType.STRING */
-  }]), mt = /* @__PURE__ */ p.makeMessageType("livekit.SessionDescription", () => [{
+  }]), pt = /* @__PURE__ */ p.makeMessageType("livekit.SessionDescription", () => [{
     no: 1,
     name: "type",
     kind: "scalar",
@@ -7196,13 +7259,13 @@
       T: 9
       /* ScalarType.STRING */
     }
-  }]), ll = /* @__PURE__ */ p.makeMessageType("livekit.ParticipantUpdate", () => [{
+  }]), hl = /* @__PURE__ */ p.makeMessageType("livekit.ParticipantUpdate", () => [{
     no: 1,
     name: "participants",
     kind: "message",
     T: Ot,
     repeated: true
-  }]), ci = /* @__PURE__ */ p.makeMessageType("livekit.UpdateSubscription", () => [{
+  }]), di = /* @__PURE__ */ p.makeMessageType("livekit.UpdateSubscription", () => [{
     no: 1,
     name: "track_sids",
     kind: "scalar",
@@ -7218,15 +7281,15 @@
     no: 3,
     name: "participant_tracks",
     kind: "message",
-    T: no,
+    T: io,
     repeated: true
-  }]), ho = /* @__PURE__ */ p.makeMessageType("livekit.UpdateDataSubscription", () => [{
+  }]), fo = /* @__PURE__ */ p.makeMessageType("livekit.UpdateDataSubscription", () => [{
     no: 1,
     name: "updates",
     kind: "message",
-    T: fo,
+    T: mo,
     repeated: true
-  }]), fo = /* @__PURE__ */ p.makeMessageType("livekit.UpdateDataSubscription.Update", () => [{
+  }]), mo = /* @__PURE__ */ p.makeMessageType("livekit.UpdateDataSubscription.Update", () => [{
     no: 1,
     name: "track_sid",
     kind: "scalar",
@@ -7242,10 +7305,10 @@
     no: 3,
     name: "options",
     kind: "message",
-    T: Jd
+    T: Yd
   }], {
     localName: "UpdateDataSubscription_Update"
-  }), mo = /* @__PURE__ */ p.makeMessageType("livekit.UpdateTrackSettings", () => [{
+  }), po = /* @__PURE__ */ p.makeMessageType("livekit.UpdateTrackSettings", () => [{
     no: 1,
     name: "track_sids",
     kind: "scalar",
@@ -7261,7 +7324,7 @@
     no: 4,
     name: "quality",
     kind: "enum",
-    T: p.getEnumType(Ds)
+    T: p.getEnumType(As)
   }, {
     no: 5,
     name: "width",
@@ -7286,7 +7349,7 @@
     kind: "scalar",
     T: 13
     /* ScalarType.UINT32 */
-  }]), qs = /* @__PURE__ */ p.makeMessageType("livekit.UpdateLocalAudioTrack", () => [{
+  }]), Vs = /* @__PURE__ */ p.makeMessageType("livekit.UpdateLocalAudioTrack", () => [{
     no: 1,
     name: "track_sid",
     kind: "scalar",
@@ -7298,7 +7361,7 @@
     kind: "enum",
     T: p.getEnumType(ae),
     repeated: true
-  }]), po = /* @__PURE__ */ p.makeMessageType("livekit.UpdateLocalVideoTrack", () => [{
+  }]), go = /* @__PURE__ */ p.makeMessageType("livekit.UpdateLocalVideoTrack", () => [{
     no: 1,
     name: "track_sid",
     kind: "scalar",
@@ -7316,7 +7379,7 @@
     kind: "scalar",
     T: 13
     /* ScalarType.UINT32 */
-  }]), di = /* @__PURE__ */ p.makeMessageType("livekit.LeaveRequest", () => [{
+  }]), li = /* @__PURE__ */ p.makeMessageType("livekit.LeaveRequest", () => [{
     no: 1,
     name: "can_reconnect",
     kind: "scalar",
@@ -7336,7 +7399,7 @@
     no: 4,
     name: "regions",
     kind: "message",
-    T: Cl
+    T: wl
   }]), Bt = /* @__PURE__ */ p.makeEnum("livekit.LeaveRequest.Action", [{
     no: 0,
     name: "DISCONNECT"
@@ -7346,7 +7409,7 @@
   }, {
     no: 2,
     name: "RECONNECT"
-  }]), go = /* @__PURE__ */ p.makeMessageType("livekit.UpdateVideoLayers", () => [{
+  }]), vo = /* @__PURE__ */ p.makeMessageType("livekit.UpdateVideoLayers", () => [{
     no: 1,
     name: "track_sid",
     kind: "scalar",
@@ -7358,7 +7421,7 @@
     kind: "message",
     T: ut,
     repeated: true
-  }]), Vs = /* @__PURE__ */ p.makeMessageType("livekit.UpdateParticipantMetadata", () => [{
+  }]), Ws = /* @__PURE__ */ p.makeMessageType("livekit.UpdateParticipantMetadata", () => [{
     no: 1,
     name: "metadata",
     kind: "scalar",
@@ -7386,7 +7449,7 @@
     kind: "scalar",
     T: 13
     /* ScalarType.UINT32 */
-  }]), vo = /* @__PURE__ */ p.makeMessageType("livekit.ICEServer", () => [{
+  }]), bo = /* @__PURE__ */ p.makeMessageType("livekit.ICEServer", () => [{
     no: 1,
     name: "urls",
     kind: "scalar",
@@ -7404,18 +7467,18 @@
     kind: "scalar",
     T: 9
     /* ScalarType.STRING */
-  }]), ul = /* @__PURE__ */ p.makeMessageType("livekit.SpeakersChanged", () => [{
+  }]), fl = /* @__PURE__ */ p.makeMessageType("livekit.SpeakersChanged", () => [{
     no: 1,
     name: "speakers",
     kind: "message",
-    T: Za,
+    T: eo,
     repeated: true
-  }]), hl = /* @__PURE__ */ p.makeMessageType("livekit.RoomUpdate", () => [{
+  }]), ml = /* @__PURE__ */ p.makeMessageType("livekit.RoomUpdate", () => [{
     no: 1,
     name: "room",
     kind: "message",
-    T: si
-  }]), fl = /* @__PURE__ */ p.makeMessageType("livekit.ConnectionQualityInfo", () => [{
+    T: ri
+  }]), pl = /* @__PURE__ */ p.makeMessageType("livekit.ConnectionQualityInfo", () => [{
     no: 1,
     name: "participant_sid",
     kind: "scalar",
@@ -7432,13 +7495,13 @@
     kind: "scalar",
     T: 2
     /* ScalarType.FLOAT */
-  }]), ml = /* @__PURE__ */ p.makeMessageType("livekit.ConnectionQualityUpdate", () => [{
+  }]), gl = /* @__PURE__ */ p.makeMessageType("livekit.ConnectionQualityUpdate", () => [{
     no: 1,
     name: "updates",
     kind: "message",
-    T: fl,
+    T: pl,
     repeated: true
-  }]), pl = /* @__PURE__ */ p.makeMessageType("livekit.StreamStateInfo", () => [{
+  }]), vl = /* @__PURE__ */ p.makeMessageType("livekit.StreamStateInfo", () => [{
     no: 1,
     name: "participant_sid",
     kind: "scalar",
@@ -7454,25 +7517,25 @@
     no: 3,
     name: "state",
     kind: "enum",
-    T: p.getEnumType(ts)
-  }]), gl = /* @__PURE__ */ p.makeMessageType("livekit.StreamStateUpdate", () => [{
+    T: p.getEnumType(ns)
+  }]), bl = /* @__PURE__ */ p.makeMessageType("livekit.StreamStateUpdate", () => [{
     no: 1,
     name: "stream_states",
     kind: "message",
-    T: pl,
+    T: vl,
     repeated: true
-  }]), Ws = /* @__PURE__ */ p.makeMessageType("livekit.SubscribedQuality", () => [{
+  }]), Hs = /* @__PURE__ */ p.makeMessageType("livekit.SubscribedQuality", () => [{
     no: 1,
     name: "quality",
     kind: "enum",
-    T: p.getEnumType(Ds)
+    T: p.getEnumType(As)
   }, {
     no: 2,
     name: "enabled",
     kind: "scalar",
     T: 8
     /* ScalarType.BOOL */
-  }]), vl = /* @__PURE__ */ p.makeMessageType("livekit.SubscribedCodec", () => [{
+  }]), yl = /* @__PURE__ */ p.makeMessageType("livekit.SubscribedCodec", () => [{
     no: 1,
     name: "codec",
     kind: "scalar",
@@ -7482,9 +7545,9 @@
     no: 2,
     name: "qualities",
     kind: "message",
-    T: Ws,
+    T: Hs,
     repeated: true
-  }]), bl = /* @__PURE__ */ p.makeMessageType("livekit.SubscribedQualityUpdate", () => [{
+  }]), kl = /* @__PURE__ */ p.makeMessageType("livekit.SubscribedQualityUpdate", () => [{
     no: 1,
     name: "track_sid",
     kind: "scalar",
@@ -7494,15 +7557,15 @@
     no: 2,
     name: "subscribed_qualities",
     kind: "message",
-    T: Ws,
+    T: Hs,
     repeated: true
   }, {
     no: 3,
     name: "subscribed_codecs",
     kind: "message",
-    T: vl,
+    T: yl,
     repeated: true
-  }]), yl = /* @__PURE__ */ p.makeMessageType("livekit.SubscribedAudioCodecUpdate", () => [{
+  }]), Tl = /* @__PURE__ */ p.makeMessageType("livekit.SubscribedAudioCodecUpdate", () => [{
     no: 1,
     name: "track_sid",
     kind: "scalar",
@@ -7512,9 +7575,9 @@
     no: 2,
     name: "subscribed_audio_codecs",
     kind: "message",
-    T: el,
+    T: nl,
     repeated: true
-  }]), bo = /* @__PURE__ */ p.makeMessageType("livekit.TrackPermission", () => [{
+  }]), yo = /* @__PURE__ */ p.makeMessageType("livekit.TrackPermission", () => [{
     no: 1,
     name: "participant_sid",
     kind: "scalar",
@@ -7538,7 +7601,7 @@
     kind: "scalar",
     T: 9
     /* ScalarType.STRING */
-  }]), yo = /* @__PURE__ */ p.makeMessageType("livekit.SubscriptionPermission", () => [{
+  }]), ko = /* @__PURE__ */ p.makeMessageType("livekit.SubscriptionPermission", () => [{
     no: 1,
     name: "all_participants",
     kind: "scalar",
@@ -7548,9 +7611,9 @@
     no: 2,
     name: "track_permissions",
     kind: "message",
-    T: bo,
+    T: yo,
     repeated: true
-  }]), kl = /* @__PURE__ */ p.makeMessageType("livekit.SubscriptionPermissionUpdate", () => [{
+  }]), Sl = /* @__PURE__ */ p.makeMessageType("livekit.SubscriptionPermissionUpdate", () => [{
     no: 1,
     name: "participant_sid",
     kind: "scalar",
@@ -7568,11 +7631,11 @@
     kind: "scalar",
     T: 8
     /* ScalarType.BOOL */
-  }]), Tl = /* @__PURE__ */ p.makeMessageType("livekit.RoomMovedResponse", () => [{
+  }]), Cl = /* @__PURE__ */ p.makeMessageType("livekit.RoomMovedResponse", () => [{
     no: 1,
     name: "room",
     kind: "message",
-    T: si
+    T: ri
   }, {
     no: 2,
     name: "token",
@@ -7590,33 +7653,33 @@
     kind: "message",
     T: Ot,
     repeated: true
-  }]), Hs = /* @__PURE__ */ p.makeMessageType("livekit.SyncState", () => [{
+  }]), Ks = /* @__PURE__ */ p.makeMessageType("livekit.SyncState", () => [{
     no: 1,
     name: "answer",
     kind: "message",
-    T: mt
+    T: pt
   }, {
     no: 2,
     name: "subscription",
     kind: "message",
-    T: ci
+    T: di
   }, {
     no: 3,
     name: "publish_tracks",
     kind: "message",
-    T: js,
+    T: qs,
     repeated: true
   }, {
     no: 4,
     name: "data_channels",
     kind: "message",
-    T: To,
+    T: So,
     repeated: true
   }, {
     no: 5,
     name: "offer",
     kind: "message",
-    T: mt
+    T: pt
   }, {
     no: 6,
     name: "track_sids_disabled",
@@ -7627,15 +7690,15 @@
     no: 7,
     name: "datachannel_receive_states",
     kind: "message",
-    T: ko,
+    T: To,
     repeated: true
   }, {
     no: 8,
     name: "publish_data_tracks",
     kind: "message",
-    T: Fs,
+    T: Bs,
     repeated: true
-  }]), ko = /* @__PURE__ */ p.makeMessageType("livekit.DataChannelReceiveState", () => [{
+  }]), To = /* @__PURE__ */ p.makeMessageType("livekit.DataChannelReceiveState", () => [{
     no: 1,
     name: "publisher_sid",
     kind: "scalar",
@@ -7647,7 +7710,7 @@
     kind: "scalar",
     T: 13
     /* ScalarType.UINT32 */
-  }]), To = /* @__PURE__ */ p.makeMessageType("livekit.DataChannelInfo", () => [{
+  }]), So = /* @__PURE__ */ p.makeMessageType("livekit.DataChannelInfo", () => [{
     no: 1,
     name: "label",
     kind: "scalar",
@@ -7692,7 +7755,7 @@
     no: 5,
     name: "switch_candidate_protocol",
     kind: "enum",
-    T: p.getEnumType(nl),
+    T: p.getEnumType(sl),
     oneof: "scenario"
   }, {
     no: 6,
@@ -7718,7 +7781,7 @@
     kind: "scalar",
     T: 8,
     oneof: "scenario"
-  }]), So = /* @__PURE__ */ p.makeMessageType("livekit.Ping", () => [{
+  }]), Co = /* @__PURE__ */ p.makeMessageType("livekit.Ping", () => [{
     no: 1,
     name: "timestamp",
     kind: "scalar",
@@ -7730,7 +7793,7 @@
     kind: "scalar",
     T: 3
     /* ScalarType.INT64 */
-  }]), Sl = /* @__PURE__ */ p.makeMessageType("livekit.Pong", () => [{
+  }]), El = /* @__PURE__ */ p.makeMessageType("livekit.Pong", () => [{
     no: 1,
     name: "last_ping_timestamp",
     kind: "scalar",
@@ -7742,13 +7805,13 @@
     kind: "scalar",
     T: 3
     /* ScalarType.INT64 */
-  }]), Cl = /* @__PURE__ */ p.makeMessageType("livekit.RegionSettings", () => [{
+  }]), wl = /* @__PURE__ */ p.makeMessageType("livekit.RegionSettings", () => [{
     no: 1,
     name: "regions",
     kind: "message",
-    T: El,
+    T: Pl,
     repeated: true
-  }]), El = /* @__PURE__ */ p.makeMessageType("livekit.RegionInfo", () => [{
+  }]), Pl = /* @__PURE__ */ p.makeMessageType("livekit.RegionInfo", () => [{
     no: 1,
     name: "region",
     kind: "scalar",
@@ -7766,7 +7829,7 @@
     kind: "scalar",
     T: 3
     /* ScalarType.INT64 */
-  }]), wl = /* @__PURE__ */ p.makeMessageType("livekit.SubscriptionResponse", () => [{
+  }]), _l = /* @__PURE__ */ p.makeMessageType("livekit.SubscriptionResponse", () => [{
     no: 1,
     name: "track_sid",
     kind: "scalar",
@@ -7776,8 +7839,8 @@
     no: 2,
     name: "err",
     kind: "enum",
-    T: p.getEnumType(Wd)
-  }]), Pl = /* @__PURE__ */ p.makeMessageType("livekit.RequestResponse", () => [{
+    T: p.getEnumType(Kd)
+  }]), Rl = /* @__PURE__ */ p.makeMessageType("livekit.RequestResponse", () => [{
     no: 1,
     name: "request_id",
     kind: "scalar",
@@ -7787,7 +7850,7 @@
     no: 2,
     name: "reason",
     kind: "enum",
-    T: p.getEnumType(yt)
+    T: p.getEnumType(kt)
   }, {
     no: 3,
     name: "message",
@@ -7798,7 +7861,7 @@
     no: 4,
     name: "trickle",
     kind: "message",
-    T: ai,
+    T: oi,
     oneof: "request"
   }, {
     no: 5,
@@ -7810,39 +7873,39 @@
     no: 6,
     name: "mute",
     kind: "message",
-    T: oi,
+    T: ci,
     oneof: "request"
   }, {
     no: 7,
     name: "update_metadata",
     kind: "message",
-    T: Vs,
+    T: Ws,
     oneof: "request"
   }, {
     no: 8,
     name: "update_audio_track",
     kind: "message",
-    T: qs,
+    T: Vs,
     oneof: "request"
   }, {
     no: 9,
     name: "update_video_track",
     kind: "message",
-    T: po,
+    T: go,
     oneof: "request"
   }, {
     no: 10,
     name: "publish_data_track",
     kind: "message",
-    T: Us,
+    T: Fs,
     oneof: "request"
   }, {
     no: 11,
     name: "unpublish_data_track",
     kind: "message",
-    T: Bs,
+    T: js,
     oneof: "request"
-  }]), yt = /* @__PURE__ */ p.makeEnum("livekit.RequestResponse.Reason", [{
+  }]), kt = /* @__PURE__ */ p.makeEnum("livekit.RequestResponse.Reason", [{
     no: 0,
     name: "OK"
   }, {
@@ -7875,13 +7938,13 @@
   }, {
     no: 10,
     name: "DUPLICATE_NAME"
-  }]), _l = /* @__PURE__ */ p.makeMessageType("livekit.TrackSubscribed", () => [{
+  }]), Il = /* @__PURE__ */ p.makeMessageType("livekit.TrackSubscribed", () => [{
     no: 1,
     name: "track_sid",
     kind: "scalar",
     T: 9
     /* ScalarType.STRING */
-  }]), Co = /* @__PURE__ */ p.makeMessageType("livekit.ConnectionSettings", () => [{
+  }]), Eo = /* @__PURE__ */ p.makeMessageType("livekit.ConnectionSettings", () => [{
     no: 1,
     name: "auto_subscribe",
     kind: "scalar",
@@ -7911,16 +7974,16 @@
     kind: "scalar",
     T: 8,
     opt: true
-  }]), Rl = /* @__PURE__ */ p.makeMessageType("livekit.JoinRequest", () => [{
+  }]), Ol = /* @__PURE__ */ p.makeMessageType("livekit.JoinRequest", () => [{
     no: 1,
     name: "client_info",
     kind: "message",
-    T: ro
+    T: ao
   }, {
     no: 2,
     name: "connection_settings",
     kind: "message",
-    T: Co
+    T: Eo
   }, {
     no: 3,
     name: "metadata",
@@ -7947,7 +8010,7 @@
     no: 6,
     name: "publisher_offer",
     kind: "message",
-    T: mt
+    T: pt
   }, {
     no: 7,
     name: "reconnect",
@@ -7958,7 +8021,7 @@
     no: 8,
     name: "reconnect_reason",
     kind: "enum",
-    T: p.getEnumType(vt)
+    T: p.getEnumType(bt)
   }, {
     no: 9,
     name: "participant_sid",
@@ -7969,25 +8032,25 @@
     no: 10,
     name: "sync_state",
     kind: "message",
-    T: Hs
-  }]), Il = /* @__PURE__ */ p.makeMessageType("livekit.WrappedJoinRequest", () => [{
+    T: Ks
+  }]), Ml = /* @__PURE__ */ p.makeMessageType("livekit.WrappedJoinRequest", () => [{
     no: 1,
     name: "compression",
     kind: "enum",
-    T: p.getEnumType(is)
+    T: p.getEnumType(ss)
   }, {
     no: 2,
     name: "join_request",
     kind: "scalar",
     T: 12
     /* ScalarType.BYTES */
-  }]), is = /* @__PURE__ */ p.makeEnum("livekit.WrappedJoinRequest.Compression", [{
+  }]), ss = /* @__PURE__ */ p.makeEnum("livekit.WrappedJoinRequest.Compression", [{
     no: 0,
     name: "NONE"
   }, {
     no: 1,
     name: "GZIP"
-  }]), Ol = /* @__PURE__ */ p.makeMessageType("livekit.MediaSectionsRequirement", () => [{
+  }]), Dl = /* @__PURE__ */ p.makeMessageType("livekit.MediaSectionsRequirement", () => [{
     no: 1,
     name: "num_audios",
     kind: "scalar",
@@ -7999,7 +8062,7 @@
     kind: "scalar",
     T: 13
     /* ScalarType.UINT32 */
-  }]), Eo = /* @__PURE__ */ p.makeEnum("livekit.EncodingOptionsPreset", [{
+  }]), wo = /* @__PURE__ */ p.makeEnum("livekit.EncodingOptionsPreset", [{
     no: 0,
     name: "H264_720P_30"
   }, {
@@ -8023,7 +8086,7 @@
   }, {
     no: 7,
     name: "PORTRAIT_H264_1080P_60"
-  }]), Ml = /* @__PURE__ */ p.makeEnum("livekit.EncodedFileType", [{
+  }]), Al = /* @__PURE__ */ p.makeEnum("livekit.EncodedFileType", [{
     no: 0,
     name: "DEFAULT_FILETYPE"
   }, {
@@ -8035,7 +8098,7 @@
   }, {
     no: 3,
     name: "MP3"
-  }]), Dl = /* @__PURE__ */ p.makeEnum("livekit.StreamProtocol", [{
+  }]), xl = /* @__PURE__ */ p.makeEnum("livekit.StreamProtocol", [{
     no: 0,
     name: "DEFAULT_PROTOCOL"
   }, {
@@ -8047,19 +8110,19 @@
   }, {
     no: 3,
     name: "WEBSOCKET"
-  }]), Al = /* @__PURE__ */ p.makeEnum("livekit.SegmentedFileProtocol", [{
+  }]), Nl = /* @__PURE__ */ p.makeEnum("livekit.SegmentedFileProtocol", [{
     no: 0,
     name: "DEFAULT_SEGMENTED_FILE_PROTOCOL"
   }, {
     no: 1,
     name: "HLS_PROTOCOL"
-  }]), xl = /* @__PURE__ */ p.makeEnum("livekit.SegmentedFileSuffix", [{
+  }]), Ll = /* @__PURE__ */ p.makeEnum("livekit.SegmentedFileSuffix", [{
     no: 0,
     name: "INDEX"
   }, {
     no: 1,
     name: "TIMESTAMP"
-  }]), Nl = /* @__PURE__ */ p.makeEnum("livekit.ImageFileSuffix", [{
+  }]), Ul = /* @__PURE__ */ p.makeEnum("livekit.ImageFileSuffix", [{
     no: 0,
     name: "IMAGE_SUFFIX_INDEX"
   }, {
@@ -8068,7 +8131,7 @@
   }, {
     no: 2,
     name: "IMAGE_SUFFIX_NONE_OVERWRITE"
-  }]), Ll = /* @__PURE__ */ p.makeEnum("livekit.AudioMixing", [{
+  }]), Fl = /* @__PURE__ */ p.makeEnum("livekit.AudioMixing", [{
     no: 0,
     name: "DEFAULT_MIXING"
   }, {
@@ -8077,7 +8140,7 @@
   }, {
     no: 2,
     name: "DUAL_CHANNEL_ALTERNATE"
-  }]), wo = /* @__PURE__ */ p.makeMessageType("livekit.EncodingOptions", () => [{
+  }]), Po = /* @__PURE__ */ p.makeMessageType("livekit.EncodingOptions", () => [{
     no: 1,
     name: "width",
     kind: "scalar",
@@ -8105,7 +8168,7 @@
     no: 5,
     name: "audio_codec",
     kind: "enum",
-    T: p.getEnumType(jd)
+    T: p.getEnumType(Vd)
   }, {
     no: 6,
     name: "audio_bitrate",
@@ -8122,7 +8185,7 @@
     no: 8,
     name: "video_codec",
     kind: "enum",
-    T: p.getEnumType(qd)
+    T: p.getEnumType(Wd)
   }, {
     no: 9,
     name: "video_bitrate",
@@ -8147,22 +8210,22 @@
     kind: "scalar",
     T: 5
     /* ScalarType.INT32 */
-  }]), _r = /* @__PURE__ */ p.makeMessageType("livekit.StreamOutput", () => [{
+  }]), Rr = /* @__PURE__ */ p.makeMessageType("livekit.StreamOutput", () => [{
     no: 1,
     name: "protocol",
     kind: "enum",
-    T: p.getEnumType(Dl)
+    T: p.getEnumType(xl)
   }, {
     no: 2,
     name: "urls",
     kind: "scalar",
     T: 9,
     repeated: true
-  }]), ss = /* @__PURE__ */ p.makeMessageType("livekit.SegmentedFileOutput", () => [{
+  }]), rs = /* @__PURE__ */ p.makeMessageType("livekit.SegmentedFileOutput", () => [{
     no: 1,
     name: "protocol",
     kind: "enum",
-    T: p.getEnumType(Al)
+    T: p.getEnumType(Nl)
   }, {
     no: 2,
     name: "filename_prefix",
@@ -8191,7 +8254,7 @@
     no: 10,
     name: "filename_suffix",
     kind: "enum",
-    T: p.getEnumType(xl)
+    T: p.getEnumType(Ll)
   }, {
     no: 8,
     name: "disable_manifest",
@@ -8202,27 +8265,27 @@
     no: 5,
     name: "s3",
     kind: "message",
-    T: li,
+    T: ui,
     oneof: "output"
   }, {
     no: 6,
     name: "gcp",
     kind: "message",
-    T: ui,
+    T: hi,
     oneof: "output"
   }, {
     no: 7,
     name: "azure",
     kind: "message",
-    T: hi,
+    T: fi,
     oneof: "output"
   }, {
     no: 9,
     name: "aliOSS",
     kind: "message",
-    T: fi,
+    T: mi,
     oneof: "output"
-  }]), Ul = /* @__PURE__ */ p.makeMessageType("livekit.ImageOutput", () => [{
+  }]), Bl = /* @__PURE__ */ p.makeMessageType("livekit.ImageOutput", () => [{
     no: 1,
     name: "capture_interval",
     kind: "scalar",
@@ -8250,12 +8313,12 @@
     no: 5,
     name: "filename_suffix",
     kind: "enum",
-    T: p.getEnumType(Nl)
+    T: p.getEnumType(Ul)
   }, {
     no: 6,
     name: "image_codec",
     kind: "enum",
-    T: p.getEnumType(Vd)
+    T: p.getEnumType(Hd)
   }, {
     no: 7,
     name: "disable_manifest",
@@ -8266,27 +8329,27 @@
     no: 8,
     name: "s3",
     kind: "message",
-    T: li,
+    T: ui,
     oneof: "output"
   }, {
     no: 9,
     name: "gcp",
     kind: "message",
-    T: ui,
+    T: hi,
     oneof: "output"
   }, {
     no: 10,
     name: "azure",
     kind: "message",
-    T: hi,
+    T: fi,
     oneof: "output"
   }, {
     no: 11,
     name: "aliOSS",
     kind: "message",
-    T: fi,
+    T: mi,
     oneof: "output"
-  }]), li = /* @__PURE__ */ p.makeMessageType("livekit.S3Upload", () => [{
+  }]), ui = /* @__PURE__ */ p.makeMessageType("livekit.S3Upload", () => [{
     no: 1,
     name: "access_key",
     kind: "scalar",
@@ -8366,8 +8429,8 @@
     no: 10,
     name: "proxy",
     kind: "message",
-    T: Po
-  }]), ui = /* @__PURE__ */ p.makeMessageType("livekit.GCPUpload", () => [{
+    T: _o
+  }]), hi = /* @__PURE__ */ p.makeMessageType("livekit.GCPUpload", () => [{
     no: 1,
     name: "credentials",
     kind: "scalar",
@@ -8383,8 +8446,8 @@
     no: 3,
     name: "proxy",
     kind: "message",
-    T: Po
-  }]), hi = /* @__PURE__ */ p.makeMessageType("livekit.AzureBlobUpload", () => [{
+    T: _o
+  }]), fi = /* @__PURE__ */ p.makeMessageType("livekit.AzureBlobUpload", () => [{
     no: 1,
     name: "account_name",
     kind: "scalar",
@@ -8402,7 +8465,7 @@
     kind: "scalar",
     T: 9
     /* ScalarType.STRING */
-  }]), fi = /* @__PURE__ */ p.makeMessageType("livekit.AliOSSUpload", () => [{
+  }]), mi = /* @__PURE__ */ p.makeMessageType("livekit.AliOSSUpload", () => [{
     no: 1,
     name: "access_key",
     kind: "scalar",
@@ -8432,7 +8495,7 @@
     kind: "scalar",
     T: 9
     /* ScalarType.STRING */
-  }]), Po = /* @__PURE__ */ p.makeMessageType("livekit.ProxyConfig", () => [{
+  }]), _o = /* @__PURE__ */ p.makeMessageType("livekit.ProxyConfig", () => [{
     no: 1,
     name: "url",
     kind: "scalar",
@@ -8450,31 +8513,31 @@
     kind: "scalar",
     T: 9
     /* ScalarType.STRING */
-  }]), Fl = /* @__PURE__ */ p.makeMessageType("livekit.AutoParticipantEgress", () => [{
+  }]), jl = /* @__PURE__ */ p.makeMessageType("livekit.AutoParticipantEgress", () => [{
     no: 1,
     name: "preset",
     kind: "enum",
-    T: p.getEnumType(Eo),
+    T: p.getEnumType(wo),
     oneof: "options"
   }, {
     no: 2,
     name: "advanced",
     kind: "message",
-    T: wo,
+    T: Po,
     oneof: "options"
   }, {
     no: 3,
     name: "file_outputs",
     kind: "message",
-    T: rs,
+    T: as,
     repeated: true
   }, {
     no: 4,
     name: "segment_outputs",
     kind: "message",
-    T: ss,
+    T: rs,
     repeated: true
-  }]), Bl = /* @__PURE__ */ p.makeMessageType("livekit.AutoTrackEgress", () => [{
+  }]), ql = /* @__PURE__ */ p.makeMessageType("livekit.AutoTrackEgress", () => [{
     no: 1,
     name: "filepath",
     kind: "scalar",
@@ -8490,27 +8553,27 @@
     no: 2,
     name: "s3",
     kind: "message",
-    T: li,
+    T: ui,
     oneof: "output"
   }, {
     no: 3,
     name: "gcp",
     kind: "message",
-    T: ui,
+    T: hi,
     oneof: "output"
   }, {
     no: 4,
     name: "azure",
     kind: "message",
-    T: hi,
+    T: fi,
     oneof: "output"
   }, {
     no: 6,
     name: "aliOSS",
     kind: "message",
-    T: fi,
+    T: mi,
     oneof: "output"
-  }]), jl = /* @__PURE__ */ p.makeMessageType("livekit.RoomCompositeEgressRequest", () => [{
+  }]), Vl = /* @__PURE__ */ p.makeMessageType("livekit.RoomCompositeEgressRequest", () => [{
     no: 1,
     name: "room_name",
     kind: "scalar",
@@ -8532,7 +8595,7 @@
     no: 15,
     name: "audio_mixing",
     kind: "enum",
-    T: p.getEnumType(Ll)
+    T: p.getEnumType(Fl)
   }, {
     no: 4,
     name: "video_only",
@@ -8549,67 +8612,67 @@
     no: 6,
     name: "file",
     kind: "message",
-    T: rs,
+    T: as,
     oneof: "output"
   }, {
     no: 7,
     name: "stream",
     kind: "message",
-    T: _r,
+    T: Rr,
     oneof: "output"
   }, {
     no: 10,
     name: "segments",
     kind: "message",
-    T: ss,
+    T: rs,
     oneof: "output"
   }, {
     no: 8,
     name: "preset",
     kind: "enum",
-    T: p.getEnumType(Eo),
+    T: p.getEnumType(wo),
     oneof: "options"
   }, {
     no: 9,
     name: "advanced",
     kind: "message",
-    T: wo,
+    T: Po,
     oneof: "options"
   }, {
     no: 11,
     name: "file_outputs",
     kind: "message",
-    T: rs,
+    T: as,
     repeated: true
   }, {
     no: 12,
     name: "stream_outputs",
     kind: "message",
-    T: _r,
+    T: Rr,
     repeated: true
   }, {
     no: 13,
     name: "segment_outputs",
     kind: "message",
-    T: ss,
+    T: rs,
     repeated: true
   }, {
     no: 14,
     name: "image_outputs",
     kind: "message",
-    T: Ul,
+    T: Bl,
     repeated: true
   }, {
     no: 16,
     name: "webhooks",
     kind: "message",
-    T: Zd,
+    T: tl,
     repeated: true
-  }]), rs = /* @__PURE__ */ p.makeMessageType("livekit.EncodedFileOutput", () => [{
+  }]), as = /* @__PURE__ */ p.makeMessageType("livekit.EncodedFileOutput", () => [{
     no: 1,
     name: "file_type",
     kind: "enum",
-    T: p.getEnumType(Ml)
+    T: p.getEnumType(Al)
   }, {
     no: 2,
     name: "filepath",
@@ -8626,41 +8689,41 @@
     no: 3,
     name: "s3",
     kind: "message",
-    T: li,
+    T: ui,
     oneof: "output"
   }, {
     no: 4,
     name: "gcp",
     kind: "message",
-    T: ui,
+    T: hi,
     oneof: "output"
   }, {
     no: 5,
     name: "azure",
     kind: "message",
-    T: hi,
+    T: fi,
     oneof: "output"
   }, {
     no: 7,
     name: "aliOSS",
     kind: "message",
-    T: fi,
+    T: mi,
     oneof: "output"
-  }]), ql = /* @__PURE__ */ p.makeMessageType("livekit.RoomEgress", () => [{
+  }]), Wl = /* @__PURE__ */ p.makeMessageType("livekit.RoomEgress", () => [{
     no: 1,
     name: "room",
     kind: "message",
-    T: jl
+    T: Vl
   }, {
     no: 3,
     name: "participant",
     kind: "message",
-    T: Fl
+    T: jl
   }, {
     no: 2,
     name: "tracks",
     kind: "message",
-    T: Bl
+    T: ql
   }]), Qn = /* @__PURE__ */ p.makeMessageType("livekit.RoomConfiguration", () => [{
     no: 1,
     name: "name",
@@ -8695,7 +8758,7 @@
     no: 5,
     name: "egress",
     kind: "message",
-    T: ql
+    T: Wl
   }, {
     no: 7,
     name: "min_playout_delay",
@@ -8718,7 +8781,7 @@
     no: 10,
     name: "agents",
     kind: "message",
-    T: es,
+    T: ts,
     repeated: true
   }, {
     no: 12,
@@ -8730,7 +8793,7 @@
       T: 9
       /* ScalarType.STRING */
     }
-  }]), Vl = /* @__PURE__ */ p.makeMessageType("livekit.TokenSourceRequest", () => [{
+  }]), Hl = /* @__PURE__ */ p.makeMessageType("livekit.TokenSourceRequest", () => [{
     no: 1,
     name: "room_name",
     kind: "scalar",
@@ -8770,7 +8833,7 @@
     kind: "message",
     T: Qn,
     opt: true
-  }]), _o = /* @__PURE__ */ p.makeMessageType("livekit.TokenSourceResponse", () => [{
+  }]), Ro = /* @__PURE__ */ p.makeMessageType("livekit.TokenSourceResponse", () => [{
     no: 1,
     name: "server_url",
     kind: "scalar",
@@ -8783,15 +8846,15 @@
     T: 9
     /* ScalarType.STRING */
   }]);
-  function Wl(i) {
+  function Kl(i) {
     return i && i.__esModule && Object.prototype.hasOwnProperty.call(i, "default") ? i.default : i;
   }
-  var Nn = { exports: {} }, Hl = Nn.exports, Rr;
-  function Kl() {
-    return Rr || (Rr = 1, (function(i) {
+  var Nn = { exports: {} }, Gl = Nn.exports, Ir;
+  function Jl() {
+    return Ir || (Ir = 1, (function(i) {
       (function(e, t) {
         i.exports ? i.exports = t() : e.log = t();
-      })(Hl, function() {
+      })(Gl, function() {
         var e = function() {
         }, t = "undefined", n = typeof window !== t && typeof window.navigator !== t && /Trident\/|MSIE /.test(window.navigator.userAgent), s = ["trace", "debug", "info", "warn", "error"], r = {}, a = null;
         function o(g, T) {
@@ -8828,10 +8891,10 @@
         function h(g, T, k) {
           return c(g) || u.apply(this, arguments);
         }
-        function f(g, T) {
-          var k = this, w, O, b, y = "loglevel";
+        function m(g, T) {
+          var k = this, S, O, b, y = "loglevel";
           typeof g == "string" ? y += ":" + g : typeof g == "symbol" && (y = void 0);
-          function S(A) {
+          function C(A) {
             var F = (s[A] || "silent").toUpperCase();
             if (!(typeof window === t || !y)) {
               try {
@@ -8854,8 +8917,8 @@
               }
               if (typeof A === t)
                 try {
-                  var F = window.document.cookie, te = encodeURIComponent(y), de = F.indexOf(te + "=");
-                  de !== -1 && (A = /^([^;]+)/.exec(F.slice(de + te.length + 1))[1]);
+                  var F = window.document.cookie, Q = encodeURIComponent(y), de = F.indexOf(Q + "=");
+                  de !== -1 && (A = /^([^;]+)/.exec(F.slice(de + Q.length + 1))[1]);
                 } catch {
                 }
               return k.levels[A] === void 0 && (A = void 0), A;
@@ -8887,9 +8950,9 @@
             ERROR: 4,
             SILENT: 5
           }, k.methodFactory = T || h, k.getLevel = function() {
-            return b ?? O ?? w;
+            return b ?? O ?? S;
           }, k.setLevel = function(A, F) {
-            return b = x(A), F !== false && S(b), l.call(k);
+            return b = x(A), F !== false && C(b), l.call(k);
           }, k.setDefaultLevel = function(A) {
             O = x(A), M() || k.setLevel(A, false);
           }, k.resetLevel = function() {
@@ -8899,18 +8962,18 @@
           }, k.disableAll = function(A) {
             k.setLevel(k.levels.SILENT, A);
           }, k.rebuild = function() {
-            if (a !== k && (w = x(a.getLevel())), l.call(k), a === k)
+            if (a !== k && (S = x(a.getLevel())), l.call(k), a === k)
               for (var A in r)
                 r[A].rebuild();
-          }, w = x(a ? a.getLevel() : "WARN");
+          }, S = x(a ? a.getLevel() : "WARN");
           var N = M();
           N != null && (b = x(N)), l.call(k);
         }
-        a = new f(), a.getLogger = function(T) {
+        a = new m(), a.getLogger = function(T) {
           if (typeof T != "symbol" && typeof T != "string" || T === "")
             throw new TypeError("You must supply a name when creating a logger.");
           var k = r[T];
-          return k || (k = r[T] = new f(T, a.methodFactory)), k;
+          return k || (k = r[T] = new m(T, a.methodFactory)), k;
         };
         var v = typeof window !== t ? window.log : void 0;
         return a.noConflict = function() {
@@ -8921,7 +8984,7 @@
       });
     })(Nn)), Nn.exports;
   }
-  var wn = Kl(), pn;
+  var wn = Jl(), pn;
   (function(i) {
     i[i.trace = 0] = "trace", i[i.debug = 1] = "debug", i[i.info = 2] = "info", i[i.warn = 3] = "warn", i[i.error = 4] = "error", i[i.silent = 5] = "silent";
   })(pn || (pn = {}));
@@ -8930,7 +8993,7 @@
     i.Default = "livekit", i.Room = "livekit-room", i.TokenSource = "livekit-token-source", i.Participant = "livekit-participant", i.Track = "livekit-track", i.Publication = "livekit-track-publication", i.Engine = "livekit-engine", i.Signal = "livekit-signal", i.PCManager = "livekit-pc-manager", i.PCTransport = "livekit-pc-transport", i.E2EE = "lk-e2ee", i.DataTracks = "livekit-data-tracks";
   })(fe || (fe = {}));
   let U = wn.getLogger("livekit");
-  const Ro = Object.values(fe).map((i) => wn.getLogger(i));
+  const Io = Object.values(fe).map((i) => wn.getLogger(i));
   U.setDefaultLevel(pn.info);
   function Ee(i) {
     const e = wn.getLogger(i);
@@ -8940,11 +9003,11 @@
     if (e)
       wn.getLogger(e).setLevel(i);
     else
-      for (const t of Ro)
+      for (const t of Io)
         t.setLevel(i);
   }
   function gm(i, e) {
-    (e ? [e] : Ro).forEach((n) => {
+    (e ? [e] : Io).forEach((n) => {
       const s = n.methodFactory;
       n.methodFactory = (r, a, o) => {
         const d = s(r, a, o), c = pn[r], l = c >= a && c < pn.silent;
@@ -8954,10 +9017,10 @@
       }, n.setLevel(n.getLevel());
     });
   }
-  const Gl = wn.getLogger("lk-e2ee"), Xt = 7e3, Jl = [0, 300, 4 * 300, 9 * 300, 16 * 300, Xt, Xt, Xt, Xt, Xt];
-  class zl {
+  const zl = wn.getLogger("lk-e2ee"), Xt = 7e3, Yl = [0, 300, 4 * 300, 9 * 300, 16 * 300, Xt, Xt, Xt, Xt, Xt];
+  class Ql {
     constructor(e) {
-      this._retryDelays = e !== void 0 ? [...e] : Jl;
+      this._retryDelays = e !== void 0 ? [...e] : Yl;
     }
     nextRetryDelayInMs(e) {
       if (e.retryCount >= this._retryDelays.length) return null;
@@ -8965,7 +9028,7 @@
       return e.retryCount <= 1 ? t : t + Math.random() * 1e3;
     }
   }
-  function Ks(i, e) {
+  function Gs(i, e) {
     var t = {};
     for (var n in i) Object.prototype.hasOwnProperty.call(i, n) && e.indexOf(n) < 0 && (t[n] = i[n]);
     if (i != null && typeof Object.getOwnPropertySymbols == "function")
@@ -8973,7 +9036,7 @@
         e.indexOf(n[s]) < 0 && Object.prototype.propertyIsEnumerable.call(i, n[s]) && (t[n[s]] = i[n[s]]);
     return t;
   }
-  function m(i, e, t, n) {
+  function f(i, e, t, n) {
     function s(r) {
       return r instanceof t ? r : new t(function(a) {
         a(r);
@@ -9000,7 +9063,7 @@
       c((n = n.apply(i, e || [])).next());
     });
   }
-  function Ir(i) {
+  function Or(i) {
     var e = typeof Symbol == "function" && Symbol.iterator, t = e && i[e], n = 0;
     if (t) return t.call(i);
     if (i && typeof i.length == "number") return {
@@ -9013,45 +9076,45 @@
   function Gt(i) {
     return this instanceof Gt ? (this.v = i, this) : new Gt(i);
   }
-  function Yl(i, e, t) {
+  function Xl(i, e, t) {
     if (!Symbol.asyncIterator) throw new TypeError("Symbol.asyncIterator is not defined.");
     var n = t.apply(i, e || []), s, r = [];
     return s = Object.create((typeof AsyncIterator == "function" ? AsyncIterator : Object).prototype), o("next"), o("throw"), o("return", a), s[Symbol.asyncIterator] = function() {
       return this;
     }, s;
-    function a(f) {
+    function a(m) {
       return function(v) {
-        return Promise.resolve(v).then(f, u);
+        return Promise.resolve(v).then(m, u);
       };
     }
-    function o(f, v) {
-      n[f] && (s[f] = function(g) {
+    function o(m, v) {
+      n[m] && (s[m] = function(g) {
         return new Promise(function(T, k) {
-          r.push([f, g, T, k]) > 1 || d(f, g);
+          r.push([m, g, T, k]) > 1 || d(m, g);
         });
-      }, v && (s[f] = v(s[f])));
+      }, v && (s[m] = v(s[m])));
     }
-    function d(f, v) {
+    function d(m, v) {
       try {
-        c(n[f](v));
+        c(n[m](v));
       } catch (g) {
         h(r[0][3], g);
       }
     }
-    function c(f) {
-      f.value instanceof Gt ? Promise.resolve(f.value.v).then(l, u) : h(r[0][2], f);
+    function c(m) {
+      m.value instanceof Gt ? Promise.resolve(m.value.v).then(l, u) : h(r[0][2], m);
     }
-    function l(f) {
-      d("next", f);
+    function l(m) {
+      d("next", m);
     }
-    function u(f) {
-      d("throw", f);
+    function u(m) {
+      d("throw", m);
     }
-    function h(f, v) {
-      f(v), r.shift(), r.length && d(r[0][0], r[0][1]);
+    function h(m, v) {
+      m(v), r.shift(), r.length && d(r[0][0], r[0][1]);
     }
   }
-  function Ql(i) {
+  function $l(i) {
     var e, t;
     return e = {}, n("next"), n("throw", function(s) {
       throw s;
@@ -9067,7 +9130,7 @@
   function Ue(i) {
     if (!Symbol.asyncIterator) throw new TypeError("Symbol.asyncIterator is not defined.");
     var e = i[Symbol.asyncIterator], t;
-    return e ? e.call(i) : (i = typeof Ir == "function" ? Ir(i) : i[Symbol.iterator](), t = {}, n("next"), n("throw"), n("return"), t[Symbol.asyncIterator] = function() {
+    return e ? e.call(i) : (i = typeof Or == "function" ? Or(i) : i[Symbol.iterator](), t = {}, n("next"), n("throw"), n("return"), t[Symbol.asyncIterator] = function() {
       return this;
     }, t);
     function n(r) {
@@ -9083,12 +9146,12 @@
       }, a);
     }
   }
-  var Rn = { exports: {} }, Or;
-  function Xl() {
-    if (Or) return Rn.exports;
-    Or = 1;
-    var i = typeof Reflect == "object" ? Reflect : null, e = i && typeof i.apply == "function" ? i.apply : function(y, S, M) {
-      return Function.prototype.apply.call(y, S, M);
+  var Rn = { exports: {} }, Mr;
+  function Zl() {
+    if (Mr) return Rn.exports;
+    Mr = 1;
+    var i = typeof Reflect == "object" ? Reflect : null, e = i && typeof i.apply == "function" ? i.apply : function(y, C, M) {
+      return Function.prototype.apply.call(y, C, M);
     }, t;
     i && typeof i.ownKeys == "function" ? t = i.ownKeys : Object.getOwnPropertySymbols ? t = function(y) {
       return Object.getOwnPropertyNames(y).concat(Object.getOwnPropertySymbols(y));
@@ -9133,13 +9196,13 @@
     r.prototype.getMaxListeners = function() {
       return d(this);
     }, r.prototype.emit = function(y) {
-      for (var S = [], M = 1; M < arguments.length; M++) S.push(arguments[M]);
+      for (var C = [], M = 1; M < arguments.length; M++) C.push(arguments[M]);
       var D = y === "error", x = this._events;
       if (x !== void 0) D = D && x.error === void 0;
       else if (!D) return false;
       if (D) {
         var N;
-        if (S.length > 0 && (N = S[0]), N instanceof Error)
+        if (C.length > 0 && (N = C[0]), N instanceof Error)
           throw N;
         var A = new Error("Unhandled error." + (N ? " (" + N.message + ")" : ""));
         throw A.context = N, A;
@@ -9147,63 +9210,63 @@
       var F = x[y];
       if (F === void 0) return false;
       if (typeof F == "function")
-        e(F, this, S);
+        e(F, this, C);
       else
-        for (var te = F.length, de = v(F, te), M = 0; M < te; ++M) e(de[M], this, S);
+        for (var Q = F.length, de = v(F, Q), M = 0; M < Q; ++M) e(de[M], this, C);
       return true;
     };
-    function c(b, y, S, M) {
+    function c(b, y, C, M) {
       var D, x, N;
-      if (o(S), x = b._events, x === void 0 ? (x = b._events = /* @__PURE__ */ Object.create(null), b._eventsCount = 0) : (x.newListener !== void 0 && (b.emit("newListener", y, S.listener ? S.listener : S), x = b._events), N = x[y]), N === void 0)
-        N = x[y] = S, ++b._eventsCount;
-      else if (typeof N == "function" ? N = x[y] = M ? [S, N] : [N, S] : M ? N.unshift(S) : N.push(S), D = d(b), D > 0 && N.length > D && !N.warned) {
+      if (o(C), x = b._events, x === void 0 ? (x = b._events = /* @__PURE__ */ Object.create(null), b._eventsCount = 0) : (x.newListener !== void 0 && (b.emit("newListener", y, C.listener ? C.listener : C), x = b._events), N = x[y]), N === void 0)
+        N = x[y] = C, ++b._eventsCount;
+      else if (typeof N == "function" ? N = x[y] = M ? [C, N] : [N, C] : M ? N.unshift(C) : N.push(C), D = d(b), D > 0 && N.length > D && !N.warned) {
         N.warned = true;
         var A = new Error("Possible EventEmitter memory leak detected. " + N.length + " " + String(y) + " listeners added. Use emitter.setMaxListeners() to increase limit");
         A.name = "MaxListenersExceededWarning", A.emitter = b, A.type = y, A.count = N.length, n(A);
       }
       return b;
     }
-    r.prototype.addListener = function(y, S) {
-      return c(this, y, S, false);
-    }, r.prototype.on = r.prototype.addListener, r.prototype.prependListener = function(y, S) {
-      return c(this, y, S, true);
+    r.prototype.addListener = function(y, C) {
+      return c(this, y, C, false);
+    }, r.prototype.on = r.prototype.addListener, r.prototype.prependListener = function(y, C) {
+      return c(this, y, C, true);
     };
     function l() {
       if (!this.fired)
         return this.target.removeListener(this.type, this.wrapFn), this.fired = true, arguments.length === 0 ? this.listener.call(this.target) : this.listener.apply(this.target, arguments);
     }
-    function u(b, y, S) {
+    function u(b, y, C) {
       var M = {
         fired: false,
         wrapFn: void 0,
         target: b,
         type: y,
-        listener: S
+        listener: C
       }, D = l.bind(M);
-      return D.listener = S, M.wrapFn = D, D;
+      return D.listener = C, M.wrapFn = D, D;
     }
-    r.prototype.once = function(y, S) {
-      return o(S), this.on(y, u(this, y, S)), this;
-    }, r.prototype.prependOnceListener = function(y, S) {
-      return o(S), this.prependListener(y, u(this, y, S)), this;
-    }, r.prototype.removeListener = function(y, S) {
+    r.prototype.once = function(y, C) {
+      return o(C), this.on(y, u(this, y, C)), this;
+    }, r.prototype.prependOnceListener = function(y, C) {
+      return o(C), this.prependListener(y, u(this, y, C)), this;
+    }, r.prototype.removeListener = function(y, C) {
       var M, D, x, N, A;
-      if (o(S), D = this._events, D === void 0) return this;
+      if (o(C), D = this._events, D === void 0) return this;
       if (M = D[y], M === void 0) return this;
-      if (M === S || M.listener === S)
-        --this._eventsCount === 0 ? this._events = /* @__PURE__ */ Object.create(null) : (delete D[y], D.removeListener && this.emit("removeListener", y, M.listener || S));
+      if (M === C || M.listener === C)
+        --this._eventsCount === 0 ? this._events = /* @__PURE__ */ Object.create(null) : (delete D[y], D.removeListener && this.emit("removeListener", y, M.listener || C));
       else if (typeof M != "function") {
         for (x = -1, N = M.length - 1; N >= 0; N--)
-          if (M[N] === S || M[N].listener === S) {
+          if (M[N] === C || M[N].listener === C) {
             A = M[N].listener, x = N;
             break;
           }
         if (x < 0) return this;
-        x === 0 ? M.shift() : g(M, x), M.length === 1 && (D[y] = M[0]), D.removeListener !== void 0 && this.emit("removeListener", y, A || S);
+        x === 0 ? M.shift() : g(M, x), M.length === 1 && (D[y] = M[0]), D.removeListener !== void 0 && this.emit("removeListener", y, A || C);
       }
       return this;
     }, r.prototype.off = r.prototype.removeListener, r.prototype.removeAllListeners = function(y) {
-      var S, M, D;
+      var C, M, D;
       if (M = this._events, M === void 0) return this;
       if (M.removeListener === void 0)
         return arguments.length === 0 ? (this._events = /* @__PURE__ */ Object.create(null), this._eventsCount = 0) : M[y] !== void 0 && (--this._eventsCount === 0 ? this._events = /* @__PURE__ */ Object.create(null) : delete M[y]), this;
@@ -9213,34 +9276,34 @@
           N = x[D], N !== "removeListener" && this.removeAllListeners(N);
         return this.removeAllListeners("removeListener"), this._events = /* @__PURE__ */ Object.create(null), this._eventsCount = 0, this;
       }
-      if (S = M[y], typeof S == "function")
-        this.removeListener(y, S);
-      else if (S !== void 0)
-        for (D = S.length - 1; D >= 0; D--)
-          this.removeListener(y, S[D]);
+      if (C = M[y], typeof C == "function")
+        this.removeListener(y, C);
+      else if (C !== void 0)
+        for (D = C.length - 1; D >= 0; D--)
+          this.removeListener(y, C[D]);
       return this;
     };
-    function h(b, y, S) {
+    function h(b, y, C) {
       var M = b._events;
       if (M === void 0) return [];
       var D = M[y];
-      return D === void 0 ? [] : typeof D == "function" ? S ? [D.listener || D] : [D] : S ? T(D) : v(D, D.length);
+      return D === void 0 ? [] : typeof D == "function" ? C ? [D.listener || D] : [D] : C ? T(D) : v(D, D.length);
     }
     r.prototype.listeners = function(y) {
       return h(this, y, true);
     }, r.prototype.rawListeners = function(y) {
       return h(this, y, false);
     }, r.listenerCount = function(b, y) {
-      return typeof b.listenerCount == "function" ? b.listenerCount(y) : f.call(b, y);
-    }, r.prototype.listenerCount = f;
-    function f(b) {
+      return typeof b.listenerCount == "function" ? b.listenerCount(y) : m.call(b, y);
+    }, r.prototype.listenerCount = m;
+    function m(b) {
       var y = this._events;
       if (y !== void 0) {
-        var S = y[b];
-        if (typeof S == "function")
+        var C = y[b];
+        if (typeof C == "function")
           return 1;
-        if (S !== void 0)
-          return S.length;
+        if (C !== void 0)
+          return C.length;
       }
       return 0;
     }
@@ -9248,50 +9311,50 @@
       return this._eventsCount > 0 ? t(this._events) : [];
     };
     function v(b, y) {
-      for (var S = new Array(y), M = 0; M < y; ++M) S[M] = b[M];
-      return S;
+      for (var C = new Array(y), M = 0; M < y; ++M) C[M] = b[M];
+      return C;
     }
     function g(b, y) {
       for (; y + 1 < b.length; y++) b[y] = b[y + 1];
       b.pop();
     }
     function T(b) {
-      for (var y = new Array(b.length), S = 0; S < y.length; ++S)
-        y[S] = b[S].listener || b[S];
+      for (var y = new Array(b.length), C = 0; C < y.length; ++C)
+        y[C] = b[C].listener || b[C];
       return y;
     }
     function k(b, y) {
-      return new Promise(function(S, M) {
+      return new Promise(function(C, M) {
         function D(N) {
           b.removeListener(y, x), M(N);
         }
         function x() {
-          typeof b.removeListener == "function" && b.removeListener("error", D), S([].slice.call(arguments));
+          typeof b.removeListener == "function" && b.removeListener("error", D), C([].slice.call(arguments));
         }
         O(b, y, x, {
           once: true
-        }), y !== "error" && w(b, D, {
+        }), y !== "error" && S(b, D, {
           once: true
         });
       });
     }
-    function w(b, y, S) {
-      typeof b.on == "function" && O(b, "error", y, S);
+    function S(b, y, C) {
+      typeof b.on == "function" && O(b, "error", y, C);
     }
-    function O(b, y, S, M) {
+    function O(b, y, C, M) {
       if (typeof b.on == "function")
-        M.once ? b.once(y, S) : b.on(y, S);
+        M.once ? b.once(y, C) : b.on(y, C);
       else if (typeof b.addEventListener == "function")
         b.addEventListener(y, function D(x) {
-          M.once && b.removeEventListener(y, D), S(x);
+          M.once && b.removeEventListener(y, D), C(x);
         });
       else
         throw new TypeError('The "emitter" argument must be of type EventEmitter. Received type ' + typeof b);
     }
     return Rn.exports;
   }
-  var Ie = Xl();
-  let Io = true, Oo = true;
+  var Ie = Zl();
+  let Oo = true, Mo = true;
   function sn(i, e, t) {
     const n = i.match(e);
     return n && n.length >= t && parseFloat(n[t], 10);
@@ -9300,7 +9363,7 @@
     if (!i.RTCPeerConnection)
       return;
     if (!Object.getOwnPropertyDescriptor(EventTarget.prototype, "addEventListener").writable) {
-      Gs("Unable to polyfill events");
+      Js("Unable to polyfill events");
       return;
     }
     const s = i.RTCPeerConnection.prototype, r = s.addEventListener;
@@ -9332,23 +9395,23 @@
       configurable: true
     });
   }
-  function $l(i) {
-    return typeof i != "boolean" ? new Error("Argument type: " + typeof i + ". Please use a boolean.") : (Io = i, i ? "adapter.js logging disabled" : "adapter.js logging enabled");
+  function eu(i) {
+    return typeof i != "boolean" ? new Error("Argument type: " + typeof i + ". Please use a boolean.") : (Oo = i, i ? "adapter.js logging disabled" : "adapter.js logging enabled");
   }
-  function Zl(i) {
-    return typeof i != "boolean" ? new Error("Argument type: " + typeof i + ". Please use a boolean.") : (Oo = !i, "adapter.js deprecation warnings " + (i ? "disabled" : "enabled"));
+  function tu(i) {
+    return typeof i != "boolean" ? new Error("Argument type: " + typeof i + ". Please use a boolean.") : (Mo = !i, "adapter.js deprecation warnings " + (i ? "disabled" : "enabled"));
   }
-  function Gs() {
+  function Js() {
     if (typeof window == "object") {
-      if (Io)
+      if (Oo)
         return;
       typeof console < "u" && typeof console.log == "function" && console.log.apply(console, arguments);
     }
   }
-  function Js(i, e) {
-    Oo && console.warn(i + " is deprecated, please use " + e + " instead.");
+  function zs(i, e) {
+    Mo && console.warn(i + " is deprecated, please use " + e + " instead.");
   }
-  function eu(i) {
+  function nu(i) {
     const e = {
       browser: null,
       version: null
@@ -9376,25 +9439,25 @@
       return e.browser = "Not a supported browser.", e;
     return e;
   }
-  function Mr(i) {
+  function Dr(i) {
     return Object.prototype.toString.call(i) === "[object Object]";
   }
-  function Mo(i) {
-    return Mr(i) ? Object.keys(i).reduce(function(e, t) {
-      const n = Mr(i[t]), s = n ? Mo(i[t]) : i[t], r = n && !Object.keys(s).length;
+  function Do(i) {
+    return Dr(i) ? Object.keys(i).reduce(function(e, t) {
+      const n = Dr(i[t]), s = n ? Do(i[t]) : i[t], r = n && !Object.keys(s).length;
       return s === void 0 || r ? e : Object.assign(e, {
         [t]: s
       });
     }, {}) : i;
   }
-  function as(i, e, t) {
+  function os(i, e, t) {
     !e || t.has(e.id) || (t.set(e.id, e), Object.keys(e).forEach((n) => {
-      n.endsWith("Id") ? as(i, i.get(e[n]), t) : n.endsWith("Ids") && e[n].forEach((s) => {
-        as(i, i.get(s), t);
+      n.endsWith("Id") ? os(i, i.get(e[n]), t) : n.endsWith("Ids") && e[n].forEach((s) => {
+        os(i, i.get(s), t);
       });
     }));
   }
-  function Dr(i, e, t) {
+  function Ar(i, e, t) {
     const n = t ? "outbound-rtp" : "inbound-rtp", s = /* @__PURE__ */ new Map();
     if (e === null)
       return s;
@@ -9403,12 +9466,12 @@
       a.type === "track" && a.trackIdentifier === e.id && r.push(a);
     }), r.forEach((a) => {
       i.forEach((o) => {
-        o.type === n && o.trackId === a.id && as(i, o, s);
+        o.type === n && o.trackId === a.id && os(i, o, s);
       });
     }), s;
   }
-  const Ar = Gs;
-  function Do(i, e) {
+  const xr = Js;
+  function Ao(i, e) {
     const t = i && i.navigator;
     if (!t.mediaDevices)
       return;
@@ -9423,8 +9486,8 @@
           ideal: o[c]
         };
         l.exact !== void 0 && typeof l.exact == "number" && (l.min = l.max = l.exact);
-        const u = function(h, f) {
-          return h ? h + f.charAt(0).toUpperCase() + f.slice(1) : f === "deviceId" ? "sourceId" : f;
+        const u = function(h, m) {
+          return h ? h + m.charAt(0).toUpperCase() + m.slice(1) : m === "deviceId" ? "sourceId" : m;
         };
         if (l.ideal !== void 0) {
           d.optional = d.optional || [];
@@ -9456,17 +9519,17 @@
           if (c.exact === "environment" || c.ideal === "environment" ? u = ["back", "rear"] : (c.exact === "user" || c.ideal === "user") && (u = ["front"]), u)
             return t.mediaDevices.enumerateDevices().then((h) => {
               h = h.filter((v) => v.kind === "videoinput");
-              let f = h.find((v) => u.some((g) => v.label.toLowerCase().includes(g)));
-              return !f && h.length && u.includes("back") && (f = h[h.length - 1]), f && (o.video.deviceId = c.exact ? {
-                exact: f.deviceId
+              let m = h.find((v) => u.some((g) => v.label.toLowerCase().includes(g)));
+              return !m && h.length && u.includes("back") && (m = h[h.length - 1]), m && (o.video.deviceId = c.exact ? {
+                exact: m.deviceId
               } : {
-                ideal: f.deviceId
-              }), o.video = n(o.video), Ar("chrome: " + JSON.stringify(o)), d(o);
+                ideal: m.deviceId
+              }), o.video = n(o.video), xr("chrome: " + JSON.stringify(o)), d(o);
             });
         }
         o.video = n(o.video);
       }
-      return Ar("chrome: " + JSON.stringify(o)), d(o);
+      return xr("chrome: " + JSON.stringify(o)), d(o);
     }, r = function(o) {
       return e.version >= 64 ? o : {
         name: {
@@ -9508,10 +9571,10 @@
       };
     }
   }
-  function Ao(i) {
+  function xo(i) {
     i.MediaStream = i.MediaStream || i.webkitMediaStream;
   }
-  function xo(i, e) {
+  function No(i, e) {
     if (!(e.version > 102))
       if (typeof i == "object" && i.RTCPeerConnection && !("ontrack" in i.RTCPeerConnection.prototype)) {
         Object.defineProperty(i.RTCPeerConnection.prototype, "ontrack", {
@@ -9555,7 +9618,7 @@
           }
         }), t));
   }
-  function No(i) {
+  function Lo(i) {
     if (typeof i == "object" && i.RTCPeerConnection && !("getSenders" in i.RTCPeerConnection.prototype) && "createDTMFSender" in i.RTCPeerConnection.prototype) {
       const e = function(s, r) {
         return {
@@ -9607,7 +9670,7 @@
       });
     }
   }
-  function Lo(i, e) {
+  function Uo(i, e) {
     if (e.version >= 67 || !(typeof i == "object" && i.RTCPeerConnection && i.RTCRtpSender && i.RTCRtpReceiver))
       return;
     if (!("getStats" in i.RTCRtpSender.prototype)) {
@@ -9627,7 +9690,7 @@
            *   send a track with the same id as sender.track as
            *   it is not possible to identify the RTCRtpSender.
            */
-          Dr(o, a.track, true)
+          Ar(o, a.track, true)
         ));
       };
     }
@@ -9638,7 +9701,7 @@
         return r.forEach((a) => a._pc = this), r;
       }), At(i, "track", (s) => (s.receiver._pc = s.srcElement, s)), i.RTCRtpReceiver.prototype.getStats = function() {
         const r = this;
-        return this._pc.getStats().then((a) => Dr(a, r.track, false));
+        return this._pc.getStats().then((a) => Ar(a, r.track, false));
       };
     }
     if (!("getStats" in i.RTCRtpSender.prototype && "getStats" in i.RTCRtpReceiver.prototype))
@@ -9655,7 +9718,7 @@
       return t.apply(this, arguments);
     };
   }
-  function Uo(i) {
+  function Fo(i) {
     i.RTCPeerConnection.prototype.getLocalStreams = function() {
       return this._shimmedLocalStreams = this._shimmedLocalStreams || {}, Object.keys(this._shimmedLocalStreams).map((a) => this._shimmedLocalStreams[a][0]);
     };
@@ -9690,11 +9753,11 @@
       }), s.apply(this, arguments);
     };
   }
-  function Fo(i, e) {
+  function Bo(i, e) {
     if (!i.RTCPeerConnection)
       return;
     if (i.RTCPeerConnection.prototype.addTrack && e.version >= 65)
-      return Uo(i);
+      return Fo(i);
     const t = i.RTCPeerConnection.prototype.getLocalStreams;
     i.RTCPeerConnection.prototype.getLocalStreams = function() {
       const l = t.apply(this);
@@ -9703,7 +9766,7 @@
     const n = i.RTCPeerConnection.prototype.addStream;
     i.RTCPeerConnection.prototype.addStream = function(l) {
       if (this._streams = this._streams || {}, this._reverseStreams = this._reverseStreams || {}, l.getTracks().forEach((u) => {
-        if (this.getSenders().find((f) => f.track === u))
+        if (this.getSenders().find((m) => m.track === u))
           throw new DOMException("Track already exists.", "InvalidAccessError");
       }), !this._reverseStreams[l.id]) {
         const u = new i.MediaStream(l.getTracks());
@@ -9737,8 +9800,8 @@
     function r(c, l) {
       let u = l.sdp;
       return Object.keys(c._reverseStreams || []).forEach((h) => {
-        const f = c._reverseStreams[h], v = c._streams[f.id];
-        u = u.replace(new RegExp(v.id, "g"), f.id);
+        const m = c._reverseStreams[h], v = c._streams[m.id];
+        u = u.replace(new RegExp(v.id, "g"), m.id);
       }), new RTCSessionDescription({
         type: l.type,
         sdp: u
@@ -9747,8 +9810,8 @@
     function a(c, l) {
       let u = l.sdp;
       return Object.keys(c._reverseStreams || []).forEach((h) => {
-        const f = c._reverseStreams[h], v = c._streams[f.id];
-        u = u.replace(new RegExp(f.id, "g"), v.id);
+        const m = c._reverseStreams[h], v = c._streams[m.id];
+        u = u.replace(new RegExp(m.id, "g"), v.id);
       }), new RTCSessionDescription({
         type: l.type,
         sdp: u
@@ -9787,12 +9850,12 @@
         throw new DOMException("Sender was not created by this connection.", "InvalidAccessError");
       this._streams = this._streams || {};
       let h;
-      Object.keys(this._streams).forEach((f) => {
-        this._streams[f].getTracks().find((g) => l.track === g) && (h = this._streams[f]);
+      Object.keys(this._streams).forEach((m) => {
+        this._streams[m].getTracks().find((g) => l.track === g) && (h = this._streams[m]);
       }), h && (h.getTracks().length === 1 ? this.removeStream(this._reverseStreams[h.id]) : h.removeTrack(l.track), this.dispatchEvent(new Event("negotiationneeded")));
     };
   }
-  function os(i, e) {
+  function cs(i, e) {
     !i.RTCPeerConnection && i.webkitRTCPeerConnection && (i.RTCPeerConnection = i.webkitRTCPeerConnection), i.RTCPeerConnection && e.version < 53 && ["setLocalDescription", "setRemoteDescription", "addIceCandidate"].forEach(function(t) {
       const n = i.RTCPeerConnection.prototype[t], s = {
         [t]() {
@@ -9802,18 +9865,18 @@
       i.RTCPeerConnection.prototype[t] = s[t];
     });
   }
-  function Bo(i, e) {
+  function jo(i, e) {
     e.version > 102 || At(i, "negotiationneeded", (t) => {
       const n = t.target;
       if (!((e.version < 72 || n.getConfiguration && n.getConfiguration().sdpSemantics === "plan-b") && n.signalingState !== "stable"))
         return t;
     });
   }
-  var xr = /* @__PURE__ */ Object.freeze({ __proto__: null, fixNegotiationNeeded: Bo, shimAddTrackRemoveTrack: Fo, shimAddTrackRemoveTrackWithNative: Uo, shimGetSendersWithDtmf: No, shimGetUserMedia: Do, shimMediaStream: Ao, shimOnTrack: xo, shimPeerConnection: os, shimSenderReceiverGetStats: Lo });
-  function jo(i, e) {
+  var Nr = /* @__PURE__ */ Object.freeze({ __proto__: null, fixNegotiationNeeded: jo, shimAddTrackRemoveTrack: Bo, shimAddTrackRemoveTrackWithNative: Fo, shimGetSendersWithDtmf: Lo, shimGetUserMedia: Ao, shimMediaStream: xo, shimOnTrack: No, shimPeerConnection: cs, shimSenderReceiverGetStats: Uo });
+  function qo(i, e) {
     const t = i && i.navigator, n = i && i.MediaStreamTrack;
     if (t.getUserMedia = function(s, r, a) {
-      Js("navigator.getUserMedia", "navigator.mediaDevices.getUserMedia"), t.mediaDevices.getUserMedia(s).then(r, a);
+      zs("navigator.getUserMedia", "navigator.mediaDevices.getUserMedia"), t.mediaDevices.getUserMedia(s).then(r, a);
     }, !(e.version > 55 && "autoGainControl" in t.mediaDevices.getSupportedConstraints())) {
       const s = function(a, o, d) {
         o in a && !(d in a) && (a[d] = a[o], delete a[o]);
@@ -9835,7 +9898,7 @@
       }
     }
   }
-  function tu(i, e) {
+  function iu(i, e) {
     i.navigator.mediaDevices && "getDisplayMedia" in i.navigator.mediaDevices || i.navigator.mediaDevices && (i.navigator.mediaDevices.getDisplayMedia = function(n) {
       if (!(n && n.video)) {
         const s = new DOMException("getDisplayMedia without video constraints is undefined");
@@ -9846,7 +9909,7 @@
       } : n.video.mediaSource = e, i.navigator.mediaDevices.getUserMedia(n);
     });
   }
-  function qo(i) {
+  function Vo(i) {
     typeof i == "object" && i.RTCTrackEvent && "receiver" in i.RTCTrackEvent.prototype && !("transceiver" in i.RTCTrackEvent.prototype) && Object.defineProperty(i.RTCTrackEvent.prototype, "transceiver", {
       get() {
         return {
@@ -9855,7 +9918,7 @@
       }
     });
   }
-  function cs(i, e) {
+  function ds(i, e) {
     typeof i != "object" || !(i.RTCPeerConnection || i.mozRTCPeerConnection) || (!i.RTCPeerConnection && i.mozRTCPeerConnection && (i.RTCPeerConnection = i.mozRTCPeerConnection), e.version < 53 && ["setLocalDescription", "setRemoteDescription", "addIceCandidate"].forEach(function(t) {
       const n = i.RTCPeerConnection.prototype[t], s = {
         [t]() {
@@ -9865,7 +9928,7 @@
       i.RTCPeerConnection.prototype[t] = s[t];
     }));
   }
-  function Vo(i, e) {
+  function Wo(i, e) {
     if (typeof i != "object" || !(i.RTCPeerConnection || i.mozRTCPeerConnection) || e.version >= 151)
       return;
     const t = {
@@ -9896,7 +9959,7 @@
       }).then(a, o);
     };
   }
-  function Wo(i) {
+  function Ho(i) {
     if (!(typeof i == "object" && i.RTCPeerConnection && i.RTCRtpSender) || i.RTCRtpSender && "getStats" in i.RTCRtpSender.prototype)
       return;
     const e = i.RTCPeerConnection.prototype.getSenders;
@@ -9912,7 +9975,7 @@
       return this.track ? this._pc.getStats(this.track) : Promise.resolve(/* @__PURE__ */ new Map());
     };
   }
-  function Ho(i) {
+  function Ko(i) {
     if (!(typeof i == "object" && i.RTCPeerConnection && i.RTCRtpSender) || i.RTCRtpSender && "getStats" in i.RTCRtpReceiver.prototype)
       return;
     const e = i.RTCPeerConnection.prototype.getReceivers;
@@ -9923,17 +9986,17 @@
       return this._pc.getStats(this.track);
     };
   }
-  function Ko(i) {
+  function Go(i) {
     !i.RTCPeerConnection || "removeStream" in i.RTCPeerConnection.prototype || (i.RTCPeerConnection.prototype.removeStream = function(t) {
-      Js("removeStream", "removeTrack"), this.getSenders().forEach((n) => {
+      zs("removeStream", "removeTrack"), this.getSenders().forEach((n) => {
         n.track && t.getTracks().includes(n.track) && this.removeTrack(n);
       });
     });
   }
-  function Go(i) {
+  function Jo(i) {
     i.DataChannel && !i.RTCDataChannel && (i.RTCDataChannel = i.DataChannel);
   }
-  function Jo(i) {
+  function zo(i) {
     if (!(typeof i == "object" && i.RTCPeerConnection))
       return;
     const e = i.RTCPeerConnection.prototype.addTransceiver;
@@ -9965,7 +10028,7 @@
       return r;
     });
   }
-  function zo(i) {
+  function Yo(i) {
     if (!(typeof i == "object" && i.RTCRtpSender))
       return;
     const e = i.RTCRtpSender.prototype.getParameters;
@@ -9974,7 +10037,7 @@
       return "encodings" in n || (n.encodings = [].concat(this.sendEncodings || [{}])), n;
     });
   }
-  function Yo(i) {
+  function Qo(i) {
     if (!(typeof i == "object" && i.RTCPeerConnection))
       return;
     const e = i.RTCPeerConnection.prototype.createOffer;
@@ -9984,7 +10047,7 @@
       }) : e.apply(this, arguments);
     };
   }
-  function Qo(i) {
+  function Xo(i) {
     if (!(typeof i == "object" && i.RTCPeerConnection))
       return;
     const e = i.RTCPeerConnection.prototype.createAnswer;
@@ -9994,8 +10057,8 @@
       }) : e.apply(this, arguments);
     };
   }
-  var Nr = /* @__PURE__ */ Object.freeze({ __proto__: null, shimAddTransceiver: Jo, shimCreateAnswer: Qo, shimCreateOffer: Yo, shimGetDisplayMedia: tu, shimGetParameters: zo, shimGetStats: Vo, shimGetUserMedia: jo, shimOnTrack: qo, shimPeerConnection: cs, shimRTCDataChannel: Go, shimReceiverGetStats: Ho, shimRemoveStream: Ko, shimSenderGetStats: Wo });
-  function Xo(i) {
+  var Lr = /* @__PURE__ */ Object.freeze({ __proto__: null, shimAddTransceiver: zo, shimCreateAnswer: Xo, shimCreateOffer: Qo, shimGetDisplayMedia: iu, shimGetParameters: Yo, shimGetStats: Wo, shimGetUserMedia: qo, shimOnTrack: Vo, shimPeerConnection: ds, shimRTCDataChannel: Jo, shimReceiverGetStats: Ko, shimRemoveStream: Go, shimSenderGetStats: Ho });
+  function $o(i) {
     if (!(typeof i != "object" || !i.RTCPeerConnection)) {
       if ("getLocalStreams" in i.RTCPeerConnection.prototype || (i.RTCPeerConnection.prototype.getLocalStreams = function() {
         return this._localStreams || (this._localStreams = []), this._localStreams;
@@ -10024,7 +10087,7 @@
       });
     }
   }
-  function $o(i) {
+  function Zo(i) {
     if (!(typeof i != "object" || !i.RTCPeerConnection) && ("getRemoteStreams" in i.RTCPeerConnection.prototype || (i.RTCPeerConnection.prototype.getRemoteStreams = function() {
       return this._remoteStreams ? this._remoteStreams : [];
     }), !("onaddstream" in i.RTCPeerConnection.prototype))) {
@@ -10059,7 +10122,7 @@
       };
     }
   }
-  function Zo(i) {
+  function ec(i) {
     if (typeof i != "object" || !i.RTCPeerConnection)
       return;
     const e = i.RTCPeerConnection.prototype, t = e.createOffer, n = e.createAnswer, s = e.setLocalDescription, r = e.setRemoteDescription, a = e.addIceCandidate;
@@ -10082,22 +10145,22 @@
       return l ? (u.then(c, l), Promise.resolve()) : u;
     }, e.addIceCandidate = o;
   }
-  function ec(i) {
+  function tc(i) {
     const e = i && i.navigator;
     if (e.mediaDevices && e.mediaDevices.getUserMedia) {
       const t = e.mediaDevices, n = t.getUserMedia.bind(t);
-      e.mediaDevices.getUserMedia = (s) => n(tc(s));
+      e.mediaDevices.getUserMedia = (s) => n(nc(s));
     }
     !e.getUserMedia && e.mediaDevices && e.mediaDevices.getUserMedia && (e.getUserMedia = (function(n, s, r) {
       e.mediaDevices.getUserMedia(n).then(s, r);
     }).bind(e));
   }
-  function tc(i) {
+  function nc(i) {
     return i && i.video !== void 0 ? Object.assign({}, i, {
-      video: Mo(i.video)
+      video: Do(i.video)
     }) : i;
   }
-  function nc(i) {
+  function ic(i) {
     if (!i.RTCPeerConnection)
       return;
     const e = i.RTCPeerConnection;
@@ -10106,7 +10169,7 @@
         const r = [];
         for (let a = 0; a < n.iceServers.length; a++) {
           let o = n.iceServers[a];
-          o.urls === void 0 && o.url ? (Js("RTCIceServer.url", "RTCIceServer.urls"), o = JSON.parse(JSON.stringify(o)), o.urls = o.url, delete o.url, r.push(o)) : r.push(n.iceServers[a]);
+          o.urls === void 0 && o.url ? (zs("RTCIceServer.url", "RTCIceServer.urls"), o = JSON.parse(JSON.stringify(o)), o.urls = o.url, delete o.url, r.push(o)) : r.push(n.iceServers[a]);
         }
         n.iceServers = r;
       }
@@ -10117,7 +10180,7 @@
       }
     });
   }
-  function ic(i) {
+  function sc(i) {
     typeof i == "object" && i.RTCTrackEvent && "receiver" in i.RTCTrackEvent.prototype && !("transceiver" in i.RTCTrackEvent.prototype) && Object.defineProperty(i.RTCTrackEvent.prototype, "transceiver", {
       get() {
         return {
@@ -10126,7 +10189,7 @@
       }
     });
   }
-  function sc(i) {
+  function rc(i) {
     const e = i.RTCPeerConnection.prototype.createOffer;
     i.RTCPeerConnection.prototype.createOffer = function(n) {
       if (n) {
@@ -10143,12 +10206,12 @@
       return e.apply(this, arguments);
     };
   }
-  function rc(i) {
+  function ac(i) {
     typeof i != "object" || i.AudioContext || (i.AudioContext = i.webkitAudioContext);
   }
-  var Lr = /* @__PURE__ */ Object.freeze({ __proto__: null, shimAudioContext: rc, shimCallbacksAPI: Zo, shimConstraints: tc, shimCreateOfferLegacy: sc, shimGetUserMedia: ec, shimLocalStreamsAPI: Xo, shimRTCIceServerUrls: nc, shimRemoteStreamsAPI: $o, shimTrackEventTransceiver: ic }), Ai = { exports: {} }, Ur;
-  function nu() {
-    return Ur || (Ur = 1, (function(i) {
+  var Ur = /* @__PURE__ */ Object.freeze({ __proto__: null, shimAudioContext: ac, shimCallbacksAPI: ec, shimConstraints: nc, shimCreateOfferLegacy: rc, shimGetUserMedia: tc, shimLocalStreamsAPI: $o, shimRTCIceServerUrls: ic, shimRemoteStreamsAPI: Zo, shimTrackEventTransceiver: sc }), xi = { exports: {} }, Fr;
+  function su() {
+    return Fr || (Fr = 1, (function(i) {
       const e = {};
       e.generateIdentifier = function() {
         return Math.random().toString(36).substring(2, 12);
@@ -10389,16 +10452,16 @@ a=ice-pwd:` + t.password + `\r
         const l = e.matchPrefix(t, "a=ssrc-group:FID").map((h) => h.substring(17).split(" ").map((v) => parseInt(v, 10)));
         l.length > 0 && l[0].length > 1 && l[0][0] === d && (c = l[0][1]), s.codecs.forEach((h) => {
           if (h.name.toUpperCase() === "RTX" && h.parameters.apt) {
-            let f = {
+            let m = {
               ssrc: d,
               codecPayloadType: parseInt(h.parameters.apt, 10)
             };
-            d && c && (f.rtx = {
+            d && c && (m.rtx = {
               ssrc: c
-            }), n.push(f), r && (f = JSON.parse(JSON.stringify(f)), f.fec = {
+            }), n.push(m), r && (m = JSON.parse(JSON.stringify(m)), m.fec = {
               ssrc: d,
               mechanism: a ? "red+ulpfec" : "red"
-            }, n.push(f));
+            }, n.push(m));
           }
         }), n.length === 0 && d && n.push({
           ssrc: d
@@ -10516,9 +10579,9 @@ t=0 0\r
             return false;
         return true;
       }, i.exports = e;
-    })(Ai)), Ai.exports;
+    })(xi)), xi.exports;
   }
-  var ac = nu(), jt = /* @__PURE__ */ Wl(ac), iu = /* @__PURE__ */ Hc({ __proto__: null, default: jt }, [ac]);
+  var oc = su(), jt = /* @__PURE__ */ Kl(oc), ru = /* @__PURE__ */ Gc({ __proto__: null, default: jt }, [oc]);
   function Ln(i) {
     if (!i.RTCIceCandidate || i.RTCIceCandidate && "foundation" in i.RTCIceCandidate.prototype)
       return;
@@ -10545,7 +10608,7 @@ t=0 0\r
       writable: "false"
     }), t));
   }
-  function ds(i) {
+  function ls(i) {
     !i.RTCIceCandidate || i.RTCIceCandidate && "relayProtocol" in i.RTCIceCandidate.prototype || At(i, "icecandidate", (e) => {
       if (e.candidate) {
         const t = jt.parseCandidate(e.candidate.candidate);
@@ -10634,7 +10697,7 @@ t=0 0\r
       return t(r, this), r;
     }, At(i, "datachannel", (s) => (t(s.channel, s.target), s));
   }
-  function ls(i) {
+  function us(i) {
     if (!i.RTCPeerConnection || "connectionState" in i.RTCPeerConnection.prototype)
       return;
     const e = i.RTCPeerConnection.prototype;
@@ -10671,7 +10734,7 @@ t=0 0\r
       };
     });
   }
-  function us(i, e) {
+  function hs(i, e) {
     if (!i.RTCPeerConnection || e.browser === "chrome" && e.version >= 71 || e.browser === "safari" && e._safariVersion >= 13.1)
       return;
     const t = i.RTCPeerConnection.prototype.setRemoteDescription;
@@ -10722,8 +10785,8 @@ a=extmap-allow-mixed`) !== -1) {
       return s.sdp || s.type !== "offer" && s.type !== "answer" ? t.apply(this, [s]) : (s.type === "offer" ? this.createOffer : this.createAnswer).apply(this).then((a) => t.apply(this, [a]));
     });
   }
-  var su = /* @__PURE__ */ Object.freeze({ __proto__: null, removeExtmapAllowMixed: us, shimAddIceCandidateNullOrEmpty: Bn, shimConnectionState: ls, shimMaxMessageSize: Un, shimParameterlessSetLocalDescription: jn, shimRTCIceCandidate: Ln, shimRTCIceCandidateRelayProtocol: ds, shimSendThrowTypeError: Fn });
-  function ru() {
+  var au = /* @__PURE__ */ Object.freeze({ __proto__: null, removeExtmapAllowMixed: hs, shimAddIceCandidateNullOrEmpty: Bn, shimConnectionState: us, shimMaxMessageSize: Un, shimParameterlessSetLocalDescription: jn, shimRTCIceCandidate: Ln, shimRTCIceCandidateRelayProtocol: ls, shimSendThrowTypeError: Fn });
+  function ou() {
     let {
       window: i
     } = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : {}, e = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : {
@@ -10731,32 +10794,32 @@ a=extmap-allow-mixed`) !== -1) {
       shimFirefox: true,
       shimSafari: true
     };
-    const t = Gs, n = eu(i), s = {
+    const t = Js, n = nu(i), s = {
       browserDetails: n,
-      commonShim: su,
+      commonShim: au,
       extractVersion: sn,
-      disableLog: $l,
-      disableWarnings: Zl,
+      disableLog: eu,
+      disableWarnings: tu,
       // Expose sdp as a convenience. For production apps include directly.
-      sdp: iu
+      sdp: ru
     };
     switch (n.browser) {
       case "chrome":
-        if (!xr || !os || !e.shimChrome)
+        if (!Nr || !cs || !e.shimChrome)
           return t("Chrome shim is not included in this adapter release."), s;
         if (n.version === null)
           return t("Chrome shim can not determine version, not shimming."), s;
-        t("adapter.js shimming chrome."), s.browserShim = xr, Bn(i, n), jn(i), Do(i, n), Ao(i), os(i, n), xo(i, n), Fo(i, n), No(i), Lo(i, n), Bo(i, n), Ln(i), ds(i), ls(i), Un(i, n), Fn(i, n), us(i, n);
+        t("adapter.js shimming chrome."), s.browserShim = Nr, Bn(i, n), jn(i), Ao(i, n), xo(i), cs(i, n), No(i, n), Bo(i, n), Lo(i), Uo(i, n), jo(i, n), Ln(i), ls(i), us(i), Un(i, n), Fn(i, n), hs(i, n);
         break;
       case "firefox":
-        if (!Nr || !cs || !e.shimFirefox)
+        if (!Lr || !ds || !e.shimFirefox)
           return t("Firefox shim is not included in this adapter release."), s;
-        t("adapter.js shimming firefox."), s.browserShim = Nr, Bn(i, n), jn(i), jo(i, n), cs(i, n), Vo(i, n), qo(i), Ko(i), Wo(i), Ho(i), Go(i), Jo(i), zo(i), Yo(i), Qo(i), Ln(i), ls(i), Un(i, n), Fn(i, n);
+        t("adapter.js shimming firefox."), s.browserShim = Lr, Bn(i, n), jn(i), qo(i, n), ds(i, n), Wo(i, n), Vo(i), Go(i), Ho(i), Ko(i), Jo(i), zo(i), Yo(i), Qo(i), Xo(i), Ln(i), us(i), Un(i, n), Fn(i, n);
         break;
       case "safari":
-        if (!Lr || !e.shimSafari)
+        if (!Ur || !e.shimSafari)
           return t("Safari shim is not included in this adapter release."), s;
-        t("adapter.js shimming safari."), s.browserShim = Lr, Bn(i, n), jn(i), nc(i), sc(i), Zo(i), Xo(i), $o(i), ic(i), ec(i), rc(i), Ln(i), ds(i), Un(i, n), Fn(i, n), us(i, n);
+        t("adapter.js shimming safari."), s.browserShim = Ur, Bn(i, n), jn(i), ic(i), rc(i), ec(i), $o(i), Zo(i), sc(i), tc(i), ac(i), Ln(i), ls(i), Un(i, n), Fn(i, n), hs(i, n);
         break;
       default:
         t("Unsupported browser!");
@@ -10764,11 +10827,11 @@ a=extmap-allow-mixed`) !== -1) {
     }
     return s;
   }
-  ru({
+  ou({
     window: typeof window > "u" ? void 0 : window
   });
-  var hs, oc;
-  class ue extends (oc = Promise) {
+  var fs, cc;
+  class ue extends (cc = Promise) {
     // eslint-disable-next-line @typescript-eslint/no-useless-constructor
     constructor(e) {
       super(e);
@@ -10786,27 +10849,27 @@ a=extmap-allow-mixed`) !== -1) {
       return super.race(e);
     }
   }
-  hs = ue;
-  ue.resolve = (i) => Reflect.get(oc, "resolve", hs).call(hs, i);
-  const au = /version\/(\d+(\.?_?\d+)+)/i;
-  let xi;
+  fs = ue;
+  ue.resolve = (i) => Reflect.get(cc, "resolve", fs).call(fs, i);
+  const cu = /version\/(\d+(\.?_?\d+)+)/i;
+  let Ni;
   function Ce(i) {
     let e = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : true;
     if (typeof i > "u" && typeof navigator > "u")
       return;
     const t = (i ?? navigator.userAgent).toLowerCase();
-    if (xi === void 0 || e) {
-      const n = ou.find((s) => {
+    if (Ni === void 0 || e) {
+      const n = du.find((s) => {
         let {
           test: r
         } = s;
         return r.test(t);
       });
-      xi = n == null ? void 0 : n.describe(t);
+      Ni = n == null ? void 0 : n.describe(t);
     }
-    return xi;
+    return Ni;
   }
-  const ou = [
+  const du = [
     {
       test: /firefox|iceweasel|fxios/i,
       describe(i) {
@@ -10814,7 +10877,7 @@ a=extmap-allow-mixed`) !== -1) {
           name: "Firefox",
           version: qn(/(?:firefox|iceweasel|fxios)[\s/](\d+(\.?_?\d+)+)/i, i),
           os: i.toLowerCase().includes("fxios") ? "iOS" : void 0,
-          osVersion: Ni(i)
+          osVersion: Li(i)
         };
       }
     },
@@ -10825,7 +10888,7 @@ a=extmap-allow-mixed`) !== -1) {
           name: "Chrome",
           version: qn(/(?:chrome|chromium|crios|crmo)\/(\d+(\.?_?\d+)+)/i, i),
           os: i.toLowerCase().includes("crios") ? "iOS" : void 0,
-          osVersion: Ni(i)
+          osVersion: Li(i)
         };
       }
     },
@@ -10835,9 +10898,9 @@ a=extmap-allow-mixed`) !== -1) {
       describe(i) {
         return {
           name: "Safari",
-          version: qn(au, i),
+          version: qn(cu, i),
           os: i.includes("mobile/") ? "iOS" : "macOS",
-          osVersion: Ni(i)
+          osVersion: Li(i)
         };
       }
     }
@@ -10847,11 +10910,11 @@ a=extmap-allow-mixed`) !== -1) {
     const n = e.match(i);
     return n && n.length >= t && n[t] || "";
   }
-  function Ni(i) {
+  function Li(i) {
     return i.includes("mac os") ? qn(/\(.+?(\d+_\d+(:?_\d+)?)/, i, 1).replace(/_/g, ".") : void 0;
   }
-  var cu = "2.18.4";
-  const du = cu, lu = 16;
+  var lu = "2.18.5";
+  const uu = lu, hu = 16;
   class We extends Error {
     constructor(e, t, n) {
       super(t || "an error has occurred"), this.name = "LiveKitError", this.code = e, typeof (n == null ? void 0 : n.cause) < "u" && (this.cause = n == null ? void 0 : n.cause);
@@ -10898,7 +10961,7 @@ a=extmap-allow-mixed`) !== -1) {
       return new L(e, G.ServiceNotFound, void 0, t);
     }
   }
-  class mi extends We {
+  class pi extends We {
     constructor(e) {
       super(21, e ?? "device is unsupported"), this.name = "DeviceUnsupportedError";
     }
@@ -10908,17 +10971,17 @@ a=extmap-allow-mixed`) !== -1) {
       super(20, e ?? "track is invalid"), this.name = "TrackInvalidError";
     }
   }
-  class uu extends We {
+  class fu extends We {
     constructor(e) {
       super(10, e ?? "unsupported server"), this.name = "UnsupportedServer";
     }
   }
-  class Q extends We {
+  class X extends We {
     constructor(e) {
       super(12, e ?? "unexpected connection state"), this.name = "UnexpectedConnectionState";
     }
   }
-  class wt extends We {
+  class ht extends We {
     constructor(e) {
       super(13, e ?? "unable to negotiate"), this.name = "NegotiationError";
     }
@@ -10928,14 +10991,14 @@ a=extmap-allow-mixed`) !== -1) {
       super(14, e ?? "unable to publish data"), this.name = "PublishDataError";
     }
   }
-  class Fr extends We {
+  class Br extends We {
     constructor(e, t) {
       super(15, e), this.name = "PublishTrackError", this.status = t;
     }
   }
-  class Br extends Oe {
+  class jr extends Oe {
     constructor(e, t) {
-      super(15, e), this.name = "SignalRequestError", this.reason = t, this.reasonName = typeof t == "string" ? t : yt[t];
+      super(15, e), this.name = "SignalRequestError", this.reason = t, this.reasonName = typeof t == "string" ? t : kt[t];
     }
   }
   var pe;
@@ -10978,23 +11041,23 @@ a=extmap-allow-mixed`) !== -1) {
   se.clearInterval = function() {
     return clearInterval(...arguments);
   };
-  var P;
+  var _;
   (function(i) {
     i.Connected = "connected", i.Reconnecting = "reconnecting", i.SignalReconnecting = "signalReconnecting", i.Reconnected = "reconnected", i.Disconnected = "disconnected", i.ConnectionStateChanged = "connectionStateChanged", i.Moved = "moved", i.MediaDevicesChanged = "mediaDevicesChanged", i.ParticipantConnected = "participantConnected", i.ParticipantDisconnected = "participantDisconnected", i.TrackPublished = "trackPublished", i.TrackSubscribed = "trackSubscribed", i.TrackSubscriptionFailed = "trackSubscriptionFailed", i.TrackUnpublished = "trackUnpublished", i.TrackUnsubscribed = "trackUnsubscribed", i.TrackMuted = "trackMuted", i.TrackUnmuted = "trackUnmuted", i.LocalTrackPublished = "localTrackPublished", i.LocalTrackUnpublished = "localTrackUnpublished", i.LocalAudioSilenceDetected = "localAudioSilenceDetected", i.ActiveSpeakersChanged = "activeSpeakersChanged", i.ParticipantMetadataChanged = "participantMetadataChanged", i.ParticipantNameChanged = "participantNameChanged", i.ParticipantAttributesChanged = "participantAttributesChanged", i.ParticipantActive = "participantActive", i.RoomMetadataChanged = "roomMetadataChanged", i.DataReceived = "dataReceived", i.SipDTMFReceived = "sipDTMFReceived", i.TranscriptionReceived = "transcriptionReceived", i.ConnectionQualityChanged = "connectionQualityChanged", i.TrackStreamStateChanged = "trackStreamStateChanged", i.TrackSubscriptionPermissionChanged = "trackSubscriptionPermissionChanged", i.TrackSubscriptionStatusChanged = "trackSubscriptionStatusChanged", i.AudioPlaybackStatusChanged = "audioPlaybackChanged", i.VideoPlaybackStatusChanged = "videoPlaybackChanged", i.MediaDevicesError = "mediaDevicesError", i.ParticipantPermissionsChanged = "participantPermissionsChanged", i.SignalConnected = "signalConnected", i.RecordingStatusChanged = "recordingStatusChanged", i.ParticipantEncryptionStatusChanged = "participantEncryptionStatusChanged", i.EncryptionError = "encryptionError", i.DCBufferStatusChanged = "dcBufferStatusChanged", i.ActiveDeviceChanged = "activeDeviceChanged", i.ChatMessage = "chatMessage", i.LocalTrackSubscribed = "localTrackSubscribed", i.MetricsReceived = "metricsReceived", i.DataTrackPublished = "dataTrackPublished", i.DataTrackUnpublished = "dataTrackUnpublished", i.LocalDataTrackPublished = "localDataTrackPublished", i.LocalDataTrackUnpublished = "localDataTrackUnpublished";
-  })(P || (P = {}));
+  })(_ || (_ = {}));
   var I;
   (function(i) {
     i.TrackPublished = "trackPublished", i.TrackSubscribed = "trackSubscribed", i.TrackSubscriptionFailed = "trackSubscriptionFailed", i.TrackUnpublished = "trackUnpublished", i.TrackUnsubscribed = "trackUnsubscribed", i.TrackMuted = "trackMuted", i.TrackUnmuted = "trackUnmuted", i.LocalTrackPublished = "localTrackPublished", i.LocalTrackUnpublished = "localTrackUnpublished", i.LocalTrackCpuConstrained = "localTrackCpuConstrained", i.LocalSenderCreated = "localSenderCreated", i.ParticipantMetadataChanged = "participantMetadataChanged", i.ParticipantNameChanged = "participantNameChanged", i.DataReceived = "dataReceived", i.SipDTMFReceived = "sipDTMFReceived", i.TranscriptionReceived = "transcriptionReceived", i.IsSpeakingChanged = "isSpeakingChanged", i.ConnectionQualityChanged = "connectionQualityChanged", i.TrackStreamStateChanged = "trackStreamStateChanged", i.TrackSubscriptionPermissionChanged = "trackSubscriptionPermissionChanged", i.TrackSubscriptionStatusChanged = "trackSubscriptionStatusChanged", i.TrackCpuConstrained = "trackCpuConstrained", i.MediaDevicesError = "mediaDevicesError", i.AudioStreamAcquired = "audioStreamAcquired", i.ParticipantPermissionsChanged = "participantPermissionsChanged", i.PCTrackAdded = "pcTrackAdded", i.AttributesChanged = "attributesChanged", i.LocalTrackSubscribed = "localTrackSubscribed", i.ChatMessage = "chatMessage", i.Active = "active";
   })(I || (I = {}));
-  var _;
+  var P;
   (function(i) {
-    i.TransportsCreated = "transportsCreated", i.Connected = "connected", i.Disconnected = "disconnected", i.Resuming = "resuming", i.Resumed = "resumed", i.Restarting = "restarting", i.Restarted = "restarted", i.SignalResumed = "signalResumed", i.SignalRestarted = "signalRestarted", i.Closing = "closing", i.MediaTrackAdded = "mediaTrackAdded", i.ActiveSpeakersUpdate = "activeSpeakersUpdate", i.DataPacketReceived = "dataPacketReceived", i.RTPVideoMapUpdate = "rtpVideoMapUpdate", i.DCBufferStatusChanged = "dcBufferStatusChanged", i.ParticipantUpdate = "participantUpdate", i.RoomUpdate = "roomUpdate", i.SpeakersChanged = "speakersChanged", i.StreamStateChanged = "streamStateChanged", i.ConnectionQualityUpdate = "connectionQualityUpdate", i.SubscriptionError = "subscriptionError", i.SubscriptionPermissionUpdate = "subscriptionPermissionUpdate", i.RemoteMute = "remoteMute", i.SubscribedQualityUpdate = "subscribedQualityUpdate", i.LocalTrackUnpublished = "localTrackUnpublished", i.LocalTrackSubscribed = "localTrackSubscribed", i.Offline = "offline", i.SignalRequestResponse = "signalRequestResponse", i.SignalConnected = "signalConnected", i.RoomMoved = "roomMoved", i.PublishDataTrackResponse = "publishDataTrackResponse", i.UnPublishDataTrackResponse = "unPublishDataTrackResponse", i.DataTrackSubscriberHandles = "dataTrackSubscriberHandles", i.DataTrackPacketReceived = "dataTrackPacketReceived", i.Joined = "joined";
-  })(_ || (_ = {}));
+    i.TransportsCreated = "transportsCreated", i.Connected = "connected", i.Disconnected = "disconnected", i.Resuming = "resuming", i.Resumed = "resumed", i.Restarting = "restarting", i.Restarted = "restarted", i.SignalResumed = "signalResumed", i.SignalRestarted = "signalRestarted", i.Closing = "closing", i.MediaTrackAdded = "mediaTrackAdded", i.ActiveSpeakersUpdate = "activeSpeakersUpdate", i.DataPacketReceived = "dataPacketReceived", i.RTPVideoMapUpdate = "rtpVideoMapUpdate", i.DCBufferStatusChanged = "dcBufferStatusChanged", i.ParticipantUpdate = "participantUpdate", i.RoomUpdate = "roomUpdate", i.SpeakersChanged = "speakersChanged", i.StreamStateChanged = "streamStateChanged", i.ConnectionQualityUpdate = "connectionQualityUpdate", i.SubscriptionError = "subscriptionError", i.SubscriptionPermissionUpdate = "subscriptionPermissionUpdate", i.RemoteMute = "remoteMute", i.SubscribedQualityUpdate = "subscribedQualityUpdate", i.LocalTrackUnpublished = "localTrackUnpublished", i.LocalTrackSubscribed = "localTrackSubscribed", i.Offline = "offline", i.SignalRequestResponse = "signalRequestResponse", i.SignalConnected = "signalConnected", i.RoomMoved = "roomMoved", i.PublishDataTrackResponse = "publishDataTrackResponse", i.UnPublishDataTrackResponse = "unPublishDataTrackResponse", i.DataTrackSubscriberHandles = "dataTrackSubscriberHandles", i.DataTrackPacketReceived = "dataTrackPacketReceived", i.Joined = "joined", i.TokenRefreshed = "tokenRefreshed", i.ServerRegionsReported = "serverRegionsReported";
+  })(P || (P = {}));
   var R;
   (function(i) {
     i.Message = "message", i.Muted = "muted", i.Unmuted = "unmuted", i.Restarted = "restarted", i.Ended = "ended", i.Subscribed = "subscribed", i.Unsubscribed = "unsubscribed", i.CpuConstrained = "cpuConstrained", i.UpdateSettings = "updateSettings", i.UpdateSubscription = "updateSubscription", i.AudioPlaybackStarted = "audioPlaybackStarted", i.AudioPlaybackFailed = "audioPlaybackFailed", i.AudioSilenceDetected = "audioSilenceDetected", i.VisibilityChanged = "visibilityChanged", i.VideoDimensionsChanged = "videoDimensionsChanged", i.VideoPlaybackStarted = "videoPlaybackStarted", i.VideoPlaybackFailed = "videoPlaybackFailed", i.ElementAttached = "elementAttached", i.ElementDetached = "elementDetached", i.UpstreamPaused = "upstreamPaused", i.UpstreamResumed = "upstreamResumed", i.SubscriptionPermissionChanged = "subscriptionPermissionChanged", i.SubscriptionStatusChanged = "subscriptionStatusChanged", i.SubscriptionFailed = "subscriptionFailed", i.TrackProcessorUpdate = "trackProcessorUpdate", i.AudioTrackFeatureUpdate = "audioTrackFeatureUpdate", i.TranscriptionReceived = "transcriptionReceived", i.TimeSyncUpdate = "timeSyncUpdate", i.PreConnectBufferFlushed = "preConnectBufferFlushed";
   })(R || (R = {}));
-  function hu(i) {
+  function mu(i) {
     return typeof i > "u" ? i : typeof structuredClone == "function" ? typeof i == "object" && i !== null ? structuredClone(Object.assign({}, i)) : structuredClone(i) : JSON.parse(JSON.stringify(i));
   }
   class H {
@@ -11023,16 +11086,16 @@ a=extmap-allow-mixed`) !== -1) {
       };
     }
   }
-  const fu = ["opus", "red"], mu = ["vp8", "h264"], pu = ["vp8", "h264", "vp9", "av1", "h265"];
-  function gu(i) {
-    return !!mu.find((e) => e === i);
+  const pu = ["opus", "red"], gu = ["vp8", "h264"], vu = ["vp8", "h264", "vp9", "av1", "h265"];
+  function dc(i) {
+    return !!gu.find((e) => e === i);
   }
-  const vu = gu;
-  var jr;
+  const bu = dc;
+  var qr;
   (function(i) {
     i[i.PREFER_REGRESSION = 0] = "PREFER_REGRESSION", i[i.SIMULCAST = 1] = "SIMULCAST", i[i.REGRESSION = 2] = "REGRESSION";
-  })(jr || (jr = {}));
-  var fs;
+  })(qr || (qr = {}));
+  var ms;
   (function(i) {
     i.telephone = {
       maxBitrate: 12e3
@@ -11047,7 +11110,7 @@ a=extmap-allow-mixed`) !== -1) {
     }, i.musicHighQualityStereo = {
       maxBitrate: 128e3
     };
-  })(fs || (fs = {}));
+  })(ms || (ms = {}));
   const gn = {
     h90: new H(160, 90, 9e4, 20),
     h180: new H(320, 180, 16e4, 20),
@@ -11058,7 +11121,7 @@ a=extmap-allow-mixed`) !== -1) {
     h1080: new H(1920, 1080, 3e6, 30),
     h1440: new H(2560, 1440, 5e6, 30),
     h2160: new H(3840, 2160, 8e6, 30)
-  }, ms = {
+  }, ps = {
     h120: new H(160, 120, 7e4, 20),
     h180: new H(240, 180, 125e3, 20),
     h240: new H(320, 240, 14e4, 20),
@@ -11068,7 +11131,7 @@ a=extmap-allow-mixed`) !== -1) {
     h720: new H(960, 720, 13e5, 30),
     h1080: new H(1440, 1080, 23e5, 30),
     h1440: new H(1920, 1440, 38e5, 30)
-  }, pi = {
+  }, gi = {
     h360fps3: new H(640, 360, 2e5, 3, "medium"),
     h360fps15: new H(640, 360, 4e5, 15, "medium"),
     h720fps5: new H(1280, 720, 8e5, 5, "medium"),
@@ -11079,25 +11142,25 @@ a=extmap-allow-mixed`) !== -1) {
     // original resolution, without resizing
     original: new H(0, 0, 7e6, 30, "medium")
   };
-  function cc(i, e, t) {
+  function lc(i, e, t) {
     var n, s, r, a;
     const {
       optionsWithoutProcessor: o,
       audioProcessor: d,
       videoProcessor: c
-    } = uc(i ?? {}), l = e == null ? void 0 : e.processor, u = t == null ? void 0 : t.processor, h = o ?? {};
-    return h.audio === true && (h.audio = {}), h.video === true && (h.video = {}), h.audio && (ps(h.audio, e), (n = (r = h.audio).deviceId) !== null && n !== void 0 || (r.deviceId = {
+    } = fc(i ?? {}), l = e == null ? void 0 : e.processor, u = t == null ? void 0 : t.processor, h = o ?? {};
+    return h.audio === true && (h.audio = {}), h.video === true && (h.video = {}), h.audio && (gs(h.audio, e), (n = (r = h.audio).deviceId) !== null && n !== void 0 || (r.deviceId = {
       ideal: "default"
-    }), (d || l) && (h.audio.processor = d ?? l)), h.video && (ps(h.video, t), (s = (a = h.video).deviceId) !== null && s !== void 0 || (a.deviceId = {
+    }), (d || l) && (h.audio.processor = d ?? l)), h.video && (gs(h.video, t), (s = (a = h.video).deviceId) !== null && s !== void 0 || (a.deviceId = {
       ideal: "default"
     }), (c || u) && (h.video.processor = c ?? u)), h;
   }
-  function ps(i, e) {
+  function gs(i, e) {
     return Object.keys(e).forEach((t) => {
       i[t] === void 0 && (i[t] = e[t]);
     }), i;
   }
-  function zs(i) {
+  function Ys(i) {
     var e, t, n, s;
     const r = {};
     if (i.video)
@@ -11106,7 +11169,7 @@ a=extmap-allow-mixed`) !== -1) {
         Object.keys(d).forEach((c) => {
           switch (c) {
             case "resolution":
-              ps(o, d.resolution);
+              gs(o, d.resolution);
               break;
             default:
               o[c] = d[c];
@@ -11130,11 +11193,11 @@ a=extmap-allow-mixed`) !== -1) {
       }
     } : r.audio = false, r;
   }
-  function dc(i) {
-    return m(this, arguments, void 0, function(e) {
+  function uc(i) {
+    return f(this, arguments, void 0, function(e) {
       let t = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : 200;
       return (function* () {
-        const n = Ys();
+        const n = Qs();
         if (n) {
           const s = n.createAnalyser();
           s.fftSize = 2048;
@@ -11147,7 +11210,7 @@ a=extmap-allow-mixed`) !== -1) {
       })();
     });
   }
-  function Ys() {
+  function Qs() {
     var i;
     const e = (
       // @ts-ignore
@@ -11158,7 +11221,7 @@ a=extmap-allow-mixed`) !== -1) {
         latencyHint: "interactive"
       });
       if (t.state === "suspended" && typeof window < "u" && (!((i = window.document) === null || i === void 0) && i.body)) {
-        const n = () => m(this, void 0, void 0, function* () {
+        const n = () => f(this, void 0, void 0, function* () {
           var s;
           try {
             t.state === "suspended" && (yield t.resume());
@@ -11176,13 +11239,13 @@ a=extmap-allow-mixed`) !== -1) {
       return t;
     }
   }
-  function bu(i) {
-    return i === "audioinput" ? C.Source.Microphone : i === "videoinput" ? C.Source.Camera : C.Source.Unknown;
+  function yu(i) {
+    return i === "audioinput" ? E.Source.Microphone : i === "videoinput" ? E.Source.Camera : E.Source.Unknown;
   }
-  function gs(i) {
-    return i === C.Source.Microphone ? "audioinput" : i === C.Source.Camera ? "videoinput" : void 0;
+  function vs(i) {
+    return i === E.Source.Microphone ? "audioinput" : i === E.Source.Camera ? "videoinput" : void 0;
   }
-  function lc(i) {
+  function hc(i) {
     var e, t;
     let n = (e = i.video) !== null && e !== void 0 ? e : true;
     return i.resolution && i.resolution.width > 0 && i.resolution.height > 0 && (n = typeof n == "boolean" ? {} : n, Dt() ? n = Object.assign(Object.assign({}, n), {
@@ -11215,10 +11278,10 @@ a=extmap-allow-mixed`) !== -1) {
   function on(i) {
     return i.split("/")[1].toLowerCase();
   }
-  function yu(i) {
+  function ku(i) {
     const e = [];
     return i.forEach((t) => {
-      t.track !== void 0 && e.push(new js({
+      t.track !== void 0 && e.push(new qs({
         cid: t.track.mediaStreamID,
         track: t.trackInfo
       }));
@@ -11246,10 +11309,10 @@ a=extmap-allow-mixed`) !== -1) {
       }, i.track ? j(i.track) : {})
     };
   }
-  function ku() {
+  function Tu() {
     return typeof RTCRtpReceiver < "u" && "getSynchronizationSources" in RTCRtpReceiver;
   }
-  function Tu(i, e) {
+  function Su(i, e) {
     var t;
     i === void 0 && (i = {}), e === void 0 && (e = {});
     const n = [...Object.keys(e), ...Object.keys(i)], s = {};
@@ -11257,7 +11320,7 @@ a=extmap-allow-mixed`) !== -1) {
       i[r] !== e[r] && (s[r] = (t = e[r]) !== null && t !== void 0 ? t : "");
     return s;
   }
-  function uc(i) {
+  function fc(i) {
     const e = Object.assign({}, i);
     let t, n;
     return typeof e.audio == "object" && e.audio.processor && (t = e.audio.processor, e.audio = Object.assign(Object.assign({}, e.audio), {
@@ -11267,36 +11330,36 @@ a=extmap-allow-mixed`) !== -1) {
     })), {
       audioProcessor: t,
       videoProcessor: n,
-      optionsWithoutProcessor: hu(e)
+      optionsWithoutProcessor: mu(e)
     };
   }
-  function Su(i) {
+  function Cu(i) {
     switch (i) {
       case ie.CAMERA:
-        return C.Source.Camera;
+        return E.Source.Camera;
       case ie.MICROPHONE:
-        return C.Source.Microphone;
+        return E.Source.Microphone;
       case ie.SCREEN_SHARE:
-        return C.Source.ScreenShare;
+        return E.Source.ScreenShare;
       case ie.SCREEN_SHARE_AUDIO:
-        return C.Source.ScreenShareAudio;
+        return E.Source.ScreenShareAudio;
       default:
-        return C.Source.Unknown;
+        return E.Source.Unknown;
     }
   }
-  function qr(i, e) {
+  function Vr(i, e) {
     return i.width * i.height < e.width * e.height;
   }
-  function Cu(i, e) {
+  function Eu(i, e) {
     var t;
     return (t = i.layers) === null || t === void 0 ? void 0 : t.find((n) => n.quality === e);
   }
-  const Eu = 5e3, $t = [];
+  const wu = 5e3, $t = [];
   var we;
   (function(i) {
     i[i.LOW = 0] = "LOW", i[i.MEDIUM = 1] = "MEDIUM", i[i.HIGH = 2] = "HIGH";
   })(we || (we = {}));
-  class C extends Ie.EventEmitter {
+  class E extends Ie.EventEmitter {
     /**
      * indicates current state of stream, it'll indicate `paused` if the track
      * has been paused by congestion controller
@@ -11311,9 +11374,9 @@ a=extmap-allow-mixed`) !== -1) {
     constructor(e, t) {
       let n = arguments.length > 2 && arguments[2] !== void 0 ? arguments[2] : {};
       var s;
-      super(), this.attachedElements = [], this.isMuted = false, this._streamState = C.StreamState.Active, this.isInBackground = false, this._currentBitrate = 0, this.log = U, this.appVisibilityChangedListener = () => {
-        this.backgroundTimeout && clearTimeout(this.backgroundTimeout), document.visibilityState === "hidden" ? this.backgroundTimeout = setTimeout(() => this.handleAppVisibilityChanged(), Eu) : this.handleAppVisibilityChanged();
-      }, this.log = Ee((s = n.loggerName) !== null && s !== void 0 ? s : fe.Track), this.loggerContextCb = n.loggerContextCb, this.setMaxListeners(100), this.kind = t, this._mediaStreamTrack = e, this._mediaStreamID = e.id, this.source = C.Source.Unknown;
+      super(), this.attachedElements = [], this.isMuted = false, this._streamState = E.StreamState.Active, this.isInBackground = false, this._currentBitrate = 0, this.log = U, this.appVisibilityChangedListener = () => {
+        this.backgroundTimeout && clearTimeout(this.backgroundTimeout), document.visibilityState === "hidden" ? this.backgroundTimeout = setTimeout(() => this.handleAppVisibilityChanged(), wu) : this.handleAppVisibilityChanged();
+      }, this.log = Ee((s = n.loggerName) !== null && s !== void 0 ? s : fe.Track), this.loggerContextCb = n.loggerContextCb, this.setMaxListeners(100), this.kind = t, this._mediaStreamTrack = e, this._mediaStreamID = e.id, this.source = E.Source.Unknown;
     }
     get logContext() {
       var e;
@@ -11336,7 +11399,7 @@ a=extmap-allow-mixed`) !== -1) {
     }
     attach(e) {
       let t = "audio";
-      this.kind === C.Kind.Video && (t = "video"), this.attachedElements.length === 0 && this.kind === C.Kind.Video && this.addAppVisibilityListener(), e || (t === "audio" && ($t.forEach((r) => {
+      this.kind === E.Kind.Video && (t = "video"), this.attachedElements.length === 0 && this.kind === E.Kind.Video && this.addAppVisibilityListener(), e || (t === "audio" && ($t.forEach((r) => {
         r.parentElement === null && !e && (e = r);
       }), e && $t.splice($t.indexOf(e), 1)), e || (e = document.createElement(t))), this.attachedElements.includes(e) || this.attachedElements.push(e), Ut(this.mediaStreamTrack, e);
       const n = e.srcObject.getTracks(), s = n.some((r) => r.kind === "audio");
@@ -11388,16 +11451,16 @@ a=extmap-allow-mixed`) !== -1) {
       }
     }
     handleAppVisibilityChanged() {
-      return m(this, void 0, void 0, function* () {
-        this.isInBackground = document.visibilityState === "hidden", !this.isInBackground && this.kind === C.Kind.Video && setTimeout(() => this.attachedElements.forEach((e) => e.play().catch(() => {
+      return f(this, void 0, void 0, function* () {
+        this.isInBackground = document.visibilityState === "hidden", !this.isInBackground && this.kind === E.Kind.Video && setTimeout(() => this.attachedElements.forEach((e) => e.play().catch(() => {
         })), 0);
       });
     }
     addAppVisibilityListener() {
-      Te() ? (this.isInBackground = document.visibilityState === "hidden", document.addEventListener("visibilitychange", this.appVisibilityChangedListener)) : this.isInBackground = false;
+      Se() ? (this.isInBackground = document.visibilityState === "hidden", document.addEventListener("visibilitychange", this.appVisibilityChangedListener)) : this.isInBackground = false;
     }
     removeAppVisibilityListener() {
-      Te() && document.removeEventListener("visibilitychange", this.appVisibilityChangedListener);
+      Se() && document.removeEventListener("visibilitychange", this.appVisibilityChangedListener);
     }
   }
   function Ut(i, e) {
@@ -11484,19 +11547,19 @@ a=extmap-allow-mixed`) !== -1) {
     i.sourceFromProto = o;
     function d(c) {
       switch (c) {
-        case ts.ACTIVE:
+        case ns.ACTIVE:
           return n.Active;
-        case ts.PAUSED:
+        case ns.PAUSED:
           return n.Paused;
         default:
           return n.Unknown;
       }
     }
     i.streamStateFromProto = d;
-  })(C || (C = {}));
-  const wu = "|", Vr = "https://aomediacodec.github.io/av1-rtp-spec/#dependency-descriptor-rtp-header-extension";
-  function Pu(i) {
-    const e = i.split(wu);
+  })(E || (E = {}));
+  const Pu = "|", Wr = "https://aomediacodec.github.io/av1-rtp-spec/#dependency-descriptor-rtp-header-extension";
+  function _u(i) {
+    const e = i.split(Pu);
     return e.length > 1 ? [e[0], i.substr(e[0].length + 1)] : [i, ""];
   }
   function he(i) {
@@ -11505,7 +11568,7 @@ a=extmap-allow-mixed`) !== -1) {
   function $n() {
     return "addTransceiver" in RTCPeerConnection.prototype;
   }
-  function vs() {
+  function bs() {
     return "addTrack" in RTCPeerConnection.prototype;
   }
   function ym() {
@@ -11514,7 +11577,7 @@ a=extmap-allow-mixed`) !== -1) {
   function km() {
     return $n();
   }
-  function _u() {
+  function Ru() {
     if (!("getCapabilities" in RTCRtpSender) || Dt() || Mt())
       return false;
     const i = RTCRtpSender.getCapabilities("video");
@@ -11528,7 +11591,7 @@ a=extmap-allow-mixed`) !== -1) {
     }
     return e;
   }
-  function Ru() {
+  function Iu() {
     if (!("getCapabilities" in RTCRtpSender) || Mt())
       return false;
     if (Dt()) {
@@ -11556,14 +11619,14 @@ a=extmap-allow-mixed`) !== -1) {
   function Tm() {
     return Zn();
   }
-  function Iu() {
-    return typeof RTCPeerConnection > "u" ? false : $n() || vs();
+  function Ou() {
+    return typeof RTCPeerConnection > "u" ? false : $n() || bs();
   }
   function Mt() {
     var i;
     return ((i = Ce()) === null || i === void 0 ? void 0 : i.name) === "Firefox";
   }
-  function Wr() {
+  function Hr() {
     const i = Ce();
     return !!i && i.name === "Chrome" && i.os !== "iOS";
   }
@@ -11575,26 +11638,26 @@ a=extmap-allow-mixed`) !== -1) {
     const i = Ce();
     return (i == null ? void 0 : i.name) === "Safari" || (i == null ? void 0 : i.os) === "iOS";
   }
-  function hc() {
+  function mc() {
     const i = Ce();
     return (i == null ? void 0 : i.name) === "Safari" && i.version.startsWith("17.") || (i == null ? void 0 : i.os) === "iOS" && !!(i != null && i.osVersion) && Qe(i.osVersion, "17") >= 0;
   }
-  function Ou(i) {
+  function Mu(i) {
     return i || (i = Ce()), (i == null ? void 0 : i.name) === "Safari" && Qe(i.version, "18.3") > 0 || (i == null ? void 0 : i.os) === "iOS" && !!(i != null && i.osVersion) && Qe(i.osVersion, "18.3") > 0;
   }
-  function fc() {
+  function pc() {
     var i, e;
-    return Te() ? (
+    return Se() ? (
       // @ts-expect-error `userAgentData` is not yet part of typescript
       (e = (i = navigator.userAgentData) === null || i === void 0 ? void 0 : i.mobile) !== null && e !== void 0 ? e : /Tablet|iPad|Mobile|Android|BlackBerry/.test(navigator.userAgent)
     ) : false;
   }
-  function Mu() {
+  function Du() {
     const i = Ce(), e = "17.2";
     if (i)
       return i.name !== "Safari" && i.os !== "iOS" || i.os === "iOS" && i.osVersion && Qe(i.osVersion, e) >= 0 ? true : i.name === "Safari" && Qe(i.version, e) >= 0;
   }
-  function Te() {
+  function Se() {
     return typeof document < "u";
   }
   function Ye() {
@@ -11603,25 +11666,25 @@ a=extmap-allow-mixed`) !== -1) {
   function Jt(i) {
     return i.hostname.endsWith(".livekit.cloud") || i.hostname.endsWith(".livekit.run");
   }
-  function Li(i) {
+  function Ui(i) {
     return Jt(i) ? i.hostname.split(".")[0] : null;
   }
-  function mc() {
+  function gc() {
     if (global && global.LiveKitReactNativeGlobal)
       return global.LiveKitReactNativeGlobal;
   }
-  function pc() {
+  function vc() {
     if (!Ye())
       return;
-    let i = mc();
+    let i = gc();
     if (i)
       return i.platform;
   }
-  function Hr() {
-    if (Te())
+  function Kr() {
+    if (Se())
       return window.devicePixelRatio;
     if (Ye()) {
-      let i = mc();
+      let i = gc();
       if (i)
         return i.devicePixelRatio;
     }
@@ -11637,35 +11700,35 @@ a=extmap-allow-mixed`) !== -1) {
     }
     return i === "" && e !== "" ? -1 : e === "" ? 1 : t.length == n.length ? 0 : t.length < n.length ? -1 : 1;
   }
-  function Du(i) {
+  function Au(i) {
     for (const e of i)
       e.target.handleResize(e);
   }
-  function Au(i) {
+  function xu(i) {
     for (const e of i)
       e.target.handleVisibilityChanged(e);
   }
-  let Ui = null;
-  const Kr = () => (Ui || (Ui = new ResizeObserver(Du)), Ui);
   let Fi = null;
-  const Gr = () => (Fi || (Fi = new IntersectionObserver(Au, {
+  const Gr = () => (Fi || (Fi = new ResizeObserver(Au)), Fi);
+  let Bi = null;
+  const Jr = () => (Bi || (Bi = new IntersectionObserver(xu, {
     root: null,
     rootMargin: "0px"
-  })), Fi);
-  function xu() {
+  })), Bi);
+  function Nu() {
     var i;
-    const e = new ro({
-      sdk: ao.JS,
-      protocol: lu,
-      version: du
+    const e = new ao({
+      sdk: oo.JS,
+      protocol: hu,
+      version: uu
     });
-    return Ye() && (e.os = (i = pc()) !== null && i !== void 0 ? i : ""), e;
+    return Ye() && (e.os = (i = vc()) !== null && i !== void 0 ? i : ""), e;
   }
-  let Bi;
+  let ji;
   function Sm() {
-    return Bi || (Bi = bs()), Bi.clone();
+    return ji || (ji = ys()), ji.clone();
   }
-  function bs() {
+  function ys() {
     let i = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : 16, e = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : 16, t = arguments.length > 2 && arguments[2] !== void 0 ? arguments[2] : false, n = arguments.length > 3 && arguments[3] !== void 0 ? arguments[3] : false;
     const s = document.createElement("canvas");
     s.width = i, s.height = e;
@@ -11677,7 +11740,7 @@ a=extmap-allow-mixed`) !== -1) {
     return o.enabled = t, o;
   }
   let Zt;
-  function ji() {
+  function qi() {
     if (!Zt) {
       const i = new AudioContext(), e = i.createOscillator(), t = i.createGain();
       t.gain.setValueAtTime(0, 0);
@@ -11688,12 +11751,12 @@ a=extmap-allow-mixed`) !== -1) {
     }
     return Zt.clone();
   }
-  class Se {
+  class be {
     get isResolved() {
       return this._isResolved;
     }
     constructor(e, t) {
-      this._isResolved = false, this.onFinally = t, this.promise = new Promise((n, s) => m(this, void 0, void 0, function* () {
+      this._isResolved = false, this.onFinally = t, this.promise = new Promise((n, s) => f(this, void 0, void 0, function* () {
         this.resolve = n, this.reject = s, e && (yield e(n, s));
       })).finally(() => {
         var n;
@@ -11708,7 +11771,7 @@ a=extmap-allow-mixed`) !== -1) {
       smoothingTimeConstant: 0.8,
       minDecibels: -100,
       maxDecibels: -80
-    }, e), n = Ys();
+    }, e), n = Qs();
     if (!n)
       throw new Error("Audio Context not supported on this browser");
     const s = t.cloneTrack ? i.mediaStreamTrack.clone() : i.mediaStreamTrack, r = n.createMediaStreamSource(new MediaStream([s])), a = n.createAnalyser();
@@ -11723,16 +11786,16 @@ a=extmap-allow-mixed`) !== -1) {
         return Math.sqrt(l / o.length);
       },
       analyser: a,
-      cleanup: () => m(this, void 0, void 0, function* () {
+      cleanup: () => f(this, void 0, void 0, function* () {
         yield n.close(), t.cloneTrack && s.stop();
       })
     };
   }
   function Em(i) {
-    return fu.includes(i);
-  }
-  function Nu(i) {
     return pu.includes(i);
+  }
+  function Lu(i) {
+    return vu.includes(i);
   }
   function Pt(i) {
     if (typeof i == "string" || typeof i == "number")
@@ -11745,13 +11808,13 @@ a=extmap-allow-mixed`) !== -1) {
       return Array.isArray(i.ideal) ? i.ideal[0] : i.ideal;
     throw Error("could not unwrap constraint");
   }
-  function Lu(i) {
+  function Uu(i) {
     return i.startsWith("http") ? i.replace(/^(http)/, "ws") : i;
   }
   function bn(i) {
     return i.startsWith("ws") ? i.replace(/^(ws)/, "http") : i;
   }
-  function Uu(i, e) {
+  function Fu(i, e) {
     return i.segments.map((t) => {
       let {
         id: n,
@@ -11775,7 +11838,7 @@ a=extmap-allow-mixed`) !== -1) {
       };
     });
   }
-  function Fu(i) {
+  function Bu(i) {
     const {
       id: e,
       timestamp: t,
@@ -11789,7 +11852,7 @@ a=extmap-allow-mixed`) !== -1) {
       message: n
     };
   }
-  function Jr(i) {
+  function zr(i) {
     switch (i.reason) {
       case G.LeaveRequest:
         return i.context;
@@ -11806,40 +11869,40 @@ a=extmap-allow-mixed`) !== -1) {
   function Vn(i) {
     return i !== void 0 ? Number(i) : void 0;
   }
-  function bt(i) {
+  function yt(i) {
     return i !== void 0 ? BigInt(i) : void 0;
   }
   function _t(i) {
     return !!i && !(i instanceof MediaStreamTrack) && i.isLocal;
   }
   function ze(i) {
-    return !!i && i.kind == C.Kind.Audio;
+    return !!i && i.kind == E.Kind.Audio;
   }
-  function pt(i) {
-    return !!i && i.kind == C.Kind.Video;
+  function gt(i) {
+    return !!i && i.kind == E.Kind.Video;
   }
-  function at(i) {
-    return _t(i) && pt(i);
+  function $e(i) {
+    return _t(i) && gt(i);
   }
-  function et(i) {
+  function tt(i) {
     return _t(i) && ze(i);
   }
-  function ys(i) {
+  function ks(i) {
     return !!i && !i.isLocal;
-  }
-  function Bu(i) {
-    return !!i && !i.isLocal;
-  }
-  function qi(i) {
-    return ys(i) && pt(i);
   }
   function ju(i) {
+    return !!i && !i.isLocal;
+  }
+  function Vi(i) {
+    return ks(i) && gt(i);
+  }
+  function qu(i) {
     return i.isLocal;
   }
   function wm(i) {
     return !i.isLocal;
   }
-  function qu(i, e) {
+  function Vu(i, e) {
     const t = [];
     let n = new TextEncoder().encode(i);
     for (; n.length > e; ) {
@@ -11854,7 +11917,7 @@ a=extmap-allow-mixed`) !== -1) {
     }
     return n.length > 0 && t.push(n), t;
   }
-  function Vu(i) {
+  function Wu(i) {
     var e;
     const t = i.get("Cache-Control");
     if (t) {
@@ -11863,40 +11926,40 @@ a=extmap-allow-mixed`) !== -1) {
         return parseInt(n, 10);
     }
   }
-  function ks() {
+  function Ts() {
     return typeof CompressionStream < "u";
   }
-  function Wu(i, e) {
-    let t = arguments.length > 2 && arguments[2] !== void 0 ? arguments[2] : false;
-    const n = Hu(i, e);
-    return t ? n : Qs(n, "v1");
-  }
   function Hu(i, e) {
-    const t = new URL(Lu(i));
+    let t = arguments.length > 2 && arguments[2] !== void 0 ? arguments[2] : false;
+    const n = Ku(i, e);
+    return t ? n : Xs(n, "v1");
+  }
+  function Ku(i, e) {
+    const t = new URL(Uu(i));
     return e.forEach((n, s) => {
       t.searchParams.set(s, n);
-    }), Qs(t, "rtc");
+    }), Xs(t, "rtc");
   }
-  function Ku(i) {
+  function Gu(i) {
     const e = new URL(bn(i));
-    return Qs(e, "validate");
+    return Xs(e, "validate");
   }
-  function gc(i) {
+  function bc(i) {
     return i.endsWith("/") ? i : "".concat(i, "/");
   }
-  function Qs(i, e) {
-    return i.pathname = "".concat(gc(i.pathname)).concat(e), i;
+  function Xs(i, e) {
+    return i.pathname = "".concat(bc(i.pathname)).concat(e), i;
   }
-  function zr(i) {
+  function Yr(i) {
     if (typeof i == "string")
-      return Pr.fromJson(JSON.parse(i), {
+      return _r.fromJson(JSON.parse(i), {
         ignoreUnknownFields: true
       });
     if (i instanceof ArrayBuffer)
-      return Pr.fromBinary(new Uint8Array(i));
+      return _r.fromBinary(new Uint8Array(i));
     throw new Error("could not decode websocket message: ".concat(typeof i));
   }
-  function Gu(i) {
+  function Ju(i) {
     let e = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : "Unknown reason";
     if (!(i instanceof AbortSignal))
       return e;
@@ -11910,37 +11973,37 @@ a=extmap-allow-mixed`) !== -1) {
         return "toString" in t ? t.toString() : e;
     }
   }
-  const vc = "AES-GCM", Ju = 10, en = "lk_e2ee", zu = "LKFrameEncryptionKey", Yu = {
+  const yc = "AES-GCM", zu = 10, en = "lk_e2ee", Yu = "LKFrameEncryptionKey", Qu = {
     sharedKey: false,
-    ratchetSalt: zu,
+    ratchetSalt: Yu,
     ratchetWindowSize: 8,
-    failureTolerance: Ju,
+    failureTolerance: zu,
     keyringSize: 16,
     keySize: 128
   };
-  var ht;
+  var ft;
   (function(i) {
     i.SetKey = "setKey", i.RatchetRequest = "ratchetRequest", i.KeyRatcheted = "keyRatcheted";
-  })(ht || (ht = {}));
-  var Yr;
+  })(ft || (ft = {}));
+  var Qr;
   (function(i) {
     i.KeyRatcheted = "keyRatcheted";
-  })(Yr || (Yr = {}));
+  })(Qr || (Qr = {}));
   var dt;
   (function(i) {
     i.ParticipantEncryptionStatusChanged = "participantEncryptionStatusChanged", i.EncryptionError = "encryptionError";
   })(dt || (dt = {}));
-  var Qr;
+  var Xr;
   (function(i) {
     i.Error = "cryptorError";
-  })(Qr || (Qr = {}));
-  function Qu() {
-    return Xu() || Ts();
+  })(Xr || (Xr = {}));
+  function Xu() {
+    return $u() || Ss();
   }
-  function Ts() {
+  function Ss() {
     return typeof window.RTCRtpScriptTransform < "u";
   }
-  function Xu() {
+  function $u() {
     return typeof window.RTCRtpSender < "u" && // @ts-ignore
     typeof window.RTCRtpSender.prototype.createEncodedStreams < "u";
   }
@@ -11948,29 +12011,29 @@ a=extmap-allow-mixed`) !== -1) {
     return "type" in i;
   }
   function _m(i) {
-    return m(this, arguments, void 0, function(e) {
+    return f(this, arguments, void 0, function(e) {
       let t = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : {
-        name: vc
+        name: yc
       }, n = arguments.length > 2 && arguments[2] !== void 0 ? arguments[2] : "encrypt";
       return (function* () {
         return crypto.subtle.importKey("raw", e, t, false, n === "derive" ? ["deriveBits", "deriveKey"] : ["encrypt", "decrypt"]);
       })();
     });
   }
-  function $u(i) {
-    return m(this, void 0, void 0, function* () {
+  function Zu(i) {
+    return f(this, void 0, void 0, function* () {
       let e = new TextEncoder();
       return yield crypto.subtle.importKey("raw", e.encode(i), {
         name: "PBKDF2"
       }, false, ["deriveBits", "deriveKey"]);
     });
   }
-  function Zu(i) {
-    return m(this, void 0, void 0, function* () {
+  function eh(i) {
+    return f(this, void 0, void 0, function* () {
       return yield crypto.subtle.importKey("raw", i, "HKDF", false, ["deriveBits", "deriveKey"]);
     });
   }
-  function bc(i, e) {
+  function kc(i, e) {
     const n = new TextEncoder().encode(e);
     switch (i) {
       case "HKDF":
@@ -11992,9 +12055,9 @@ a=extmap-allow-mixed`) !== -1) {
     }
   }
   function Rm(i, e) {
-    return m(this, void 0, void 0, function* () {
-      const t = bc(i.algorithm.name, e.ratchetSalt), n = yield crypto.subtle.deriveKey(t, i, {
-        name: vc,
+    return f(this, void 0, void 0, function* () {
+      const t = kc(i.algorithm.name, e.ratchetSalt), n = yield crypto.subtle.deriveKey(t, i, {
+        name: yc,
         length: e.keySize
       }, false, ["encrypt", "decrypt"]);
       return {
@@ -12007,8 +12070,8 @@ a=extmap-allow-mixed`) !== -1) {
     return window.crypto.getRandomValues(new Uint8Array(32));
   }
   function Om(i, e) {
-    return m(this, void 0, void 0, function* () {
-      const t = bc(i.algorithm.name, e);
+    return f(this, void 0, void 0, function* () {
+      const t = kc(i.algorithm.name, e);
       return crypto.subtle.deriveBits(t, i, 256);
     });
   }
@@ -12023,23 +12086,23 @@ a=extmap-allow-mixed`) !== -1) {
       t - n >= 3 && !i[n] && !i[n + 1] && i[n + 2] == 3 ? (e.push(i[n++]), e.push(i[n++]), n++) : e.push(i[n++]);
     return new Uint8Array(e);
   }
-  const eh = 2, Xr = 3;
+  const th = 2, $r = 3;
   function Am(i) {
     const e = [];
     for (var t = 0, n = 0; n < i.length; ++n) {
       var s = i[n];
-      s <= Xr && t >= eh && (e.push(Xr), t = 0), e.push(s), s == 0 ? ++t : t = 0;
+      s <= $r && t >= th && (e.push($r), t = 0), e.push(s), s == 0 ? ++t : t = 0;
     }
     return new Uint8Array(e);
   }
-  function th(i) {
+  function nh(i) {
     var e, t, n, s, r;
     if (((e = i.value) === null || e === void 0 ? void 0 : e.case) !== "sipDtmf" && ((t = i.value) === null || t === void 0 ? void 0 : t.case) !== "metrics" && ((n = i.value) === null || n === void 0 ? void 0 : n.case) !== "speaker" && ((s = i.value) === null || s === void 0 ? void 0 : s.case) !== "transcription" && ((r = i.value) === null || r === void 0 ? void 0 : r.case) !== "encryptedPacket")
-      return new $a({
+      return new Za({
         value: i.value
       });
   }
-  class nh extends Ie.EventEmitter {
+  class ih extends Ie.EventEmitter {
     constructor() {
       let e = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : {};
       super(), this.latestManuallySetKeyIndex = 0, this.onKeyRatcheted = (t, n, s) => {
@@ -12048,7 +12111,7 @@ a=extmap-allow-mixed`) !== -1) {
           participantId: n,
           keyIndex: s
         });
-      }, this.keyInfoMap = /* @__PURE__ */ new Map(), this.options = Object.assign(Object.assign({}, Yu), e), this.on(ht.KeyRatcheted, this.onKeyRatcheted);
+      }, this.keyInfoMap = /* @__PURE__ */ new Map(), this.options = Object.assign(Object.assign({}, Qu), e), this.on(ft.KeyRatcheted, this.onKeyRatcheted);
     }
     /**
      * callback to invoke once a key has been set for a participant
@@ -12064,7 +12127,7 @@ a=extmap-allow-mixed`) !== -1) {
       };
       if (!this.options.sharedKey && !t)
         throw new Error("participant identity needs to be passed for encryption key if sharedKey option is false");
-      this.keyInfoMap.set("".concat(t ?? "shared", "-").concat(n ?? 0), s), n !== void 0 && (this.latestManuallySetKeyIndex = n), this.emit(ht.SetKey, s, n !== void 0);
+      this.keyInfoMap.set("".concat(t ?? "shared", "-").concat(n ?? 0), s), n !== void 0 && (this.latestManuallySetKeyIndex = n), this.emit(ft.SetKey, s, n !== void 0);
     }
     getKeys() {
       return Array.from(this.keyInfoMap.values());
@@ -12076,10 +12139,10 @@ a=extmap-allow-mixed`) !== -1) {
       return this.options;
     }
     ratchetKey(e, t) {
-      this.emit(ht.RatchetRequest, e, t);
+      this.emit(ft.RatchetRequest, e, t);
     }
   }
-  class xm extends nh {
+  class xm extends ih {
     constructor() {
       let e = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : {};
       const t = Object.assign(Object.assign({}, e), {
@@ -12101,23 +12164,23 @@ a=extmap-allow-mixed`) !== -1) {
      * @param key
      */
     setKey(e) {
-      return m(this, void 0, void 0, function* () {
-        const t = typeof e == "string" ? yield $u(e) : yield Zu(e);
+      return f(this, void 0, void 0, function* () {
+        const t = typeof e == "string" ? yield Zu(e) : yield eh(e);
         this.onSetEncryptionKey(t);
       });
     }
   }
-  var Ss;
+  var Cs;
   (function(i) {
     i[i.InvalidKey = 0] = "InvalidKey", i[i.MissingKey = 1] = "MissingKey", i[i.InternalError = 2] = "InternalError";
-  })(Ss || (Ss = {}));
+  })(Cs || (Cs = {}));
   class Nm extends We {
     constructor(e) {
-      let t = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : Ss.InternalError, n = arguments.length > 2 ? arguments[2] : void 0;
+      let t = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : Cs.InternalError, n = arguments.length > 2 ? arguments[2] : void 0;
       super(40, e), this.reason = t, this.participantIdentity = n;
     }
   }
-  class ih extends Ie.EventEmitter {
+  class sh extends Ie.EventEmitter {
     constructor(e, t) {
       super(), this.decryptDataRequests = /* @__PURE__ */ new Map(), this.encryptDataRequests = /* @__PURE__ */ new Map(), this.onWorkerMessage = (n) => {
         var s, r;
@@ -12159,7 +12222,7 @@ a=extmap-allow-mixed`) !== -1) {
             }
             break;
           case "ratchetKey":
-            this.keyProvider.emit(ht.KeyRatcheted, o.ratchetResult, o.participantIdentity, o.keyIndex);
+            this.keyProvider.emit(ft.KeyRatcheted, o.ratchetResult, o.participantIdentity, o.keyIndex);
             break;
           case "decryptDataResponse":
             const d = this.decryptDataRequests.get(o.uuid);
@@ -12186,15 +12249,15 @@ a=extmap-allow-mixed`) !== -1) {
      * @internal
      */
     setup(e) {
-      if (!Qu())
-        throw new mi("tried to setup end-to-end encryption on an unsupported browser");
+      if (!Xu())
+        throw new pi("tried to setup end-to-end encryption on an unsupported browser");
       if (U.info("setting up e2ee"), e !== this.room) {
         this.room = e, this.setupEventListeners(e, this.keyProvider);
         const t = {
           kind: "init",
           data: {
             keyProviderOptions: this.keyProvider.getOptions(),
-            loglevel: Gl.getLevel()
+            loglevel: zl.getLevel()
           }
         };
         this.worker && (U.info("initializing worker", {
@@ -12215,18 +12278,18 @@ a=extmap-allow-mixed`) !== -1) {
       !e || e.length === 0 ? U.warn("ignoring server sent trailer as it's empty") : this.postSifTrailer(e);
     }
     setupEngine(e) {
-      e.on(_.RTPVideoMapUpdate, (t) => {
+      e.on(P.RTPVideoMapUpdate, (t) => {
         this.postRTPMap(t);
       });
     }
     setupEventListeners(e, t) {
-      e.on(P.TrackPublished, (n, s) => this.setParticipantCryptorEnabled(n.trackInfo.encryption !== J.NONE, s.identity)), e.on(P.ConnectionStateChanged, (n) => {
+      e.on(_.TrackPublished, (n, s) => this.setParticipantCryptorEnabled(n.trackInfo.encryption !== J.NONE, s.identity)), e.on(_.ConnectionStateChanged, (n) => {
         n === W.Connected && e.remoteParticipants.forEach((s) => {
           s.trackPublications.forEach((r) => {
             this.setParticipantCryptorEnabled(r.trackInfo.encryption !== J.NONE, s.identity);
           });
         });
-      }).on(P.TrackUnsubscribed, (n, s, r) => {
+      }).on(_.TrackUnsubscribed, (n, s, r) => {
         var a;
         const o = {
           kind: "removeTransform",
@@ -12236,9 +12299,9 @@ a=extmap-allow-mixed`) !== -1) {
           }
         };
         (a = this.worker) === null || a === void 0 || a.postMessage(o);
-      }).on(P.TrackSubscribed, (n, s, r) => {
+      }).on(_.TrackSubscribed, (n, s, r) => {
         this.setupE2EEReceiver(n, r.identity, s.trackInfo);
-      }).on(P.SignalConnected, () => {
+      }).on(_.SignalConnected, () => {
         if (!this.room)
           throw new TypeError("expected room to be present on signal connect");
         const n = t.getLatestManuallySetKeyIndex();
@@ -12246,10 +12309,10 @@ a=extmap-allow-mixed`) !== -1) {
           var r;
           this.postKey(s, n === ((r = s.keyIndex) !== null && r !== void 0 ? r : 0));
         }), this.setParticipantCryptorEnabled(this.room.localParticipant.isE2EEEnabled, this.room.localParticipant.identity);
-      }), e.localParticipant.on(I.LocalSenderCreated, (n, s) => m(this, void 0, void 0, function* () {
+      }), e.localParticipant.on(I.LocalSenderCreated, (n, s) => f(this, void 0, void 0, function* () {
         this.setupE2EESender(s, n);
       })), e.localParticipant.on(I.LocalTrackPublished, (n) => {
-        if (!pt(n.track) || !vn())
+        if (!gt(n.track) || !vn())
           return;
         const s = {
           kind: "updateCodec",
@@ -12260,10 +12323,10 @@ a=extmap-allow-mixed`) !== -1) {
           }
         };
         this.worker.postMessage(s);
-      }), t.on(ht.SetKey, (n, s) => this.postKey(n, s ?? true)).on(ht.RatchetRequest, (n, s) => this.postRatchetRequest(n, s));
+      }), t.on(ft.SetKey, (n, s) => this.postKey(n, s ?? true)).on(ft.RatchetRequest, (n, s) => this.postRatchetRequest(n, s));
     }
     encryptData(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         if (!this.worker)
           throw Error("could not encrypt data, worker is missing");
         const t = crypto.randomUUID(), n = {
@@ -12273,7 +12336,7 @@ a=extmap-allow-mixed`) !== -1) {
             payload: e,
             participantIdentity: this.room.localParticipant.identity
           }
-        }, s = new Se();
+        }, s = new be();
         return s.onFinally = () => {
           this.encryptDataRequests.delete(t);
         }, this.encryptDataRequests.set(t, s), this.worker.postMessage(n), s.promise;
@@ -12291,7 +12354,7 @@ a=extmap-allow-mixed`) !== -1) {
           participantIdentity: n,
           keyIndex: s
         }
-      }, o = new Se();
+      }, o = new be();
       return o.onFinally = () => {
         this.decryptDataRequests.delete(r);
       }, this.decryptDataRequests.set(r, o), this.worker.postMessage(a), o.promise;
@@ -12388,11 +12451,11 @@ a=extmap-allow-mixed`) !== -1) {
      *
      */
     handleReceiver(e, t, n, s) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         if (this.worker) {
-          if (Ts() && // Chrome occasionally throws an `InvalidState` error when using script transforms directly after introducing this API in 141.
+          if (Ss() && // Chrome occasionally throws an `InvalidState` error when using script transforms directly after introducing this API in 141.
           // Disabling it for Chrome based browsers until the API has stabilized
-          !Wr()) {
+          !Hr()) {
             const r = {
               kind: "decode",
               participantIdentity: n,
@@ -12445,9 +12508,9 @@ a=extmap-allow-mixed`) !== -1) {
       if (!(en in e || !this.worker)) {
         if (!(!((s = this.room) === null || s === void 0) && s.localParticipant.identity) || this.room.localParticipant.identity === "")
           throw TypeError("local identity needs to be known in order to set up encrypted sender");
-        if (Ts() && // Chrome occasionally throws an `InvalidState` error when using script transforms directly after introducing this API in 141.
+        if (Ss() && // Chrome occasionally throws an `InvalidState` error when using script transforms directly after introducing this API in 141.
         // Disabling it for Chrome based browsers until the API has stabilized
-        !Wr()) {
+        !Hr()) {
           U.info("initialize script transform");
           const r = {
             kind: "encode",
@@ -12475,7 +12538,7 @@ a=extmap-allow-mixed`) !== -1) {
       }
     }
   }
-  const sh = 500, rh = 15e3;
+  const rh = 500, ah = 15e3;
   class Vt {
     // eslint-disable-next-line @typescript-eslint/no-empty-function
     constructor() {
@@ -12486,18 +12549,18 @@ a=extmap-allow-mixed`) !== -1) {
     }
     addFailedConnectionAttempt(e) {
       var t;
-      const n = new URL(e), s = Li(n);
+      const n = new URL(e), s = Ui(n);
       if (!s)
         return;
       let r = (t = this.failedConnectionAttempts.get(s)) !== null && t !== void 0 ? t : 0;
-      this.failedConnectionAttempts.set(s, r + 1), this.backOffPromises.set(s, he(Math.min(sh * Math.pow(2, r), rh)));
+      this.failedConnectionAttempts.set(s, r + 1), this.backOffPromises.set(s, he(Math.min(rh * Math.pow(2, r), ah)));
     }
     getBackOffPromise(e) {
-      const t = new URL(e), n = t && Li(t);
+      const t = new URL(e), n = t && Ui(t);
       return n && this.backOffPromises.get(n) || Promise.resolve();
     }
     resetFailedConnectionAttempts(e) {
-      const t = new URL(e), n = t && Li(t);
+      const t = new URL(e), n = t && Ui(t);
       n && (this.failedConnectionAttempts.set(n, 0), this.backOffPromises.set(n, Promise.resolve()));
     }
     resetAll() {
@@ -12505,7 +12568,7 @@ a=extmap-allow-mixed`) !== -1) {
     }
   }
   Vt._instance = null;
-  const Vi = "default";
+  const Wi = "default";
   class oe {
     constructor() {
       this._previousDevices = [];
@@ -12517,7 +12580,7 @@ a=extmap-allow-mixed`) !== -1) {
       return this._previousDevices;
     }
     getDevices(e) {
-      return m(this, arguments, void 0, function(t) {
+      return f(this, arguments, void 0, function(t) {
         var n = this;
         let s = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : true;
         return (function* () {
@@ -12553,15 +12616,15 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     normalizeDeviceId(e, t, n) {
-      return m(this, void 0, void 0, function* () {
-        if (t !== Vi)
+      return f(this, void 0, void 0, function* () {
+        if (t !== Wi)
           return t;
-        const s = yield this.getDevices(e), r = s.find((o) => o.deviceId === Vi);
+        const s = yield this.getDevices(e), r = s.find((o) => o.deviceId === Wi);
         if (!r) {
           U.warn("could not reliably determine default device");
           return;
         }
-        const a = s.find((o) => o.deviceId !== Vi && o.groupId === (n ?? r.groupId));
+        const a = s.find((o) => o.deviceId !== Wi && o.groupId === (n ?? r.groupId));
         if (!a) {
           U.warn("could not reliably determine default device");
           return;
@@ -12575,13 +12638,13 @@ a=extmap-allow-mixed`) !== -1) {
   }
   oe.mediaDeviceKinds = ["audioinput", "audiooutput", "videoinput"];
   oe.userMediaPromiseMap = /* @__PURE__ */ new Map();
-  const Xs = 65535, yc = 4294967295;
+  const $s = 65535, Tc = 4294967295;
   class Ve {
     static u16(e) {
-      return new Ve(e, Xs);
+      return new Ve(e, $s);
     }
     static u32(e) {
-      return new Ve(e, yc);
+      return new Ve(e, Tc);
     }
     constructor(e, t) {
       if (this.value = e, e < 0)
@@ -12633,7 +12696,7 @@ a=extmap-allow-mixed`) !== -1) {
     /** Generates a timestamp initialized to a non cryptographically secure random value, so that
      * different streams are more difficult to correlate in packet capture. */
     static rtpRandom() {
-      const e = Math.round(Math.random() * yc);
+      const e = Math.round(Math.random() * Tc);
       return Wt.fromRtpTicks(e);
     }
     constructor(e, t) {
@@ -12653,27 +12716,27 @@ a=extmap-allow-mixed`) !== -1) {
       return this.timestamp.isBefore(e.timestamp);
     }
   }
-  class kt {
+  class Tt {
     constructor(e, t, n) {
       this.epoch = t, this.base = n, this.previous = n.clone(), this.rateInHz = e;
     }
     static startingNow(e, t) {
-      return new kt(t, /* @__PURE__ */ new Date(), e);
+      return new Tt(t, /* @__PURE__ */ new Date(), e);
     }
     static startingAtTime(e, t, n) {
-      return new kt(n, e, t);
+      return new Tt(n, e, t);
     }
     static rtpStartingNow(e) {
-      return kt.startingNow(e, 9e4);
+      return Tt.startingNow(e, 9e4);
     }
     static rtpStartingAtTime(e, t) {
-      return kt.startingAtTime(e, t, 9e4);
+      return Tt.startingAtTime(e, t, 9e4);
     }
     now() {
       return this.at(/* @__PURE__ */ new Date());
     }
     at(e) {
-      let t = e.getTime() - this.epoch.getTime(), n = kt.durationInMsToTicks(t, this.rateInHz), s = this.base.clone();
+      let t = e.getTime() - this.epoch.getTime(), n = Tt.durationInMsToTicks(t, this.rateInHz), s = this.base.clone();
       return s.wrappingAdd(n), s.isBefore(this.previous) && (s = this.previous), this.previous = s.clone(), s.clone();
     }
     /** Convert a duration since the epoch into clock ticks. */
@@ -12682,7 +12745,7 @@ a=extmap-allow-mixed`) !== -1) {
       return Math.round(s);
     }
   }
-  function $s(i) {
+  function Zs(i) {
     if (i instanceof DataView)
       return i;
     if (i instanceof ArrayBuffer)
@@ -12709,22 +12772,22 @@ a=extmap-allow-mixed`) !== -1) {
       return new zt("0x".concat(e.toString(16), " is a reserved value."), Rt.Reserved);
     }
   }
-  const ah = {
+  const oh = {
     fromNumber(i) {
       if (i === 0)
         throw zt.reserved(i);
-      if (i > Xs)
+      if (i > $s)
         throw zt.tooLarge();
       return i;
     }
   };
-  class oh {
+  class ch {
     constructor() {
       this.value = 0;
     }
     /** Returns a unique track handle for the next publication, if one can be obtained. */
     get() {
-      return this.value += 1, this.value > Xs ? null : this.value;
+      return this.value += 1, this.value > $s ? null : this.value;
     }
   }
   const ei = {
@@ -12737,7 +12800,7 @@ a=extmap-allow-mixed`) !== -1) {
       };
     },
     toProtobuf(i) {
-      return new ri({
+      return new ai({
         sid: i.sid,
         pubHandle: i.pubHandle,
         name: i.name,
@@ -12749,12 +12812,12 @@ a=extmap-allow-mixed`) !== -1) {
   (function(i) {
     i[i.WAITING = 0] = "WAITING", i[i.RUNNING = 1] = "RUNNING", i[i.COMPLETED = 2] = "COMPLETED";
   })(cn || (cn = {}));
-  class ch {
+  class dh {
     constructor() {
       this.pendingTasks = /* @__PURE__ */ new Map(), this.taskMutex = new ce(), this.nextTaskIndex = 0;
     }
     run(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         const t = {
           id: this.nextTaskIndex++,
           enqueuedAt: Date.now(),
@@ -12770,8 +12833,8 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     flush() {
-      return m(this, void 0, void 0, function* () {
-        return this.run(() => m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
+        return this.run(() => f(this, void 0, void 0, function* () {
         }));
       });
     }
@@ -12779,7 +12842,7 @@ a=extmap-allow-mixed`) !== -1) {
       return Array.from(this.pendingTasks.values());
     }
   }
-  class dh {
+  class lh {
     get readyState() {
       return this.ws.readyState;
     }
@@ -12829,10 +12892,10 @@ a=extmap-allow-mixed`) !== -1) {
           }), r.removeEventListener("error", c);
         }, r.addEventListener("error", c);
       }), this.closed = new ue((o, d) => {
-        const c = () => m(this, void 0, void 0, function* () {
+        const c = () => f(this, void 0, void 0, function* () {
           const l = new ue((h) => {
-            r.readyState !== WebSocket.CLOSED && r.addEventListener("close", (f) => {
-              h(f);
+            r.readyState !== WebSocket.CLOSED && r.addEventListener("close", (m) => {
+              h(m);
             }, {
               once: true
             });
@@ -12852,9 +12915,9 @@ a=extmap-allow-mixed`) !== -1) {
       }), t.signal && (t.signal.onabort = () => r.close()), this.close = a;
     }
   }
-  const lh = ["syncState", "trickle", "offer", "answer", "simulate", "leave"];
-  function uh(i) {
-    const e = lh.indexOf(i.case) >= 0;
+  const uh = ["syncState", "trickle", "offer", "answer", "simulate", "leave"];
+  function hh(i) {
+    const e = uh.indexOf(i.case) >= 0;
     return U.trace("request allowed to bypass queue:", {
       canPass: e,
       req: i
@@ -12864,8 +12927,8 @@ a=extmap-allow-mixed`) !== -1) {
   (function(i) {
     i[i.CONNECTING = 0] = "CONNECTING", i[i.CONNECTED = 1] = "CONNECTED", i[i.RECONNECTING = 2] = "RECONNECTING", i[i.DISCONNECTING = 3] = "DISCONNECTING", i[i.DISCONNECTED = 4] = "DISCONNECTED";
   })(K || (K = {}));
-  const hh = 250;
-  class Zs {
+  const fh = 250;
+  class er {
     get currentState() {
       return this.state;
     }
@@ -12883,14 +12946,14 @@ a=extmap-allow-mixed`) !== -1) {
       var n;
       this.rtt = 0, this.state = K.DISCONNECTED, this.log = U, this._requestId = 0, this.useV0SignalPath = false, this.resetCallbacks = () => {
         this.onAnswer = void 0, this.onLeave = void 0, this.onLocalTrackPublished = void 0, this.onLocalTrackUnpublished = void 0, this.onNegotiateRequested = void 0, this.onOffer = void 0, this.onRemoteMuteChanged = void 0, this.onSubscribedQualityUpdate = void 0, this.onTokenRefresh = void 0, this.onTrickle = void 0, this.onClose = void 0, this.onMediaSectionsRequirement = void 0;
-      }, this.log = Ee((n = t.loggerName) !== null && n !== void 0 ? n : fe.Signal), this.loggerContextCb = t.loggerContextCb, this.useJSON = e, this.requestQueue = new ch(), this.queuedRequests = [], this.closingLock = new ce(), this.connectionLock = new ce(), this.state = K.DISCONNECTED;
+      }, this.log = Ee((n = t.loggerName) !== null && n !== void 0 ? n : fe.Signal), this.loggerContextCb = t.loggerContextCb, this.useJSON = e, this.requestQueue = new dh(), this.queuedRequests = [], this.closingLock = new ce(), this.connectionLock = new ce(), this.state = K.DISCONNECTED;
     }
     get logContext() {
       var e, t;
       return (t = (e = this.loggerContextCb) === null || e === void 0 ? void 0 : e.call(this)) !== null && t !== void 0 ? t : {};
     }
     join(e, t, n, s) {
-      return m(this, arguments, void 0, function(r, a, o, d) {
+      return f(this, arguments, void 0, function(r, a, o, d) {
         var c = this;
         let l = arguments.length > 4 && arguments[4] !== void 0 ? arguments[4] : false, u = arguments.length > 5 ? arguments[5] : void 0;
         return (function* () {
@@ -12899,7 +12962,7 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     reconnect(e, t, n, s) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         if (!this.options) {
           this.log.warn("attempted to reconnect without signal options being set, ignoring", this.logContext);
           return;
@@ -12912,69 +12975,69 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     connect(e, t, n, s) {
-      return m(this, arguments, void 0, function(r, a, o, d) {
+      return f(this, arguments, void 0, function(r, a, o, d) {
         var c = this;
         let l = arguments.length > 4 && arguments[4] !== void 0 ? arguments[4] : false, u = arguments.length > 5 ? arguments[5] : void 0;
         return (function* () {
           const h = yield c.connectionLock.lock();
           c.connectOptions = o, c.useV0SignalPath = l;
-          const f = xu(), v = l ? fh(a, f, o) : yield mh(a, f, o, u), g = Wu(r, v, l).toString(), T = Ku(g).toString();
-          return new Promise((k, w) => m(c, void 0, void 0, function* () {
+          const m = Nu(), v = l ? mh(a, m, o) : yield ph(a, m, o, u), g = Hu(r, v, l).toString(), T = Gu(g).toString();
+          return new Promise((k, S) => f(c, void 0, void 0, function* () {
             var O, b;
             try {
               let y = !1;
-              const S = (A) => m(this, void 0, void 0, function* () {
+              const C = (A) => f(this, void 0, void 0, function* () {
                 if (y)
                   return;
                 y = !0;
-                const F = A instanceof Event ? A.currentTarget : A, te = Gu(F, "Abort handler called");
-                this.streamWriter && !this.isDisconnected ? this.sendLeave().then(() => this.close(te)).catch((de) => {
+                const F = A instanceof Event ? A.currentTarget : A, Q = Ju(F, "Abort handler called");
+                this.streamWriter && !this.isDisconnected ? this.sendLeave().then(() => this.close(Q)).catch((de) => {
                   this.log.error(de), this.close();
-                }) : this.close(), M(), w(L.cancelled(te));
+                }) : this.close(), M(), S(L.cancelled(Q));
               });
-              d == null || d.addEventListener("abort", S);
+              d == null || d.addEventListener("abort", C);
               const M = () => {
-                clearTimeout(D), d == null || d.removeEventListener("abort", S);
+                clearTimeout(D), d == null || d.removeEventListener("abort", C);
               }, D = setTimeout(() => {
-                S(L.timeout("room connection has timed out (signal)"));
+                C(L.timeout("room connection has timed out (signal)"));
               }, o.websocketTimeout), x = (A, F) => {
                 this.handleSignalConnected(A, D, F);
               }, N = new URL(g);
               N.searchParams.has("access_token") && N.searchParams.set("access_token", "<redacted>"), this.log.debug("connecting to ".concat(N), Object.assign({
                 reconnect: o.reconnect,
                 reconnectReason: o.reconnectReason
-              }, this.logContext)), this.ws && (yield this.close(!1)), this.ws = new dh(g);
+              }, this.logContext)), this.ws && (yield this.close(!1)), this.ws = new lh(g);
               try {
                 this.ws.closed.then((me) => {
                   var Xe;
-                  this.isEstablishingConnection && w(L.internal("Websocket got closed during a (re)connection attempt: ".concat(me.reason))), me.closeCode !== 1e3 && (this.log.warn("websocket closed", Object.assign(Object.assign({}, this.logContext), {
+                  this.isEstablishingConnection && S(L.internal("Websocket got closed during a (re)connection attempt: ".concat(me.reason))), me.closeCode !== 1e3 && (this.log.warn("websocket closed", Object.assign(Object.assign({}, this.logContext), {
                     reason: me.reason,
                     code: me.closeCode,
                     wasClean: me.closeCode === 1e3,
                     state: this.state
                   })), this.state === K.CONNECTED && this.handleOnClose((Xe = me.reason) !== null && Xe !== void 0 ? Xe : "Unexpected WS error"));
                 }).catch((me) => {
-                  this.isEstablishingConnection && w(L.internal("Websocket error during a (re)connection attempt: ".concat(me)));
+                  this.isEstablishingConnection && S(L.internal("Websocket error during a (re)connection attempt: ".concat(me)));
                 });
-                const A = yield this.ws.opened.catch((me) => m(this, void 0, void 0, function* () {
+                const A = yield this.ws.opened.catch((me) => f(this, void 0, void 0, function* () {
                   if (this.state !== K.CONNECTED) {
                     this.state = K.DISCONNECTED, clearTimeout(D);
                     const Xe = yield this.handleConnectionError(me, T);
-                    w(Xe);
+                    S(Xe);
                     return;
                   }
-                  this.handleWSError(me), w(me);
+                  this.handleWSError(me), S(me);
                 }));
                 if (clearTimeout(D), !A)
                   return;
                 const F = A.readable.getReader();
                 this.streamWriter = A.writable.getWriter();
-                const te = yield F.read();
-                if (F.releaseLock(), !te.value)
+                const Q = yield F.read();
+                if (F.releaseLock(), !Q.value)
                   throw L.internal("no message received as first message");
-                const de = zr(te.value), He = this.validateFirstMessage(de, (O = o.reconnect) !== null && O !== void 0 ? O : !1);
+                const de = Yr(Q.value), He = this.validateFirstMessage(de, (O = o.reconnect) !== null && O !== void 0 ? O : !1);
                 if (!He.isValid) {
-                  w(He.error);
+                  S(He.error);
                   return;
                 }
                 ((b = de.message) === null || b === void 0 ? void 0 : b.case) === "join" && (this.pingTimeoutDuration = de.message.value.pingTimeout, this.pingIntervalDuration = de.message.value.pingInterval, this.pingTimeoutDuration && this.pingTimeoutDuration > 0 && this.log.debug("ping config", Object.assign(Object.assign({}, this.logContext), {
@@ -12984,7 +13047,7 @@ a=extmap-allow-mixed`) !== -1) {
                 const Pn = He.shouldProcessFirstMessage ? de : void 0;
                 x(A, Pn), k(He.response);
               } catch (A) {
-                w(A);
+                S(A);
               } finally {
                 M();
               }
@@ -12996,7 +13059,7 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     startReadingLoop(e, t) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         for (t && this.handleSignalResponse(t); ; ) {
           this.signalLatency && (yield he(this.signalLatency));
           const {
@@ -13005,13 +13068,13 @@ a=extmap-allow-mixed`) !== -1) {
           } = yield e.read();
           if (n)
             break;
-          const r = zr(s);
+          const r = Yr(s);
           this.handleSignalResponse(r);
         }
       });
     }
     close() {
-      return m(this, arguments, void 0, function() {
+      return f(this, arguments, void 0, function() {
         var e = this;
         let t = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : true, n = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : "Close method called on signal client";
         return (function* () {
@@ -13027,7 +13090,7 @@ a=extmap-allow-mixed`) !== -1) {
                 reason: n
               });
               const r = e.ws.closed;
-              e.ws = void 0, e.streamWriter = void 0, yield Promise.race([r, he(hh)]);
+              e.ws = void 0, e.streamWriter = void 0, yield Promise.race([r, he(fh)]);
             }
           } catch (r) {
             e.log.debug("websocket error while closing", Object.assign(Object.assign({}, e.logContext), {
@@ -13045,7 +13108,7 @@ a=extmap-allow-mixed`) !== -1) {
         offerSdp: e.sdp
       })), this.sendRequest({
         case: "offer",
-        value: Tt(e, t)
+        value: St(e, t)
       });
     }
     // answer a server-initiated offer
@@ -13054,7 +13117,7 @@ a=extmap-allow-mixed`) !== -1) {
         answerSdp: e.sdp
       })), this.sendRequest({
         case: "answer",
-        value: Tt(e, t)
+        value: St(e, t)
       });
     }
     sendIceCandidate(e, t) {
@@ -13062,7 +13125,7 @@ a=extmap-allow-mixed`) !== -1) {
         candidate: e
       })), this.sendRequest({
         case: "trickle",
-        value: new ai({
+        value: new oi({
           candidateInit: JSON.stringify(e),
           target: t
         })
@@ -13071,7 +13134,7 @@ a=extmap-allow-mixed`) !== -1) {
     sendMuteTrack(e, t) {
       return this.sendRequest({
         case: "mute",
-        value: new oi({
+        value: new ci({
           sid: e,
           muted: t
         })
@@ -13084,14 +13147,14 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     sendUpdateLocalMetadata(e, t) {
-      return m(this, arguments, void 0, function(n, s) {
+      return f(this, arguments, void 0, function(n, s) {
         var r = this;
         let a = arguments.length > 2 && arguments[2] !== void 0 ? arguments[2] : {};
         return (function* () {
           const o = r.getNextRequestId();
           return yield r.sendRequest({
             case: "updateMetadata",
-            value: new Vs({
+            value: new Ws({
               requestId: o,
               metadata: n,
               name: s,
@@ -13122,7 +13185,7 @@ a=extmap-allow-mixed`) !== -1) {
     sendUpdateVideoLayers(e, t) {
       return this.sendRequest({
         case: "updateLayers",
-        value: new go({
+        value: new vo({
           trackSid: e,
           layers: t
         })
@@ -13131,7 +13194,7 @@ a=extmap-allow-mixed`) !== -1) {
     sendUpdateSubscriptionPermissions(e, t) {
       return this.sendRequest({
         case: "subscriptionPermission",
-        value: new yo({
+        value: new ko({
           allParticipants: e,
           trackPermissions: t
         })
@@ -13149,7 +13212,7 @@ a=extmap-allow-mixed`) !== -1) {
         value: Y.parse(Date.now())
       }), this.sendRequest({
         case: "pingReq",
-        value: new So({
+        value: new Co({
           timestamp: Y.parse(Date.now()),
           rtt: Y.parse(this.rtt)
         })
@@ -13158,7 +13221,7 @@ a=extmap-allow-mixed`) !== -1) {
     sendUpdateLocalAudioTrack(e, t) {
       return this.sendRequest({
         case: "updateAudioTrack",
-        value: new qs({
+        value: new Vs({
           trackSid: e,
           features: t
         })
@@ -13167,7 +13230,7 @@ a=extmap-allow-mixed`) !== -1) {
     sendLeave() {
       return this.sendRequest({
         case: "leave",
-        value: new di({
+        value: new li({
           reason: qe.CLIENT_INITIATED,
           // server doesn't process this field, keeping it here to indicate the intent of a full disconnect
           action: Bt.DISCONNECT
@@ -13177,7 +13240,7 @@ a=extmap-allow-mixed`) !== -1) {
     sendPublishDataTrackRequest(e, t, n) {
       return this.sendRequest({
         case: "publishDataTrackRequest",
-        value: new Us({
+        value: new Fs({
           pubHandle: e,
           name: t,
           encryption: n ? J.GCM : J.NONE
@@ -13187,7 +13250,7 @@ a=extmap-allow-mixed`) !== -1) {
     sendUnPublishDataTrackRequest(e) {
       return this.sendRequest({
         case: "unpublishDataTrackRequest",
-        value: new Bs({
+        value: new js({
           pubHandle: e
         })
       });
@@ -13195,9 +13258,9 @@ a=extmap-allow-mixed`) !== -1) {
     sendUpdateDataSubscription(e, t) {
       return this.sendRequest({
         case: "updateDataSubscription",
-        value: new ho({
+        value: new fo({
           // FIXME: consider refactoring to allow caller to pass an array of events through
-          updates: [new fo({
+          updates: [new mo({
             trackSid: e,
             subscribe: t
           })]
@@ -13205,12 +13268,12 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     sendRequest(e) {
-      return m(this, arguments, void 0, function(t) {
+      return f(this, arguments, void 0, function(t) {
         var n = this;
         let s = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : false;
         return (function* () {
-          if (!s && !uh(t) && n.state === K.RECONNECTING) {
-            n.queuedRequests.push(() => m(n, void 0, void 0, function* () {
+          if (!s && !hh(t) && n.state === K.RECONNECTING) {
+            n.queuedRequests.push(() => f(n, void 0, void 0, function* () {
               yield this.sendRequest(t, true);
             }));
             return;
@@ -13223,7 +13286,7 @@ a=extmap-allow-mixed`) !== -1) {
             n.log.error("cannot send signal request before connected, type: ".concat(t == null ? void 0 : t.case), n.logContext);
             return;
           }
-          const a = new il({
+          const a = new rl({
             message: t
           });
           try {
@@ -13245,10 +13308,10 @@ a=extmap-allow-mixed`) !== -1) {
       }
       let r = false;
       if (s.case === "answer") {
-        const a = $r(s.value);
+        const a = Zr(s.value);
         this.onAnswer && this.onAnswer(a, s.value.id, s.value.midToTrackId);
       } else if (s.case === "offer") {
-        const a = $r(s.value);
+        const a = Zr(s.value);
         this.onOffer && this.onOffer(a, s.value.id, s.value.midToTrackId);
       } else if (s.case === "trickle") {
         const a = JSON.parse(s.value.candidateInit);
@@ -13265,7 +13328,7 @@ a=extmap-allow-mixed`) !== -1) {
       }
     }
     handleOnClose(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         if (this.state === K.DISCONNECTED) return;
         const t = this.onClose;
         yield this.close(void 0, e), this.log.debug("websocket connection closed: ".concat(e), Object.assign(Object.assign({}, this.logContext), {
@@ -13357,16 +13420,17 @@ a=extmap-allow-mixed`) !== -1) {
      * @internal
      */
     handleConnectionError(e, t) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         try {
           const n = yield fetch(t);
           switch (n.status) {
             case 404:
-              return L.serviceNotFound("v1 RTC path not found. Consider upgrading your LiveKit server version", "v0-rtc");
+              const s = yield n.text();
+              return s.includes("requested room does not exist") ? L.notAllowed(s, n.status) : L.serviceNotFound("v1 RTC path not found. Consider upgrading your LiveKit server version", "v0-rtc");
             case 401:
             case 403:
-              const s = yield n.text();
-              return L.notAllowed(s, n.status);
+              const r = yield n.text();
+              return L.notAllowed(r, n.status);
             default:
               break;
           }
@@ -13380,7 +13444,7 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
   }
-  function $r(i) {
+  function Zr(i) {
     const e = {
       type: "offer",
       sdp: i.sdp
@@ -13395,25 +13459,25 @@ a=extmap-allow-mixed`) !== -1) {
     }
     return e;
   }
-  function Tt(i, e) {
-    return new mt({
+  function St(i, e) {
+    return new pt({
       sdp: i.sdp,
       type: i.type,
       id: e
     });
   }
-  function fh(i, e, t) {
+  function mh(i, e, t) {
     var n;
     const s = new URLSearchParams();
     return s.set("access_token", i), t.reconnect && (s.set("reconnect", "1"), t.sid && s.set("sid", t.sid)), s.set("auto_subscribe", t.autoSubscribe ? "1" : "0"), s.set("sdk", Ye() ? "reactnative" : "js"), s.set("version", e.version), s.set("protocol", e.protocol.toString()), e.deviceModel && s.set("device_model", e.deviceModel), e.os && s.set("os", e.os), e.osVersion && s.set("os_version", e.osVersion), e.browser && s.set("browser", e.browser), e.browserVersion && s.set("browser_version", e.browserVersion), t.adaptiveStream && s.set("adaptive_stream", "1"), t.reconnectReason && s.set("reconnect_reason", t.reconnectReason.toString()), !((n = navigator.connection) === null || n === void 0) && n.type && s.set("network", navigator.connection.type), s;
   }
-  function mh(i, e, t, n) {
-    return m(this, void 0, void 0, function* () {
+  function ph(i, e, t, n) {
+    return f(this, void 0, void 0, function* () {
       const s = new URLSearchParams();
       s.set("access_token", i);
-      const r = new Rl({
+      const r = new Ol({
         clientInfo: e,
-        connectionSettings: new Co({
+        connectionSettings: new Eo({
           autoSubscribe: !!t.autoSubscribe,
           adaptiveStream: !!t.adaptiveStream
         }),
@@ -13424,9 +13488,9 @@ a=extmap-allow-mixed`) !== -1) {
       t.reconnectReason && (r.reconnectReason = t.reconnectReason);
       const a = r.toBinary();
       let o, d;
-      if (ks()) {
-        const h = new CompressionStream("gzip"), f = h.writable.getWriter();
-        f.write(new Uint8Array(a)), f.close();
+      if (Ts()) {
+        const h = new CompressionStream("gzip"), m = h.writable.getWriter();
+        m.write(new Uint8Array(a)), m.close();
         const v = [], g = h.readable.getReader();
         for (; ; ) {
           const {
@@ -13437,23 +13501,23 @@ a=extmap-allow-mixed`) !== -1) {
           v.push(b);
         }
         const T = v.reduce((O, b) => O + b.length, 0), k = new Uint8Array(T);
-        let w = 0;
+        let S = 0;
         for (const O of v)
-          k.set(O, w), w += O.length;
-        o = k, d = is.GZIP;
+          k.set(O, S), S += O.length;
+        o = k, d = ss.GZIP;
       } else
-        o = a, d = is.NONE;
-      const l = new Il({
+        o = a, d = ss.NONE;
+      const l = new Ml({
         joinRequest: o,
         compression: d
       }).toBinary(), u = (h) => {
-        const f = Array.from(h, (v) => String.fromCodePoint(v)).join("");
-        return btoa(f);
+        const m = Array.from(h, (v) => String.fromCodePoint(v)).join("");
+        return btoa(m);
       };
       return s.set("join_request", u(l).replace(/\+/g, "-").replace(/\//g, "_")), s;
     });
   }
-  class Zr {
+  class ea {
     constructor() {
       this.buffer = [], this._totalSize = 0;
     }
@@ -13483,7 +13547,7 @@ a=extmap-allow-mixed`) !== -1) {
       return this.buffer.length;
     }
   }
-  class ph {
+  class gh {
     /**
      * @param ttl ttl of the key (ms)
      */
@@ -13547,11 +13611,11 @@ a=extmap-allow-mixed`) !== -1) {
       return e;
     }
   }
-  var Me = {}, Wi = {}, Hi = { exports: {} }, ea;
-  function er() {
-    if (ea) return Hi.exports;
-    ea = 1;
-    var i = Hi.exports = {
+  var Me = {}, Hi = {}, Ki = { exports: {} }, ta;
+  function tr() {
+    if (ta) return Ki.exports;
+    ta = 1;
+    var i = Ki.exports = {
       v: [{
         name: "version",
         reg: /^(\d*)$/
@@ -14004,11 +14068,11 @@ a=extmap-allow-mixed`) !== -1) {
       t.forEach(function(n) {
         n.reg || (n.reg = /(.*)/), n.format || (n.format = "%s");
       });
-    }), Hi.exports;
+    }), Ki.exports;
   }
-  var ta;
-  function gh() {
-    return ta || (ta = 1, (function(i) {
+  var na;
+  function vh() {
+    return na || (na = 1, (function(i) {
       var e = function(o) {
         return String(Number(o)) === o ? Number(o) : o;
       }, t = function(o, d, c, l) {
@@ -14025,19 +14089,19 @@ a=extmap-allow-mixed`) !== -1) {
           l ? d[o.name] : d
         );
         t(c.match(o.reg), u, o.names, o.name), o.push && d[o.push].push(u);
-      }, s = er(), r = RegExp.prototype.test.bind(/^([a-z])=(.*)/);
+      }, s = tr(), r = RegExp.prototype.test.bind(/^([a-z])=(.*)/);
       i.parse = function(o) {
         var d = {}, c = [], l = d;
         return o.split(/(\r\n|\r|\n)/).filter(r).forEach(function(u) {
-          var h = u[0], f = u.slice(2);
+          var h = u[0], m = u.slice(2);
           h === "m" && (c.push({
             rtp: [],
             fmtp: []
           }), l = c[c.length - 1]);
           for (var v = 0; v < (s[h] || []).length; v += 1) {
             var g = s[h][v];
-            if (g.reg.test(f))
-              return n(g, l, f);
+            if (g.reg.test(m))
+              return n(g, l, m);
           }
         }), d.media = c, d;
       };
@@ -14072,13 +14136,13 @@ a=extmap-allow-mixed`) !== -1) {
           });
         });
       };
-    })(Wi)), Wi;
+    })(Hi)), Hi;
   }
-  var Ki, na;
-  function vh() {
-    if (na) return Ki;
-    na = 1;
-    var i = er(), e = /%[sdv%]/g, t = function(a) {
+  var Gi, ia;
+  function bh() {
+    if (ia) return Gi;
+    ia = 1;
+    var i = tr(), e = /%[sdv%]/g, t = function(a) {
       var o = 1, d = arguments, c = d.length;
       return a.replace(e, function(l) {
         if (o >= c)
@@ -14106,39 +14170,39 @@ a=extmap-allow-mixed`) !== -1) {
         l.push(d[o.name]);
       return t.apply(null, l);
     }, s = ["v", "o", "s", "i", "u", "e", "p", "c", "b", "t", "r", "z", "a"], r = ["i", "c", "b", "a"];
-    return Ki = function(a, o) {
+    return Gi = function(a, o) {
       o = o || {}, a.version == null && (a.version = 0), a.name == null && (a.name = " "), a.media.forEach(function(u) {
         u.payloads == null && (u.payloads = "");
       });
       var d = o.outerOrder || s, c = o.innerOrder || r, l = [];
       return d.forEach(function(u) {
         i[u].forEach(function(h) {
-          h.name in a && a[h.name] != null ? l.push(n(u, h, a)) : h.push in a && a[h.push] != null && a[h.push].forEach(function(f) {
-            l.push(n(u, h, f));
+          h.name in a && a[h.name] != null ? l.push(n(u, h, a)) : h.push in a && a[h.push] != null && a[h.push].forEach(function(m) {
+            l.push(n(u, h, m));
           });
         });
       }), a.media.forEach(function(u) {
         l.push(n("m", i.m[0], u)), c.forEach(function(h) {
-          i[h].forEach(function(f) {
-            f.name in u && u[f.name] != null ? l.push(n(h, f, u)) : f.push in u && u[f.push] != null && u[f.push].forEach(function(v) {
-              l.push(n(h, f, v));
+          i[h].forEach(function(m) {
+            m.name in u && u[m.name] != null ? l.push(n(h, m, u)) : m.push in u && u[m.push] != null && u[m.push].forEach(function(v) {
+              l.push(n(h, m, v));
             });
           });
         });
       }), l.join(`\r
 `) + `\r
 `;
-    }, Ki;
+    }, Gi;
   }
-  var ia;
-  function bh() {
-    if (ia) return Me;
-    ia = 1;
-    var i = gh(), e = vh(), t = er();
+  var sa;
+  function yh() {
+    if (sa) return Me;
+    sa = 1;
+    var i = vh(), e = bh(), t = tr();
     return Me.grammar = t, Me.write = e, Me.parse = i.parse, Me.parseParams = i.parseParams, Me.parseFmtpConfig = i.parseFmtpConfig, Me.parsePayloads = i.parsePayloads, Me.parseRemoteCandidates = i.parseRemoteCandidates, Me.parseImageAttributes = i.parseImageAttributes, Me.parseSimulcastStreamList = i.parseSimulcastStreamList, Me;
   }
-  var Pe = bh();
-  function tr(i) {
+  var Pe = yh();
+  function nr(i) {
     let e = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : 50, t = arguments.length > 2 && arguments[2] !== void 0 ? arguments[2] : {};
     var n, s;
     let r;
@@ -14146,24 +14210,24 @@ a=extmap-allow-mixed`) !== -1) {
     let c = Date.now(), l = [];
     function u() {
       if (d !== void 0) {
-        const f = Date.now() - c;
-        if (f + e >= d)
-          return d - f;
+        const m = Date.now() - c;
+        if (m + e >= d)
+          return d - m;
       }
       return e;
     }
     const h = function() {
-      for (var f = arguments.length, v = new Array(f), g = 0; g < f; g++)
+      for (var m = arguments.length, v = new Array(m), g = 0; g < m; g++)
         v[g] = arguments[g];
       const T = this;
-      return new Promise((k, w) => {
+      return new Promise((k, S) => {
         const O = function() {
           if (r = void 0, c = Date.now(), !a) {
             const y = i.apply(T, v);
-            o && o(y), l.forEach((S) => {
+            o && o(y), l.forEach((C) => {
               let {
                 resolve: M
-              } = S;
+              } = C;
               return M(y);
             }), l = [];
           }
@@ -14174,32 +14238,32 @@ a=extmap-allow-mixed`) !== -1) {
         }
         l.push({
           resolve: k,
-          reject: w
+          reject: S
         });
       });
     };
-    return h.cancel = function(f) {
+    return h.cancel = function(m) {
       r !== void 0 && se.clearTimeout(r), l.forEach((v) => {
         let {
           reject: g
         } = v;
-        return g(f);
+        return g(m);
       }), l = [];
     }, h;
   }
-  const yh = 0.7, kh = 20, It = {
+  const kh = 0.7, Th = 20, It = {
     NegotiationStarted: "negotiationStarted",
     NegotiationComplete: "negotiationComplete",
     RTPVideoPayloadTypes: "rtpVideoPayloadTypes"
   };
-  class sa extends Ie.EventEmitter {
+  class ra extends Ie.EventEmitter {
     get pc() {
       return this._pc || (this._pc = this.createPC()), this._pc;
     }
     constructor(e) {
       let t = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : {};
       var n;
-      super(), this.log = U, this.ddExtID = 0, this.latestOfferId = 0, this.pendingCandidates = [], this.restartingIce = false, this.renegotiate = false, this.trackBitrates = [], this.remoteStereoMids = [], this.remoteNackMids = [], this.negotiate = tr((s) => m(this, void 0, void 0, function* () {
+      super(), this.log = U, this.ddExtID = 0, this.latestOfferId = 0, this.pendingCandidates = [], this.restartingIce = false, this.renegotiate = false, this.trackBitrates = [], this.remoteStereoMids = [], this.remoteNackMids = [], this.negotiate = nr((s) => f(this, void 0, void 0, function* () {
         this.emit(It.NegotiationStarted);
         try {
           yield this.createAndSendOffer();
@@ -14209,7 +14273,7 @@ a=extmap-allow-mixed`) !== -1) {
           else
             throw r;
         }
-      }), kh), this.close = () => {
+      }), Th), this.close = () => {
         this._pc && (this.pendingInitialOffer = void 0, this._pc.close(), this._pc.onconnectionstatechange = null, this._pc.oniceconnectionstatechange = null, this._pc.onicegatheringstatechange = null, this._pc.ondatachannel = null, this._pc.onnegotiationneeded = null, this._pc.onsignalingstatechange = null, this._pc.onicecandidate = null, this._pc.ondatachannel = null, this._pc.ontrack = null, this._pc.onconnectionstatechange = null, this._pc.oniceconnectionstatechange = null, this._pc = null);
       }, this.log = Ee((n = t.loggerName) !== null && n !== void 0 ? n : fe.PCTransport), this.loggerOptions = t, this.config = e, this._pc = this.createPC(), this.offerLock = new ce();
     }
@@ -14246,14 +14310,14 @@ a=extmap-allow-mixed`) !== -1) {
       return this._pc !== null && (this.pc.iceConnectionState === "connected" || this.pc.iceConnectionState === "completed");
     }
     addIceCandidate(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         if (this.pc.remoteDescription && !this.restartingIce)
           return this.pc.addIceCandidate(e);
         this.pendingCandidates.push(e);
       });
     }
     setRemoteDescription(e, t) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var n, s;
         if (e.type === "answer" && this.latestOfferId > 0 && t > 0 && t !== this.latestOfferId)
           return this.log.warn("ignoring answer for old offer", Object.assign(Object.assign({}, this.logContext), {
@@ -14265,7 +14329,7 @@ a=extmap-allow-mixed`) !== -1) {
           let {
             stereoMids: a,
             nackMids: o
-          } = Th(e);
+          } = Sh(e);
           this.remoteStereoMids = a, this.remoteNackMids = o;
         } else if (e.type === "answer") {
           if (this.pendingInitialOffer && this._pc) {
@@ -14278,7 +14342,7 @@ a=extmap-allow-mixed`) !== -1) {
           }
           const a = Pe.parse((s = e.sdp) !== null && s !== void 0 ? s : "");
           a.media.forEach((o) => {
-            const d = nr(o.mid);
+            const d = ir(o.mid);
             o.type === "audio" && this.trackBitrates.some((c) => {
               if (!c.transceiver || d != c.transceiver.mid)
                 return false;
@@ -14288,7 +14352,7 @@ a=extmap-allow-mixed`) !== -1) {
               let u = false;
               for (const h of o.fmtp)
                 if (h.payload === l) {
-                  h.config = h.config.split(";").filter((f) => !f.includes("maxaveragebitrate")).join(";"), c.maxbr > 0 && (h.config += ";maxaveragebitrate=".concat(c.maxbr * 1e3)), u = true;
+                  h.config = h.config.split(";").filter((m) => !m.includes("maxaveragebitrate")).join(";"), c.maxbr > 0 && (h.config += ";maxaveragebitrate=".concat(c.maxbr * 1e3)), u = true;
                   break;
                 }
               return u || c.maxbr > 0 && o.fmtp.push({
@@ -14306,7 +14370,7 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     createInitialOffer() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var e;
         const t = yield this.offerLock.lock();
         try {
@@ -14334,7 +14398,7 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     createAndSendOffer(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var t;
         const n = yield this.offerLock.lock();
         try {
@@ -14361,13 +14425,13 @@ a=extmap-allow-mixed`) !== -1) {
           }, this.logContext));
           const a = Pe.parse((t = r.sdp) !== null && t !== void 0 ? t : "");
           if (a.media.forEach((o) => {
-            In(o), o.type === "audio" ? ra(o, ["all"], []) : o.type === "video" && this.trackBitrates.some((d) => {
+            In(o), o.type === "audio" ? aa(o, ["all"], []) : o.type === "video" && this.trackBitrates.some((d) => {
               if (!o.msid || !d.cid || !o.msid.includes(d.cid))
                 return !1;
               let c = 0;
               if (o.rtp.some((u) => u.codec.toUpperCase() === d.codec.toUpperCase() ? (c = u.payload, !0) : !1), c === 0 || (Fe(d.codec) && !Dt() && this.ensureVideoDDExtensionForSVC(o, a), !Fe(d.codec)))
                 return !0;
-              const l = Math.round(d.maxbr * yh);
+              const l = Math.round(d.maxbr * kh);
               for (const u of o.fmtp)
                 if (u.payload === c) {
                   u.config.includes("x-google-start-bitrate") || (u.config += ";x-google-start-bitrate=".concat(l));
@@ -14389,11 +14453,11 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     createAndSetAnswer() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var e;
         const t = yield this.pc.createAnswer(), n = Pe.parse((e = t.sdp) !== null && e !== void 0 ? e : "");
         return n.media.forEach((s) => {
-          In(s), s.type === "audio" && ra(s, this.remoteStereoMids, this.remoteNackMids);
+          In(s), s.type === "audio" && aa(s, this.remoteStereoMids, this.remoteNackMids);
         }), yield this.setMungedSDP(t, Pe.write(n)), t;
       });
     }
@@ -14408,7 +14472,7 @@ a=extmap-allow-mixed`) !== -1) {
     }
     addTrack(e) {
       if (!this._pc)
-        throw new Q("PC closed, cannot add track");
+        throw new X("PC closed, cannot add track");
       return this._pc.addTrack(e);
     }
     setTrackCodecBitrate(e) {
@@ -14417,7 +14481,7 @@ a=extmap-allow-mixed`) !== -1) {
     setConfiguration(e) {
       var t;
       if (!this._pc)
-        throw new Q("PC closed, cannot configure");
+        throw new X("PC closed, cannot configure");
       return (t = this._pc) === null || t === void 0 ? void 0 : t.setConfiguration(e);
     }
     canRemoveTrack() {
@@ -14460,7 +14524,7 @@ a=extmap-allow-mixed`) !== -1) {
       return this.pc.getStats();
     }
     getConnectedAddress() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var e;
         if (!this._pc)
           return;
@@ -14486,10 +14550,10 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     setMungedSDP(e, t, n) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var s, r;
+        const a = e.sdp;
         if (t) {
-          const a = e.sdp;
           e.sdp = t;
           try {
             this.log.debug("setting munged ".concat(n ? "remote" : "local", " description"), this.logContext), n ? yield this.pc.setRemoteDescription(e) : yield this.pc.setLocalDescription(e);
@@ -14497,59 +14561,60 @@ a=extmap-allow-mixed`) !== -1) {
           } catch (o) {
             this.log.warn("not able to set ".concat(e.type, ", falling back to unmodified sdp"), Object.assign(Object.assign({}, this.logContext), {
               error: o,
-              sdp: t
+              mungedSdp: t,
+              originalSdp: a
             })), e.sdp = a;
           }
         }
         try {
           n ? yield (s = this._pc) === null || s === void 0 ? void 0 : s.setRemoteDescription(e) : yield (r = this._pc) === null || r === void 0 ? void 0 : r.setLocalDescription(e);
-        } catch (a) {
-          let o = "unknown error";
-          a instanceof Error ? o = a.message : typeof a == "string" && (o = a);
-          const d = {
-            error: o,
+        } catch (o) {
+          let d = "unknown error";
+          o instanceof Error ? d = o.message : typeof o == "string" && (d = o);
+          const c = {
+            error: d,
             sdp: e.sdp
           };
-          throw !n && this.pc.remoteDescription && (d.remoteSdp = this.pc.remoteDescription), this.log.error("unable to set ".concat(e.type), Object.assign(Object.assign({}, this.logContext), {
-            fields: d
-          })), new wt(o);
+          throw t && t !== a && (c.mungedSdp = t), !n && this.pc.remoteDescription && (c.remoteSdp = this.pc.remoteDescription), this.log.error("unable to set ".concat(e.type), Object.assign(Object.assign({}, this.logContext), {
+            fields: c
+          })), new ht(d);
         }
       });
     }
     ensureVideoDDExtensionForSVC(e, t) {
       var n, s;
-      if (!((n = e.ext) === null || n === void 0 ? void 0 : n.some((a) => a.uri === Vr))) {
+      if (!((n = e.ext) === null || n === void 0 ? void 0 : n.some((a) => a.uri === Wr))) {
         if (this.ddExtID === 0) {
           let a = 0;
           t.media.forEach((o) => {
             var d;
-            o.type === "video" && ((d = o.ext) === null || d === void 0 || d.forEach((c) => {
+            (d = o.ext) === null || d === void 0 || d.forEach((c) => {
               c.value > a && (a = c.value);
-            }));
+            });
           }), this.ddExtID = a + 1;
         }
         (s = e.ext) === null || s === void 0 || s.push({
           value: this.ddExtID,
-          uri: Vr
+          uri: Wr
         });
       }
     }
   }
-  function ra(i, e, t) {
-    const n = nr(i.mid);
+  function aa(i, e, t) {
+    const n = ir(i.mid);
     let s = 0;
     i.rtp.some((r) => r.codec === "opus" ? (s = r.payload, true) : false), s > 0 && (i.rtcpFb || (i.rtcpFb = []), t.includes(n) && !i.rtcpFb.some((r) => r.payload === s && r.type === "nack") && i.rtcpFb.push({
       payload: s,
       type: "nack"
     }), (e.includes(n) || e.length === 1 && e[0] === "all") && i.fmtp.some((r) => r.payload === s ? (r.config.includes("stereo=1") || (r.config += ";stereo=1"), true) : false));
   }
-  function Th(i) {
+  function Sh(i) {
     var e;
     const t = [], n = [], s = Pe.parse((e = i.sdp) !== null && e !== void 0 ? e : "");
     let r = 0;
     return s.media.forEach((a) => {
       var o;
-      const d = nr(a.mid);
+      const d = ir(a.mid);
       a.type === "audio" && (a.rtp.some((c) => c.codec === "opus" ? (r = c.payload, true) : false), !((o = a.rtcpFb) === null || o === void 0) && o.some((c) => c.payload === r && c.type === "nack") && n.push(d), a.fmtp.some((c) => c.payload === r ? (c.config.includes("sprop-stereo=1") && t.push(d), true) : false));
     }), {
       stereoMids: t,
@@ -14562,21 +14627,21 @@ a=extmap-allow-mixed`) !== -1) {
       (i.connection.version === 4 && e || i.connection.version === 6 && !e) && (i.connection.ip = "0.0.0.0", i.connection.version = 4);
     }
   }
-  function nr(i) {
+  function ir(i) {
     return typeof i == "number" ? i.toFixed(0) : i;
   }
-  const Cs = "vp8", Sh = {
-    audioPreset: fs.music,
+  const Es = "vp8", Ch = {
+    audioPreset: ms.music,
     dtx: true,
     red: true,
     forceStereo: false,
     simulcast: true,
-    screenShareEncoding: pi.h1080fps15.encoding,
+    screenShareEncoding: gi.h1080fps15.encoding,
     stopMicTrackOnMute: false,
-    videoCodec: Cs,
+    videoCodec: Es,
     backupCodec: true,
     preConnectBuffer: false
-  }, kc = {
+  }, Sc = {
     deviceId: {
       ideal: "default"
     },
@@ -14584,30 +14649,30 @@ a=extmap-allow-mixed`) !== -1) {
     echoCancellation: true,
     noiseSuppression: true,
     voiceIsolation: true
-  }, Tc = {
+  }, Cc = {
     deviceId: {
       ideal: "default"
     },
     resolution: gn.h720.resolution
-  }, Ch = {
+  }, Eh = {
     adaptiveStream: false,
     dynacast: false,
     stopLocalTrackOnUnpublish: true,
-    reconnectPolicy: new zl(),
+    reconnectPolicy: new Ql(),
     disconnectOnPageLeave: true,
     webAudioMix: false,
     singlePeerConnection: true
-  }, ir = {
+  }, sr = {
     autoSubscribe: true,
     maxRetries: 1,
     peerConnectionTimeout: 15e3,
     websocketTimeout: 15e3
   };
-  var X;
+  var $;
   (function(i) {
     i[i.NEW = 0] = "NEW", i[i.CONNECTING = 1] = "CONNECTING", i[i.CONNECTED = 2] = "CONNECTED", i[i.FAILED = 3] = "FAILED", i[i.CLOSING = 4] = "CLOSING", i[i.CLOSED = 5] = "CLOSED";
-  })(X || (X = {}));
-  class aa {
+  })($ || ($ = {}));
+  class oa {
     get needsPublisher() {
       return this.isPublisherConnectionRequired;
     }
@@ -14622,11 +14687,11 @@ a=extmap-allow-mixed`) !== -1) {
     }
     constructor(e, t, n) {
       var s;
-      this.peerConnectionTimeout = ir.peerConnectionTimeout, this.log = U, this.updateState = () => {
+      this.peerConnectionTimeout = sr.peerConnectionTimeout, this.log = U, this.updateState = () => {
         var r, a;
         const o = this.state, d = this.requiredTransports.map((c) => c.getConnectionState());
-        d.every((c) => c === "connected") ? this.state = X.CONNECTED : d.some((c) => c === "failed") ? this.state = X.FAILED : d.some((c) => c === "connecting") ? this.state = X.CONNECTING : d.every((c) => c === "closed") ? this.state = X.CLOSED : d.some((c) => c === "closed") ? this.state = X.CLOSING : d.every((c) => c === "new") && (this.state = X.NEW), o !== this.state && (this.log.debug("pc state change: from ".concat(X[o], " to ").concat(X[this.state]), this.logContext), (r = this.onStateChange) === null || r === void 0 || r.call(this, this.state, this.publisher.getConnectionState(), (a = this.subscriber) === null || a === void 0 ? void 0 : a.getConnectionState()));
-      }, this.log = Ee((s = t.loggerName) !== null && s !== void 0 ? s : fe.PCManager), this.loggerOptions = t, this.isPublisherConnectionRequired = e !== "subscriber-primary", this.isSubscriberConnectionRequired = e === "subscriber-primary", this.publisher = new sa(n, t), this._mode = e, e !== "publisher-only" && (this.subscriber = new sa(n, t), this.subscriber.onConnectionStateChange = this.updateState, this.subscriber.onIceConnectionStateChange = this.updateState, this.subscriber.onSignalingStatechange = this.updateState, this.subscriber.onIceCandidate = (r) => {
+        d.every((c) => c === "connected") ? this.state = $.CONNECTED : d.some((c) => c === "failed") ? this.state = $.FAILED : d.some((c) => c === "connecting") ? this.state = $.CONNECTING : d.every((c) => c === "closed") ? this.state = $.CLOSED : d.some((c) => c === "closed") ? this.state = $.CLOSING : d.every((c) => c === "new") && (this.state = $.NEW), o !== this.state && (this.log.debug("pc state change: from ".concat($[o], " to ").concat($[this.state]), this.logContext), (r = this.onStateChange) === null || r === void 0 || r.call(this, this.state, this.publisher.getConnectionState(), (a = this.subscriber) === null || a === void 0 ? void 0 : a.getConnectionState()));
+      }, this.log = Ee((s = t.loggerName) !== null && s !== void 0 ? s : fe.PCManager), this.loggerOptions = t, this.isPublisherConnectionRequired = e !== "subscriber-primary", this.isSubscriberConnectionRequired = e === "subscriber-primary", this.publisher = new ra(n, t), this._mode = e, e !== "publisher-only" && (this.subscriber = new ra(n, t), this.subscriber.onConnectionStateChange = this.updateState, this.subscriber.onIceConnectionStateChange = this.updateState, this.subscriber.onSignalingStatechange = this.updateState, this.subscriber.onIceCandidate = (r) => {
         var a;
         (a = this.onIceCandidate) === null || a === void 0 || a.call(this, r, Le.SUBSCRIBER);
       }, this.subscriber.onDataChannel = (r) => {
@@ -14644,7 +14709,7 @@ a=extmap-allow-mixed`) !== -1) {
       }, this.publisher.onOffer = (r, a) => {
         var o;
         (o = this.onPublisherOffer) === null || o === void 0 || o.call(this, r, a);
-      }, this.state = X.NEW, this.connectionLock = new ce(), this.remoteOfferLock = new ce();
+      }, this.state = $.NEW, this.connectionLock = new ce(), this.remoteOfferLock = new ce();
     }
     get logContext() {
       var e, t;
@@ -14664,7 +14729,7 @@ a=extmap-allow-mixed`) !== -1) {
       return this.publisher.removeTrack(e);
     }
     close() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var e;
         if (this.publisher && this.publisher.getSignallingState() !== "closed") {
           const t = this.publisher;
@@ -14681,20 +14746,20 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     triggerIceRestart() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         this.subscriber && (this.subscriber.restartingIce = true), this.needsPublisher && (yield this.createAndSendPublisherOffer({
           iceRestart: true
         }));
       });
     }
     addIceCandidate(e, t) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var n;
         t === Le.PUBLISHER ? yield this.publisher.addIceCandidate(e) : yield (n = this.subscriber) === null || n === void 0 ? void 0 : n.addIceCandidate(e);
       });
     }
     createSubscriberAnswerFromOffer(e, t) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var n, s, r;
         this.log.debug("received server offer", Object.assign(Object.assign({}, this.logContext), {
           RTCSdpType: e.type,
@@ -14714,7 +14779,7 @@ a=extmap-allow-mixed`) !== -1) {
       this.publisher.setConfiguration(e), (n = this.subscriber) === null || n === void 0 || n.setConfiguration(e), t && this.triggerIceRestart();
     }
     ensurePCTransportConnection(e, t) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var n;
         const s = yield this.connectionLock.lock();
         try {
@@ -14725,18 +14790,18 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     negotiate(e) {
-      return m(this, void 0, void 0, function* () {
-        return new ue((t, n) => m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
+        return new ue((t, n) => f(this, void 0, void 0, function* () {
           let s = setTimeout(() => {
-            n(new wt("negotiation timed out"));
+            n(new ht("negotiation timed out"));
           }, this.peerConnectionTimeout);
           const r = () => {
             clearTimeout(s), this.publisher.off(It.NegotiationStarted, o), e.signal.removeEventListener("abort", a);
           }, a = () => {
-            r(), n(new wt("negotiation aborted"));
+            r(), n(new ht("negotiation aborted"));
           }, o = () => {
             e.signal.aborted || (clearTimeout(s), s = setTimeout(() => {
-              r(), n(new wt("negotiation timed out"));
+              r(), n(new ht("negotiation timed out"));
             }, this.peerConnectionTimeout));
           };
           e.signal.addEventListener("abort", a), this.publisher.on(It.NegotiationStarted, o), this.publisher.once(It.NegotiationComplete, () => {
@@ -14774,12 +14839,12 @@ a=extmap-allow-mixed`) !== -1) {
       return this.isPublisherConnectionRequired && e.push(this.publisher), this.isSubscriberConnectionRequired && this.subscriber && e.push(this.subscriber), e;
     }
     ensureTransportConnected(e, t) {
-      return m(this, arguments, void 0, function(n, s) {
+      return f(this, arguments, void 0, function(n, s) {
         var r = this;
         let a = arguments.length > 2 && arguments[2] !== void 0 ? arguments[2] : this.peerConnectionTimeout;
         return (function* () {
           if (n.getConnectionState() !== "connected")
-            return new Promise((d, c) => m(r, void 0, void 0, function* () {
+            return new Promise((d, c) => f(r, void 0, void 0, function* () {
               const l = () => {
                 this.log.warn("abort transport connection", this.logContext), se.clearTimeout(u), c(L.cancelled("room connection has been cancelled"));
               };
@@ -14787,7 +14852,7 @@ a=extmap-allow-mixed`) !== -1) {
               const u = se.setTimeout(() => {
                 s == null || s.signal.removeEventListener("abort", l), c(L.internal("could not establish pc connection"));
               }, a);
-              for (; this.state !== X.CONNECTED; )
+              for (; this.state !== $.CONNECTED; )
                 if (yield he(50), s != null && s.signal.aborted) {
                   c(L.cancelled("room connection has been cancelled"));
                   return;
@@ -14798,131 +14863,7 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
   }
-  const Sc = 5e3, Eh = 3e4;
-  class V {
-    static fetchRegionSettings(e, t, n) {
-      return m(this, void 0, void 0, function* () {
-        const s = yield V.fetchLock.lock();
-        try {
-          const r = yield fetch("".concat(wh(e), "/regions"), {
-            headers: {
-              authorization: "Bearer ".concat(t)
-            },
-            signal: n
-          });
-          if (r.ok) {
-            const a = Vu(r.headers), o = a ? a * 1e3 : Sc;
-            return {
-              regionSettings: yield r.json(),
-              updatedAtInMs: Date.now(),
-              maxAgeInMs: o
-            };
-          } else
-            throw r.status === 401 ? L.notAllowed("Could not fetch region settings: ".concat(r.statusText), r.status) : L.internal("Could not fetch region settings: ".concat(r.statusText));
-        } catch (r) {
-          throw r instanceof L ? r : n != null && n.aborted ? L.cancelled("Region fetching was aborted") : L.serverUnreachable("Could not fetch region settings, ".concat(r instanceof Error ? "".concat(r.name, ": ").concat(r.message) : r));
-        } finally {
-          s();
-        }
-      });
-    }
-    static scheduleRefetch(e, t, n) {
-      return m(this, void 0, void 0, function* () {
-        const s = V.settingsTimeouts.get(e.hostname);
-        clearTimeout(s), V.settingsTimeouts.set(e.hostname, setTimeout(() => m(this, void 0, void 0, function* () {
-          try {
-            const r = yield V.fetchRegionSettings(e, t);
-            V.updateCachedRegionSettings(e, t, r);
-          } catch (r) {
-            if (r instanceof L && r.reason === G.NotAllowed) {
-              U.debug("token is not valid, cancelling auto region refresh");
-              return;
-            }
-            U.debug("auto refetching of region settings failed", {
-              error: r
-            }), V.scheduleRefetch(e, t, n);
-          }
-        }), n));
-      });
-    }
-    static updateCachedRegionSettings(e, t, n) {
-      V.cache.set(e.hostname, n), V.scheduleRefetch(e, t, n.maxAgeInMs);
-    }
-    static stopRefetch(e) {
-      const t = V.settingsTimeouts.get(e);
-      t && (clearTimeout(t), V.settingsTimeouts.delete(e));
-    }
-    static scheduleCleanup(e) {
-      let t = V.connectionTrackers.get(e);
-      t && (t.cleanupTimeout && clearTimeout(t.cleanupTimeout), t.cleanupTimeout = setTimeout(() => {
-        const n = V.connectionTrackers.get(e);
-        n && n.connectionCount === 0 && (U.debug("stopping region refetch after disconnect delay", {
-          hostname: e
-        }), V.stopRefetch(e)), n && (n.cleanupTimeout = void 0);
-      }, Eh));
-    }
-    static cancelCleanup(e) {
-      const t = V.connectionTrackers.get(e);
-      t != null && t.cleanupTimeout && (clearTimeout(t.cleanupTimeout), t.cleanupTimeout = void 0);
-    }
-    notifyConnected() {
-      const e = this.serverUrl.hostname;
-      let t = V.connectionTrackers.get(e);
-      t || (t = {
-        connectionCount: 0
-      }, V.connectionTrackers.set(e, t)), t.connectionCount++, V.cancelCleanup(e);
-    }
-    notifyDisconnected() {
-      const e = this.serverUrl.hostname, t = V.connectionTrackers.get(e);
-      t && (t.connectionCount = Math.max(0, t.connectionCount - 1), t.connectionCount === 0 && V.scheduleCleanup(e));
-    }
-    constructor(e, t) {
-      this.attemptedRegions = [], this.serverUrl = new URL(e), this.token = t;
-    }
-    updateToken(e) {
-      this.token = e;
-    }
-    isCloud() {
-      return Jt(this.serverUrl);
-    }
-    getServerUrl() {
-      return this.serverUrl;
-    }
-    /** @internal */
-    fetchRegionSettings(e) {
-      return m(this, void 0, void 0, function* () {
-        return V.fetchRegionSettings(this.serverUrl, this.token, e);
-      });
-    }
-    getNextBestRegionUrl(e) {
-      return m(this, void 0, void 0, function* () {
-        if (!this.isCloud())
-          throw Error("region availability is only supported for LiveKit Cloud domains");
-        let t = V.cache.get(this.serverUrl.hostname);
-        (!t || Date.now() - t.updatedAtInMs > t.maxAgeInMs) && (t = yield this.fetchRegionSettings(e), V.updateCachedRegionSettings(this.serverUrl, this.token, t));
-        const n = t.regionSettings.regions.filter((s) => !this.attemptedRegions.find((r) => r.url === s.url));
-        if (n.length > 0) {
-          const s = n[0];
-          return this.attemptedRegions.push(s), U.debug("next region: ".concat(s.region)), s.url;
-        } else
-          return null;
-      });
-    }
-    resetAttempts() {
-      this.attemptedRegions = [];
-    }
-    setServerReportedRegions(e) {
-      V.updateCachedRegionSettings(this.serverUrl, this.token, e);
-    }
-  }
-  V.cache = /* @__PURE__ */ new Map();
-  V.settingsTimeouts = /* @__PURE__ */ new Map();
-  V.connectionTrackers = /* @__PURE__ */ new Map();
-  V.fetchLock = new ce();
-  function wh(i) {
-    return "".concat(i.protocol.replace("ws", "http"), "//").concat(i.host, "/settings");
-  }
-  class Z extends Error {
+  class ee extends Error {
     /**
      * Creates an error object with the given code and message, plus an optional data payload.
      *
@@ -14931,19 +14872,19 @@ a=extmap-allow-mixed`) !== -1) {
      * Error codes 1001-1999 are reserved for built-in errors (see RpcError.ErrorCode for their meanings).
      */
     constructor(e, t, n) {
-      super(t), this.code = e, this.message = oa(t, Z.MAX_MESSAGE_BYTES), this.data = n ? oa(n, Z.MAX_DATA_BYTES) : void 0;
+      super(t), this.code = e, this.message = ca(t, ee.MAX_MESSAGE_BYTES), this.data = n ? ca(n, ee.MAX_DATA_BYTES) : void 0;
     }
     /**
      * @internal
      */
     static fromProto(e) {
-      return new Z(e.code, e.message, e.data);
+      return new ee(e.code, e.message, e.data);
     }
     /**
      * @internal
      */
     toProto() {
-      return new to({
+      return new no({
         code: this.code,
         message: this.message,
         data: this.data
@@ -14955,12 +14896,12 @@ a=extmap-allow-mixed`) !== -1) {
      * @internal
      */
     static builtIn(e, t) {
-      return new Z(Z.ErrorCode[e], Z.ErrorMessage[e], t);
+      return new ee(ee.ErrorCode[e], ee.ErrorMessage[e], t);
     }
   }
-  Z.MAX_MESSAGE_BYTES = 256;
-  Z.MAX_DATA_BYTES = 15360;
-  Z.ErrorCode = {
+  ee.MAX_MESSAGE_BYTES = 256;
+  ee.MAX_DATA_BYTES = 15360;
+  ee.ErrorCode = {
     APPLICATION_ERROR: 1500,
     CONNECTION_TIMEOUT: 1501,
     RESPONSE_TIMEOUT: 1502,
@@ -14973,7 +14914,7 @@ a=extmap-allow-mixed`) !== -1) {
     UNSUPPORTED_SERVER: 1403,
     UNSUPPORTED_VERSION: 1404
   };
-  Z.ErrorMessage = {
+  ee.ErrorMessage = {
     APPLICATION_ERROR: "Application error in method handler",
     CONNECTION_TIMEOUT: "Connection timeout",
     RESPONSE_TIMEOUT: "Response timeout",
@@ -14986,12 +14927,12 @@ a=extmap-allow-mixed`) !== -1) {
     UNSUPPORTED_SERVER: "RPC not supported by server",
     UNSUPPORTED_VERSION: "Unsupported RPC version"
   };
-  const Cc = 15360;
-  function sr(i) {
+  const Ec = 15360;
+  function rr(i) {
     return new TextEncoder().encode(i).length;
   }
-  function oa(i, e) {
-    if (sr(i) <= e)
+  function ca(i, e) {
+    if (rr(i) <= e)
       return i;
     let t = 0, n = i.length;
     const s = new TextEncoder();
@@ -15001,23 +14942,23 @@ a=extmap-allow-mixed`) !== -1) {
     }
     return i.slice(0, t);
   }
-  const rr = 2e3;
-  function gi(i, e) {
+  const ar = 2e3;
+  function vi(i, e) {
     if (!e)
       return 0;
     let t, n;
     return "bytesReceived" in i ? (t = i.bytesReceived, n = e.bytesReceived) : "bytesSent" in i && (t = i.bytesSent, n = e.bytesSent), t === void 0 || n === void 0 || i.timestamp === void 0 || e.timestamp === void 0 ? 0 : (t - n) * 8 * 1e3 / (i.timestamp - e.timestamp);
   }
-  const ar = typeof MediaRecorder < "u";
-  class Ph {
+  const or = typeof MediaRecorder < "u";
+  class wh {
     constructor() {
       throw new Error("MediaRecorder is not available in this environment");
     }
   }
-  const _h = ar ? MediaRecorder : Ph;
-  class Rh extends _h {
+  const Ph = or ? MediaRecorder : wh;
+  class _h extends Ph {
     constructor(e, t) {
-      if (!ar)
+      if (!or)
         throw new Error("MediaRecorder is not available in this environment");
       super(new MediaStream([e.mediaStreamTrack]), t);
       let n, s;
@@ -15028,7 +14969,7 @@ a=extmap-allow-mixed`) !== -1) {
       };
       this.byteStream = new ReadableStream({
         start: (d) => {
-          s = d, n = (c) => m(this, void 0, void 0, function* () {
+          s = d, n = (c) => f(this, void 0, void 0, function* () {
             let l;
             if (c.data.arrayBuffer) {
               const u = yield c.data.arrayBuffer();
@@ -15046,11 +14987,11 @@ a=extmap-allow-mixed`) !== -1) {
       }), this.addEventListener("stop", a), this.addEventListener("error", o);
     }
   }
-  function Ih() {
-    return ar;
+  function Rh() {
+    return or;
   }
-  const Oh = 1e3, Mh = 1e4;
-  class Ec extends C {
+  const Ih = 1e3, Oh = 1e4;
+  class wc extends E {
     /** @internal */
     get sender() {
       return this._sender;
@@ -15074,13 +15015,13 @@ a=extmap-allow-mixed`) !== -1) {
      */
     constructor(e, t, n) {
       let s = arguments.length > 3 && arguments[3] !== void 0 ? arguments[3] : false, r = arguments.length > 4 ? arguments[4] : void 0;
-      super(e, t, r), this.manuallyStopped = false, this.pendingDeviceChange = false, this._isUpstreamPaused = false, this.handleTrackMuteEvent = () => this.debouncedTrackMuteHandler().catch(() => this.log.debug("track mute bounce got cancelled by an unmute event", this.logContext)), this.debouncedTrackMuteHandler = tr(() => m(this, void 0, void 0, function* () {
+      super(e, t, r), this.manuallyStopped = false, this.pendingDeviceChange = false, this._isUpstreamPaused = false, this.handleTrackMuteEvent = () => this.debouncedTrackMuteHandler().catch(() => this.log.debug("track mute bounce got cancelled by an unmute event", this.logContext)), this.debouncedTrackMuteHandler = nr(() => f(this, void 0, void 0, function* () {
         yield this.pauseUpstream();
-      }), 5e3), this.handleTrackUnmuteEvent = () => m(this, void 0, void 0, function* () {
+      }), 5e3), this.handleTrackUnmuteEvent = () => f(this, void 0, void 0, function* () {
         this.debouncedTrackMuteHandler.cancel("unmute"), yield this.resumeUpstream();
       }), this.handleEnded = () => {
         this.isInBackground && (this.reacquireTrack = true), this._mediaStreamTrack.removeEventListener("mute", this.handleTrackMuteEvent), this._mediaStreamTrack.removeEventListener("unmute", this.handleTrackUnmuteEvent), this.emit(R.Ended, this);
-      }, this.reacquireTrack = false, this.providedByUser = s, this.muteLock = new ce(), this.pauseUpstreamLock = new ce(), this.trackChangeLock = new ce(), this.trackChangeLock.lock().then((a) => m(this, void 0, void 0, function* () {
+      }, this.reacquireTrack = false, this.providedByUser = s, this.muteLock = new ce(), this.pauseUpstreamLock = new ce(), this.trackChangeLock = new ce(), this.trackChangeLock.lock().then((a) => f(this, void 0, void 0, function* () {
         try {
           yield this.setMediaStreamTrack(e, !0);
         } finally {
@@ -15092,7 +15033,7 @@ a=extmap-allow-mixed`) !== -1) {
       return this._mediaStreamTrack.id;
     }
     get dimensions() {
-      if (this.kind !== C.Kind.Video)
+      if (this.kind !== E.Kind.Video)
         return;
       const {
         width: e,
@@ -15125,7 +15066,7 @@ a=extmap-allow-mixed`) !== -1) {
       return this._mediaStreamTrack.getSettings();
     }
     setMediaStreamTrack(e, t, n) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var s;
         if (e === this._mediaStreamTrack && !t)
           return;
@@ -15148,12 +15089,12 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     waitForDimensions() {
-      return m(this, arguments, void 0, function() {
+      return f(this, arguments, void 0, function() {
         var e = this;
-        let t = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : Oh;
+        let t = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : Ih;
         return (function* () {
           var n;
-          if (e.kind === C.Kind.Audio)
+          if (e.kind === E.Kind.Audio)
             throw new Error("cannot get dimensions for audio tracks");
           ((n = Ce()) === null || n === void 0 ? void 0 : n.os) === "iOS" && (yield he(10));
           const s = Date.now();
@@ -15168,7 +15109,7 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     setDeviceId(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         return this._constraints.deviceId === e && this._mediaStreamTrack.getSettings().deviceId === Pt(e) ? true : (this._constraints.deviceId = e, this.isMuted ? (this.pendingDeviceChange = true, true) : (yield this.restartTrack(), Pt(e) === this._mediaStreamTrack.getSettings().deviceId));
       });
     }
@@ -15176,45 +15117,56 @@ a=extmap-allow-mixed`) !== -1) {
      * @returns DeviceID of the device that is currently being used for this track
      */
     getDeviceId() {
-      return m(this, arguments, void 0, function() {
+      return f(this, arguments, void 0, function() {
         var e = this;
         let t = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : true;
         return (function* () {
-          if (e.source === C.Source.ScreenShare)
+          if (e.source === E.Source.ScreenShare)
             return;
           const {
             deviceId: n,
             groupId: s
-          } = e._mediaStreamTrack.getSettings(), r = e.kind === C.Kind.Audio ? "audioinput" : "videoinput";
+          } = e._mediaStreamTrack.getSettings(), r = e.kind === E.Kind.Audio ? "audioinput" : "videoinput";
           return t ? oe.getInstance().normalizeDeviceId(r, n, s) : n;
         })();
       });
     }
     mute() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         return this.setTrackMuted(true), this;
       });
     }
     unmute() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         return this.setTrackMuted(false), this;
       });
     }
     replaceTrack(e, t) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         const n = yield this.trackChangeLock.lock();
         try {
           if (!this.sender)
             throw new Je("unable to replace an unpublished track");
           let s, r;
-          return typeof t == "boolean" ? s = t : t !== void 0 && (s = t.userProvidedTrack, r = t.stopProcessor), this.providedByUser = s ?? !0, this.log.debug("replace MediaStreamTrack", this.logContext), yield this.setMediaStreamTrack(e), r && this.processor && (yield this.internalStopProcessor()), this;
+          typeof t == "boolean" ? s = t : t !== void 0 && (s = t.userProvidedTrack, r = t.stopProcessor), this.providedByUser = s ?? !0, this.log.debug("replace MediaStreamTrack", this.logContext), yield this.setMediaStreamTrack(e), r && this.processor && (yield this.internalStopProcessor());
         } finally {
           n();
         }
+        return yield this.onSenderTrackSwapped(), this;
+      });
+    }
+    /**
+     * Hook invoked after the MediaStreamTrack on the sender has been swapped
+     * (via replaceTrack, setProcessor, or stopProcessor). Fires outside the
+     * trackChangeLock so subclasses can do asynchronous work such as polling
+     * for new dimensions without blocking other track operations.
+     */
+    onSenderTrackSwapped() {
+      return f(this, void 0, void 0, function* () {
       });
     }
     restart(e, t) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         this.manuallyStopped = false;
         const n = yield this.trackChangeLock.lock();
         try {
@@ -15222,7 +15174,7 @@ a=extmap-allow-mixed`) !== -1) {
           const {
             deviceId: s,
             facingMode: r
-          } = e, a = Ks(e, ["deviceId", "facingMode"]);
+          } = e, a = Gs(e, ["deviceId", "facingMode"]);
           this.log.debug("restarting track with constraints", Object.assign(Object.assign({}, this.logContext), {
             constraints: e
           }));
@@ -15230,7 +15182,7 @@ a=extmap-allow-mixed`) !== -1) {
             audio: !1,
             video: !1
           };
-          this.kind === C.Kind.Video ? o.video = s || r ? {
+          this.kind === E.Kind.Video ? o.video = s || r ? {
             deviceId: s,
             facingMode: r
           } : !0 : o.audio = s ? Object.assign({
@@ -15239,7 +15191,7 @@ a=extmap-allow-mixed`) !== -1) {
             qt(this.mediaStreamTrack, l);
           }), this._mediaStreamTrack.removeEventListener("ended", this.handleEnded), this._mediaStreamTrack.stop();
           const c = (yield navigator.mediaDevices.getUserMedia(o)).getTracks()[0];
-          return this.kind === C.Kind.Video && (yield c.applyConstraints(a)), c.addEventListener("ended", this.handleEnded), this.log.debug("re-acquired MediaStreamTrack", this.logContext), yield this.setMediaStreamTrack(c, !1, t), this._constraints = e, this.pendingDeviceChange = !1, this.emit(R.Restarted, this), this.manuallyStopped && (this.log.warn("track was stopped during a restart, stopping restarted track", this.logContext), this.stop()), this;
+          return this.kind === E.Kind.Video && (yield c.applyConstraints(a)), c.addEventListener("ended", this.handleEnded), this.log.debug("re-acquired MediaStreamTrack", this.logContext), yield this.setMediaStreamTrack(c, !1, t), this._constraints = e, this.pendingDeviceChange = !1, this.emit(R.Restarted, this), this.manuallyStopped && (this.log.warn("track was stopped during a restart, stopping restarted track", this.logContext), this.stop()), this;
         } finally {
           n();
         }
@@ -15257,8 +15209,8 @@ a=extmap-allow-mixed`) !== -1) {
           get: () => super.handleAppVisibilityChanged
         }
       });
-      return m(this, void 0, void 0, function* () {
-        yield e.handleAppVisibilityChanged.call(this), fc() && (this.log.debug("visibility changed, is in Background: ".concat(this.isInBackground), this.logContext), !this.isInBackground && this.needsReAcquisition && !this.isUserProvided && !this.isMuted && (this.log.debug("track needs to be reacquired, restarting ".concat(this.source), this.logContext), yield this.restart(), this.reacquireTrack = false));
+      return f(this, void 0, void 0, function* () {
+        yield e.handleAppVisibilityChanged.call(this), pc() && (this.log.debug("visibility changed, is in Background: ".concat(this.isInBackground), this.logContext), !this.isInBackground && this.needsReAcquisition && !this.isUserProvided && !this.isMuted && (this.log.debug("track needs to be reacquired, restarting ".concat(this.source), this.logContext), yield this.restart(), this.reacquireTrack = false));
       });
     }
     stop() {
@@ -15272,7 +15224,7 @@ a=extmap-allow-mixed`) !== -1) {
      * this API is unsupported on Safari < 12 due to a bug
      **/
     pauseUpstream() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var e;
         const t = yield this.pauseUpstreamLock.lock();
         try {
@@ -15285,7 +15237,7 @@ a=extmap-allow-mixed`) !== -1) {
           this._isUpstreamPaused = !0, this.emit(R.UpstreamPaused, this);
           const n = Ce();
           if ((n == null ? void 0 : n.name) === "Safari" && Qe(n.version, "12.0") < 0)
-            throw new mi("pauseUpstream is not supported on Safari < 12.");
+            throw new pi("pauseUpstream is not supported on Safari < 12.");
           ((e = this.sender.transport) === null || e === void 0 ? void 0 : e.state) !== "closed" && (yield this.sender.replaceTrack(null));
         } finally {
           t();
@@ -15293,7 +15245,7 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     resumeUpstream() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var e;
         const t = yield this.pauseUpstreamLock.lock();
         try {
@@ -15316,7 +15268,7 @@ a=extmap-allow-mixed`) !== -1) {
      * @returns Promise<RTCStatsReport> | undefined
      */
     getRTCStatsReport() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var e;
         return !((e = this.sender) === null || e === void 0) && e.getStats ? yield this.sender.getStats() : void 0;
       });
@@ -15330,7 +15282,7 @@ a=extmap-allow-mixed`) !== -1) {
      * @returns
      */
     setProcessor(e) {
-      return m(this, arguments, void 0, function(t) {
+      return f(this, arguments, void 0, function(t) {
         var n = this;
         let s = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : true;
         return (function* () {
@@ -15367,6 +15319,7 @@ a=extmap-allow-mixed`) !== -1) {
           } finally {
             a();
           }
+          yield n.onSenderTrackSwapped();
         })();
       });
     }
@@ -15379,7 +15332,7 @@ a=extmap-allow-mixed`) !== -1) {
      *
      */
     stopProcessor() {
-      return m(this, arguments, void 0, function() {
+      return f(this, arguments, void 0, function() {
         var e = this;
         let t = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : true;
         return (function* () {
@@ -15389,6 +15342,7 @@ a=extmap-allow-mixed`) !== -1) {
           } finally {
             n();
           }
+          yield e.onSenderTrackSwapped();
         })();
       });
     }
@@ -15398,7 +15352,7 @@ a=extmap-allow-mixed`) !== -1) {
      * The public facing method for stopping the processor is `stopProcessor` and it wraps this method in the trackChangeLock.
      */
     internalStopProcessor() {
-      return m(this, arguments, void 0, function() {
+      return f(this, arguments, void 0, function() {
         var e = this;
         let t = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : true;
         return (function* () {
@@ -15410,7 +15364,7 @@ a=extmap-allow-mixed`) !== -1) {
     /** @internal */
     startPreConnectBuffer() {
       let e = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : 100;
-      if (!Ih()) {
+      if (!Rh()) {
         this.log.warn("MediaRecorder is not available, cannot start preconnect buffer", this.logContext);
         return;
       }
@@ -15419,13 +15373,13 @@ a=extmap-allow-mixed`) !== -1) {
         return;
       } else {
         let t = "audio/webm;codecs=opus";
-        MediaRecorder.isTypeSupported(t) || (t = "video/mp4"), this.localTrackRecorder = new Rh(this, {
+        MediaRecorder.isTypeSupported(t) || (t = "video/mp4"), this.localTrackRecorder = new _h(this, {
           mimeType: t
         });
       }
       this.localTrackRecorder.start(e), this.autoStopPreConnectBuffer = setTimeout(() => {
         this.log.warn("preconnect buffer timed out, stopping recording automatically", this.logContext), this.stopPreConnectBuffer();
-      }, Mh);
+      }, Oh);
     }
     /** @internal */
     stopPreConnectBuffer() {
@@ -15441,7 +15395,7 @@ a=extmap-allow-mixed`) !== -1) {
       return (e = this.localTrackRecorder) === null || e === void 0 ? void 0 : e.mimeType;
     }
   }
-  class yn extends Ec {
+  class yn extends wc {
     /**
      * boolean indicating whether enhanced noise cancellation is currently being used on this track
      */
@@ -15456,7 +15410,7 @@ a=extmap-allow-mixed`) !== -1) {
      */
     constructor(e, t) {
       let n = arguments.length > 2 && arguments[2] !== void 0 ? arguments[2] : true, s = arguments.length > 3 ? arguments[3] : void 0, r = arguments.length > 4 ? arguments[4] : void 0;
-      super(e, C.Kind.Audio, t, n, r), this.stopOnMute = false, this.isKrispNoiseFilterEnabled = false, this.monitorSender = () => m(this, void 0, void 0, function* () {
+      super(e, E.Kind.Audio, t, n, r), this.stopOnMute = false, this.isKrispNoiseFilterEnabled = false, this.monitorSender = () => f(this, void 0, void 0, function* () {
         if (!this.sender) {
           this._currentBitrate = 0;
           return;
@@ -15470,7 +15424,7 @@ a=extmap-allow-mixed`) !== -1) {
           }));
           return;
         }
-        a && this.prevStats && (this._currentBitrate = gi(a, this.prevStats)), this.prevStats = a;
+        a && this.prevStats && (this._currentBitrate = vi(a, this.prevStats)), this.prevStats = a;
       }), this.handleKrispNoiseFilterEnable = () => {
         this.isKrispNoiseFilterEnabled = true, this.log.debug("Krisp noise filter enabled", this.logContext), this.emit(R.AudioTrackFeatureUpdate, this, ae.TF_ENHANCED_NOISE_CANCELLATION, true);
       }, this.handleKrispNoiseFilterDisable = () => {
@@ -15483,10 +15437,10 @@ a=extmap-allow-mixed`) !== -1) {
           get: () => super.mute
         }
       });
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         const t = yield this.muteLock.lock();
         try {
-          return this.isMuted ? (this.log.debug("Track already muted", this.logContext), this) : (this.source === C.Source.Microphone && this.stopOnMute && !this.isUserProvided && (this.log.debug("stopping mic track", this.logContext), this._mediaStreamTrack.stop()), yield e.mute.call(this), this);
+          return this.isMuted ? (this.log.debug("Track already muted", this.logContext), this) : (this.source === E.Source.Microphone && this.stopOnMute && !this.isUserProvided && (this.log.debug("stopping mic track", this.logContext), this._mediaStreamTrack.stop()), yield e.mute.call(this), this);
         } finally {
           t();
         }
@@ -15498,20 +15452,20 @@ a=extmap-allow-mixed`) !== -1) {
           get: () => super.unmute
         }
       });
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         const t = yield this.muteLock.lock();
         try {
-          return this.isMuted ? (this.source === C.Source.Microphone && (this.stopOnMute || this._mediaStreamTrack.readyState === "ended" || this.pendingDeviceChange) && !this.isUserProvided && (this.log.debug("reacquiring mic track", this.logContext), yield this.restart(void 0, !0)), yield e.unmute.call(this), this) : (this.log.debug("Track already unmuted", this.logContext), this);
+          return this.isMuted ? (this.source === E.Source.Microphone && (this.stopOnMute || this._mediaStreamTrack.readyState === "ended" || this.pendingDeviceChange) && !this.isUserProvided && (this.log.debug("reacquiring mic track", this.logContext), yield this.restart(void 0, !0)), yield e.unmute.call(this), this) : (this.log.debug("Track already unmuted", this.logContext), this);
         } finally {
           t();
         }
       });
     }
     restartTrack(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         let t;
         if (e) {
-          const n = zs({
+          const n = Ys({
             audio: e
           });
           typeof n.audio != "boolean" && (t = n.audio);
@@ -15525,19 +15479,19 @@ a=extmap-allow-mixed`) !== -1) {
           get: () => super.restart
         }
       });
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         const s = yield n.restart.call(this, e, t);
         return this.checkForSilence(), s;
       });
     }
     /* @internal */
     startMonitor() {
-      Te() && (this.monitorInterval || (this.monitorInterval = setInterval(() => {
+      Se() && (this.monitorInterval || (this.monitorInterval = setInterval(() => {
         this.monitorSender();
-      }, rr)));
+      }, ar)));
     }
     setProcessor(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var t;
         const n = yield this.trackChangeLock.lock();
         try {
@@ -15564,7 +15518,7 @@ a=extmap-allow-mixed`) !== -1) {
       this.audioContext = e;
     }
     getSenderStats() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var e;
         if (!(!((e = this.sender) === null || e === void 0) && e.getStats))
           return;
@@ -15585,13 +15539,13 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     checkForSilence() {
-      return m(this, void 0, void 0, function* () {
-        const e = yield dc(this);
+      return f(this, void 0, void 0, function* () {
+        const e = yield uc(this);
         return e && (this.isMuted || this.log.debug("silence detected on local audio track", this.logContext), this.emit(R.AudioSilenceDetected)), e;
       });
     }
   }
-  function Dh(i, e, t) {
+  function Mh(i, e, t) {
     switch (i.kind) {
       case "audio":
         return new yn(i, e, false, void 0, t);
@@ -15601,24 +15555,24 @@ a=extmap-allow-mixed`) !== -1) {
         throw new Je("unsupported track type: ".concat(i.kind));
     }
   }
-  const Ah = Object.values(gn), xh = Object.values(ms), Nh = Object.values(pi), Lh = [gn.h180, gn.h360], Uh = [ms.h180, ms.h360], Fh = (i) => [{
+  const Dh = Object.values(gn), Ah = Object.values(ps), xh = Object.values(gi), Nh = [gn.h180, gn.h360], Lh = [ps.h180, ps.h360], Uh = (i) => [{
     scaleResolutionDownBy: 2,
     fps: i.encoding.maxFramerate
   }].map((t) => {
     var n, s;
     return new H(Math.floor(i.width / t.scaleResolutionDownBy), Math.floor(i.height / t.scaleResolutionDownBy), Math.max(15e4, Math.floor(i.encoding.maxBitrate / (Math.pow(t.scaleResolutionDownBy, 2) * (((n = i.encoding.maxFramerate) !== null && n !== void 0 ? n : 30) / ((s = t.fps) !== null && s !== void 0 ? s : 30))))), t.fps, i.encoding.priority);
-  }), Es = ["q", "h", "f"];
-  function ws(i, e, t, n) {
+  }), ws = ["q", "h", "f"];
+  function ti(i, e, t, n) {
     var s, r;
     let a = n == null ? void 0 : n.videoEncoding;
     i && (a = n == null ? void 0 : n.screenShareEncoding);
     const o = n == null ? void 0 : n.simulcast, d = n == null ? void 0 : n.scalabilityMode, c = n == null ? void 0 : n.videoCodec;
     if (!a && !o && !d || !e || !t)
       return [{}];
-    a || (a = jh(i, e, t, c), U.debug("using video encoding", a));
+    a || (a = Fh(i, e, t, c), U.debug("using video encoding", a));
     const l = a.maxFramerate, u = new H(e, t, a.maxBitrate, a.maxFramerate, a.priority);
     if (d && Fe(c)) {
-      const v = new wc(d), g = [];
+      const v = new _c(d), g = [];
       if (v.spatial > 3)
         throw new Error("unsupported scalabilityMode: ".concat(d));
       const T = Ce();
@@ -15626,13 +15580,13 @@ a=extmap-allow-mixed`) !== -1) {
       // is provided. So we'll use the legacy SVC specification for now.
       // TODO: when we upstream libwebrtc, this will need additional verification
       Ye() || (T == null ? void 0 : T.name) === "Chrome" && Qe(T == null ? void 0 : T.version, "113") < 0) {
-        const k = v.suffix == "h" ? 2 : 3, w = Ou(T);
+        const k = v.suffix == "h" ? 2 : 3, S = Mu(T);
         for (let O = 0; O < v.spatial; O += 1)
           g.push({
-            rid: Es[2 - O],
+            rid: ws[2 - O],
             maxBitrate: a.maxBitrate / Math.pow(k, O),
             maxFramerate: u.encoding.maxFramerate,
-            scaleResolutionDownBy: w ? Math.pow(2, O) : void 0
+            scaleResolutionDownBy: S ? Math.pow(2, O) : void 0
           });
         g[0].scalabilityMode = d;
       } else
@@ -15649,20 +15603,20 @@ a=extmap-allow-mixed`) !== -1) {
     if (!o)
       return [a];
     let h = [];
-    i ? h = (s = da(n == null ? void 0 : n.screenShareSimulcastLayers)) !== null && s !== void 0 ? s : ca(i, u) : h = (r = da(n == null ? void 0 : n.videoSimulcastLayers)) !== null && r !== void 0 ? r : ca(i, u);
-    let f;
+    i ? h = (s = la(n == null ? void 0 : n.screenShareSimulcastLayers)) !== null && s !== void 0 ? s : da(i, u) : h = (r = la(n == null ? void 0 : n.videoSimulcastLayers)) !== null && r !== void 0 ? r : da(i, u);
+    let m;
     if (h.length > 0) {
       const v = h[0];
-      h.length > 1 && ([, f] = h);
+      h.length > 1 && ([, m] = h);
       const g = Math.max(e, t);
-      if (g >= 960 && f)
-        return Gi(e, t, [v, f, u], l);
+      if (g >= 960 && m)
+        return Ji(e, t, [v, m, u], l);
       if (g >= 480)
-        return Gi(e, t, [v, u], l);
+        return Ji(e, t, [v, u], l);
     }
-    return Gi(e, t, [u]);
+    return Ji(e, t, [u]);
   }
-  function Bh(i, e, t) {
+  function Pc(i, e, t) {
     var n, s, r, a;
     if (!t.backupCodec || t.backupCodec === true || t.backupCodec.codec === t.videoCodec)
       return;
@@ -15671,10 +15625,10 @@ a=extmap-allow-mixed`) !== -1) {
       backup: t.backupCodec.codec
     }), t.videoCodec = e, t.videoEncoding = t.backupCodec.encoding;
     const o = i.mediaStreamTrack.getSettings(), d = (n = o.width) !== null && n !== void 0 ? n : (s = i.dimensions) === null || s === void 0 ? void 0 : s.width, c = (r = o.height) !== null && r !== void 0 ? r : (a = i.dimensions) === null || a === void 0 ? void 0 : a.height;
-    return i.source === C.Source.ScreenShare && t.simulcast && (t.simulcast = false), ws(i.source === C.Source.ScreenShare, d, c, t);
+    return i.source === E.Source.ScreenShare && t.simulcast && (t.simulcast = false), ti(i.source === E.Source.ScreenShare, d, c, t);
   }
-  function jh(i, e, t, n) {
-    const s = qh(i, e, t);
+  function Fh(i, e, t, n) {
+    const s = Bh(i, e, t);
     let {
       encoding: r
     } = s[0];
@@ -15696,35 +15650,35 @@ a=extmap-allow-mixed`) !== -1) {
       }
     return r;
   }
-  function qh(i, e, t) {
+  function Bh(i, e, t) {
     if (i)
-      return Nh;
+      return xh;
     const n = e > t ? e / t : t / e;
-    return Math.abs(n - 16 / 9) < Math.abs(n - 4 / 3) ? Ah : xh;
+    return Math.abs(n - 16 / 9) < Math.abs(n - 4 / 3) ? Dh : Ah;
   }
-  function ca(i, e) {
+  function da(i, e) {
     if (i)
-      return Fh(e);
+      return Uh(e);
     const {
       width: t,
       height: n
     } = e, s = t > n ? t / n : n / t;
-    return Math.abs(s - 16 / 9) < Math.abs(s - 4 / 3) ? Lh : Uh;
+    return Math.abs(s - 16 / 9) < Math.abs(s - 4 / 3) ? Nh : Lh;
   }
-  function Gi(i, e, t, n) {
+  function Ji(i, e, t, n) {
     const s = [];
     if (t.forEach((r, a) => {
-      if (a >= Es.length)
+      if (a >= ws.length)
         return;
       const o = Math.min(i, e), c = {
-        rid: Es[a],
+        rid: ws[a],
         scaleResolutionDownBy: Math.max(1, o / Math.min(r.width, r.height)),
         maxBitrate: r.encoding.maxBitrate
       }, l = n && r.encoding.maxFramerate ? Math.min(n, r.encoding.maxFramerate) : r.encoding.maxFramerate;
       l && (c.maxFramerate = l);
       const u = Mt() || a === 0;
       r.encoding.priority && u && (c.priority = r.encoding.priority, c.networkPriority = r.encoding.priority), s.push(c);
-    }), Ye() && pc() === "ios") {
+    }), Ye() && vc() === "ios") {
       let r;
       s.forEach((o) => {
         r ? o.maxFramerate && o.maxFramerate > r && (r = o.maxFramerate) : r = o.maxFramerate;
@@ -15737,7 +15691,7 @@ a=extmap-allow-mixed`) !== -1) {
     }
     return s;
   }
-  function da(i) {
+  function la(i) {
     if (i)
       return i.sort((e, t) => {
         const {
@@ -15748,7 +15702,7 @@ a=extmap-allow-mixed`) !== -1) {
         return n.maxBitrate > s.maxBitrate ? 1 : n.maxBitrate < s.maxBitrate ? -1 : n.maxBitrate === s.maxBitrate && n.maxFramerate && s.maxFramerate ? n.maxFramerate > s.maxFramerate ? 1 : -1 : 0;
       });
   }
-  class wc {
+  class _c {
     constructor(e) {
       const t = e.match(/^L(\d)T(\d)(h|_KEY|_KEY_SHIFT){0,1}$/);
       if (!t)
@@ -15766,11 +15720,11 @@ a=extmap-allow-mixed`) !== -1) {
       return "L".concat(this.spatial, "T").concat(this.temporal).concat((e = this.suffix) !== null && e !== void 0 ? e : "");
     }
   }
-  function Vh(i) {
-    return i.source === C.Source.ScreenShare || i.constraints.height && Pt(i.constraints.height) >= 1080 ? "maintain-resolution" : "balanced";
+  function jh(i) {
+    return i.source === E.Source.ScreenShare || i.constraints.height && Pt(i.constraints.height) >= 1080 ? "maintain-resolution" : "balanced";
   }
-  const Wh = 5e3;
-  class kn extends Ec {
+  const qh = 5e3;
+  class kn extends wc {
     get sender() {
       return this._sender;
     }
@@ -15785,7 +15739,7 @@ a=extmap-allow-mixed`) !== -1) {
      */
     constructor(e, t) {
       let n = arguments.length > 2 && arguments[2] !== void 0 ? arguments[2] : true, s = arguments.length > 3 ? arguments[3] : void 0;
-      super(e, C.Kind.Video, t, n, s), this.simulcastCodecs = /* @__PURE__ */ new Map(), this.degradationPreference = "balanced", this.isCpuConstrained = false, this.optimizeForPerformance = false, this.monitorSender = () => m(this, void 0, void 0, function* () {
+      super(e, E.Kind.Video, t, n, s), this.simulcastCodecs = /* @__PURE__ */ new Map(), this.degradationPreference = "balanced", this.isCpuConstrained = false, this.optimizeForPerformance = false, this.monitorSender = () => f(this, void 0, void 0, function* () {
         if (!this.sender) {
           this._currentBitrate = 0;
           return;
@@ -15805,7 +15759,7 @@ a=extmap-allow-mixed`) !== -1) {
           a.forEach((c, l) => {
             var u;
             const h = (u = this.prevStats) === null || u === void 0 ? void 0 : u.get(l);
-            d += gi(c, h);
+            d += vi(c, h);
           }), this._currentBitrate = d;
         }
         this.prevStats = a;
@@ -15817,12 +15771,12 @@ a=extmap-allow-mixed`) !== -1) {
     /* @internal */
     startMonitor(e) {
       var t;
-      if (this.signalClient = e, !Te())
+      if (this.signalClient = e, !Se())
         return;
       const n = (t = this.sender) === null || t === void 0 ? void 0 : t.getParameters();
       n && (this.encodings = n.encodings), !this.monitorInterval && (this.monitorInterval = setInterval(() => {
         this.monitorSender();
-      }, rr));
+      }, ar));
     }
     stop() {
       this._mediaStreamTrack.getConstraints(), this.simulcastCodecs.forEach((e) => {
@@ -15835,7 +15789,7 @@ a=extmap-allow-mixed`) !== -1) {
           get: () => super.pauseUpstream
         }
       });
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var t, n, s, r, a;
         yield e.pauseUpstream.call(this);
         try {
@@ -15860,7 +15814,7 @@ a=extmap-allow-mixed`) !== -1) {
           get: () => super.resumeUpstream
         }
       });
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var t, n, s, r, a;
         yield e.resumeUpstream.call(this);
         try {
@@ -15888,10 +15842,10 @@ a=extmap-allow-mixed`) !== -1) {
           get: () => super.mute
         }
       });
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         const t = yield this.muteLock.lock();
         try {
-          return this.isMuted ? (this.log.debug("Track already muted", this.logContext), this) : (this.source === C.Source.Camera && !this.isUserProvided && (this.log.debug("stopping camera track", this.logContext), this._mediaStreamTrack.stop()), yield e.mute.call(this), this);
+          return this.isMuted ? (this.log.debug("Track already muted", this.logContext), this) : (this.source === E.Source.Camera && !this.isUserProvided && (this.log.debug("stopping camera track", this.logContext), this._mediaStreamTrack.stop()), yield e.mute.call(this), this);
         } finally {
           t();
         }
@@ -15903,10 +15857,10 @@ a=extmap-allow-mixed`) !== -1) {
           get: () => super.unmute
         }
       });
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         const t = yield this.muteLock.lock();
         try {
-          return this.isMuted ? (this.source === C.Source.Camera && !this.isUserProvided && (this.log.debug("reacquiring camera track", this.logContext), yield this.restart(void 0, !0)), yield e.unmute.call(this), this) : (this.log.debug("Track already unmuted", this.logContext), this);
+          return this.isMuted ? (this.source === E.Source.Camera && !this.isUserProvided && (this.log.debug("reacquiring camera track", this.logContext), yield this.restart(void 0, !0)), yield e.unmute.call(this), this) : (this.log.debug("Track already unmuted", this.logContext), this);
         } finally {
           t();
         }
@@ -15918,7 +15872,7 @@ a=extmap-allow-mixed`) !== -1) {
         t.mediaStreamTrack.enabled = !e;
     }
     getSenderStats() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var e;
         if (!(!((e = this.sender) === null || e === void 0) && e.getStats))
           return [];
@@ -15957,18 +15911,18 @@ a=extmap-allow-mixed`) !== -1) {
     setPublishingQuality(e) {
       const t = [];
       for (let n = we.LOW; n <= we.HIGH; n += 1)
-        t.push(new Ws({
+        t.push(new Hs({
           quality: n,
           enabled: n <= e
         }));
       this.log.debug("setting publishing quality. max quality ".concat(e), this.logContext), this.setPublishingLayers(Fe(this.codec), t);
     }
     restartTrack(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var t, n, s, r, a;
         let o;
         if (e) {
-          const u = zs({
+          const u = Ys({
             video: e
           });
           typeof u.video != "boolean" && (o = u.video);
@@ -15991,6 +15945,66 @@ a=extmap-allow-mixed`) !== -1) {
             if (n) throw n.error;
           }
         }
+        yield this.onSenderTrackSwapped();
+      });
+    }
+    onSenderTrackSwapped() {
+      return f(this, void 0, void 0, function* () {
+        yield this.refreshSenderEncodings();
+      });
+    }
+    /**
+     * Recomputes encoding parameters for this track's senders based on the current
+     * MediaStreamTrack dimensions and reapplies them via setParameters. This is a no-op
+     * if the track hasn't been published yet or if the track is in performance-optimized
+     * mode (which manages its own encodings).
+     */
+    refreshSenderEncodings() {
+      return f(this, void 0, void 0, function* () {
+        var e;
+        if (!this.sender || !this.publishOptions || this.optimizeForPerformance)
+          return;
+        const t = yield this.senderLock.lock();
+        try {
+          let n;
+          try {
+            n = yield this.waitForDimensions();
+          } catch (a) {
+            this.log.warn("could not determine new track dimensions, skipping encoding recompute", Object.assign(Object.assign({}, this.logContext), {
+              error: a
+            }));
+            return;
+          }
+          if (this.lastEncodedDimensions && this.lastEncodedDimensions.width === n.width && this.lastEncodedDimensions.height === n.height)
+            return;
+          const s = this.source === E.Source.ScreenShare, r = ti(s, n.width, n.height, Object.assign({}, this.publishOptions));
+          yield this.applyEncodingsToSender(this.sender, r), this.encodings = r, this.lastEncodedDimensions = n;
+          for (const [a, o] of this.simulcastCodecs) {
+            if (!o.sender || ((e = o.sender.transport) === null || e === void 0 ? void 0 : e.state) === "closed" || !dc(a))
+              continue;
+            const d = Object.assign({}, this.publishOptions), c = Pc(this, a, d);
+            c && (yield this.applyEncodingsToSender(o.sender, c), o.encodings = c);
+          }
+        } catch (n) {
+          this.log.warn("failed to apply recomputed encodings", Object.assign(Object.assign({}, this.logContext), {
+            error: n
+          }));
+        } finally {
+          t();
+        }
+      });
+    }
+    applyEncodingsToSender(e, t) {
+      return f(this, void 0, void 0, function* () {
+        const n = e.getParameters();
+        !n.encodings || n.encodings.length !== t.length || (n.encodings.forEach((s, r) => {
+          if (s.active === false)
+            return;
+          const a = t[r];
+          a.scaleResolutionDownBy !== void 0 && (s.scaleResolutionDownBy = a.scaleResolutionDownBy), a.maxBitrate !== void 0 && (s.maxBitrate = a.maxBitrate), a.maxFramerate !== void 0 && (s.maxFramerate = a.maxFramerate), a.priority !== void 0 && (s.priority = a.priority, s.networkPriority = a.priority);
+        }), this.log.debug("updating sender encodings after track restart", Object.assign(Object.assign({}, this.logContext), {
+          encodings: n.encodings
+        })), yield e.setParameters(n));
       });
     }
     setProcessor(e) {
@@ -15999,14 +16013,14 @@ a=extmap-allow-mixed`) !== -1) {
           get: () => super.setProcessor
         }
       });
-      return m(this, arguments, void 0, function(n) {
+      return f(this, arguments, void 0, function(n) {
         var s = this;
         let r = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : true;
         return (function* () {
           var a, o, d, c, l, u;
           if (yield t.setProcessor.call(s, n, r), !((l = s.processor) === null || l === void 0) && l.processedTrack)
             try {
-              for (var h = !0, f = Ue(s.simulcastCodecs.values()), v; v = yield f.next(), a = v.done, !a; h = !0)
+              for (var h = !0, m = Ue(s.simulcastCodecs.values()), v; v = yield m.next(), a = v.done, !a; h = !0)
                 c = v.value, h = !1, yield (u = c.sender) === null || u === void 0 ? void 0 : u.replaceTrack(s.processor.processedTrack);
             } catch (g) {
               o = {
@@ -16014,7 +16028,7 @@ a=extmap-allow-mixed`) !== -1) {
               };
             } finally {
               try {
-                !h && !a && (d = f.return) && (yield d.call(f));
+                !h && !a && (d = m.return) && (yield d.call(m));
               } finally {
                 if (o) throw o.error;
               }
@@ -16023,7 +16037,7 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     setDegradationPreference(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         if (this.degradationPreference = e, this.sender)
           try {
             this.log.debug("setting degradationPreference to ".concat(e), this.logContext);
@@ -16053,7 +16067,7 @@ a=extmap-allow-mixed`) !== -1) {
       const n = this.simulcastCodecs.get(e);
       n && (n.sender = t, setTimeout(() => {
         this.subscribedCodecs && this.setPublishingCodecs(this.subscribedCodecs);
-      }, Wh));
+      }, qh));
     }
     /**
      * @internal
@@ -16061,7 +16075,7 @@ a=extmap-allow-mixed`) !== -1) {
      * been published
      */
     setPublishingCodecs(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var t, n, s, r, a, o, d;
         if (this.log.debug("setting publishing codecs", Object.assign(Object.assign({}, this.logContext), {
           codecs: e,
@@ -16086,7 +16100,7 @@ a=extmap-allow-mixed`) !== -1) {
                     c.push(l.codec);
                     break;
                   }
-              } else u.encodings && (this.log.debug("try setPublishingLayersForSender ".concat(l.codec), this.logContext), yield la(u.sender, u.encodings, l.qualities, this.senderLock, Fe(l.codec), this.log, this.logContext));
+              } else u.encodings && (this.log.debug("try setPublishingLayersForSender ".concat(l.codec), this.logContext), yield ua(u.sender, u.encodings, l.qualities, this.senderLock, Fe(l.codec), this.log, this.logContext));
             }
           }
         } catch (l) {
@@ -16108,7 +16122,7 @@ a=extmap-allow-mixed`) !== -1) {
      * Sets layers that should be publishing
      */
     setPublishingLayers(e, t) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         if (this.optimizeForPerformance) {
           this.log.info("skipping setPublishingLayers due to optimized publishing performance", Object.assign(Object.assign({}, this.logContext), {
             qualities: t
@@ -16117,7 +16131,7 @@ a=extmap-allow-mixed`) !== -1) {
         }
         this.log.debug("setting publishing layers", Object.assign(Object.assign({}, this.logContext), {
           qualities: t
-        })), !(!this.sender || !this.encodings) && (yield la(this.sender, this.encodings, t, this.senderLock, e, this.log, this.logContext));
+        })), !(!this.sender || !this.encodings) && (yield ua(this.sender, this.encodings, t, this.senderLock, e, this.log, this.logContext));
       });
     }
     /**
@@ -16125,7 +16139,7 @@ a=extmap-allow-mixed`) !== -1) {
      * @experimental
      */
     prioritizePerformance() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         if (!this.sender)
           throw new Error("sender not found");
         const e = yield this.senderLock.lock();
@@ -16159,13 +16173,13 @@ a=extmap-allow-mixed`) !== -1) {
           get: () => super.handleAppVisibilityChanged
         }
       });
-      return m(this, void 0, void 0, function* () {
-        yield e.handleAppVisibilityChanged.call(this), fc() && this.isInBackground && this.source === C.Source.Camera && (this._mediaStreamTrack.enabled = false);
+      return f(this, void 0, void 0, function* () {
+        yield e.handleAppVisibilityChanged.call(this), pc() && this.isInBackground && this.source === E.Source.Camera && (this._mediaStreamTrack.enabled = false);
       });
     }
   }
-  function la(i, e, t, n, s, r, a) {
-    return m(this, void 0, void 0, function* () {
+  function ua(i, e, t, n, s, r, a) {
+    return f(this, void 0, void 0, function* () {
       const o = yield n.lock();
       r.debug("setPublishingLayersForSender", Object.assign(Object.assign({}, a), {
         sender: i,
@@ -16186,12 +16200,12 @@ a=extmap-allow-mixed`) !== -1) {
           return;
         }
         let l = !1;
-        !1 && c[0].scalabilityMode || (s && t.some((f) => f.enabled) && t.forEach((f) => f.enabled = !0), c.forEach((h, f) => {
+        !1 && c[0].scalabilityMode || (s && t.some((m) => m.enabled) && t.forEach((m) => m.enabled = !0), c.forEach((h, m) => {
           var v;
           let g = (v = h.rid) !== null && v !== void 0 ? v : "";
           g === "" && (g = "q");
-          const T = Pc(g), k = t.find((w) => w.quality === T);
-          k && h.active !== k.enabled && (l = !0, h.active = k.enabled, r.debug("setting layer ".concat(k.quality, " to ").concat(h.active ? "enabled" : "disabled"), a), Mt() && (k.enabled ? (h.scaleResolutionDownBy = e[f].scaleResolutionDownBy, h.maxBitrate = e[f].maxBitrate, h.maxFrameRate = e[f].maxFrameRate) : (h.scaleResolutionDownBy = 4, h.maxBitrate = 10, h.maxFrameRate = 2)));
+          const T = Rc(g), k = t.find((S) => S.quality === T);
+          k && h.active !== k.enabled && (l = !0, h.active = k.enabled, r.debug("setting layer ".concat(k.quality, " to ").concat(h.active ? "enabled" : "disabled"), a), Mt() && (k.enabled ? (h.scaleResolutionDownBy = e[m].scaleResolutionDownBy, h.maxBitrate = e[m].maxBitrate, h.maxFrameRate = e[m].maxFrameRate) : (h.scaleResolutionDownBy = 4, h.maxBitrate = 10, h.maxFrameRate = 2)));
         })), l && (d.encodings = c, r.debug("setting encodings", Object.assign(Object.assign({}, a), {
           encodings: d.encodings
         })), yield i.setParameters(d));
@@ -16200,7 +16214,7 @@ a=extmap-allow-mixed`) !== -1) {
       }
     });
   }
-  function Pc(i) {
+  function Rc(i) {
     switch (i) {
       case "f":
         return we.HIGH;
@@ -16212,7 +16226,7 @@ a=extmap-allow-mixed`) !== -1) {
         return we.HIGH;
     }
   }
-  function ua(i, e, t, n) {
+  function ha(i, e, t, n) {
     if (!t)
       return [new ut({
         quality: we.HIGH,
@@ -16222,7 +16236,7 @@ a=extmap-allow-mixed`) !== -1) {
         ssrc: 0
       })];
     if (n) {
-      const s = t[0].scalabilityMode, r = new wc(s), a = [], o = r.suffix == "h" ? 1.5 : 2, d = r.suffix == "h" ? 2 : 3;
+      const s = t[0].scalabilityMode, r = new _c(s), a = [], o = r.suffix == "h" ? 1.5 : 2, d = r.suffix == "h" ? 2 : 3;
       for (let c = 0; c < r.spatial; c += 1)
         a.push(new ut({
           quality: Math.min(we.HIGH, r.spatial - 1) - c,
@@ -16236,7 +16250,7 @@ a=extmap-allow-mixed`) !== -1) {
     return t.map((s) => {
       var r, a, o;
       const d = (r = s.scaleResolutionDownBy) !== null && r !== void 0 ? r : 1;
-      let c = Pc((a = s.rid) !== null && a !== void 0 ? a : "");
+      let c = Rc((a = s.rid) !== null && a !== void 0 ? a : "");
       return new ut({
         quality: c,
         width: Math.ceil(i / d),
@@ -16246,7 +16260,7 @@ a=extmap-allow-mixed`) !== -1) {
       });
     });
   }
-  const ha = "_lossy", fa = "_reliable", ma = "_data_track", Hh = 2 * 1e3, Ji = "leave-reconnect", Kh = 3e4, Gh = 8 * 1024, Jh = 256 * 1024, zh = 3, Yh = 3;
+  const fa = "_lossy", ma = "_reliable", pa = "_data_track", Vh = 2 * 1e3, zi = "leave-reconnect", Wh = 3e4, Hh = 8 * 1024, Kh = 256 * 1024, Gh = 3, Jh = 3;
   var _e;
   (function(i) {
     i[i.New = 0] = "New", i[i.Connected = 1] = "Connected", i[i.Disconnected = 2] = "Disconnected", i[i.Reconnecting = 3] = "Reconnecting", i[i.Closed = 4] = "Closed";
@@ -16255,7 +16269,7 @@ a=extmap-allow-mixed`) !== -1) {
   (function(i) {
     i[i.RELIABLE = 0] = "RELIABLE", i[i.LOSSY = 1] = "LOSSY", i[i.DATA_TRACK_LOSSY = 2] = "DATA_TRACK_LOSSY";
   })(B || (B = {}));
-  class Qh extends Ie.EventEmitter {
+  class zh extends Ie.EventEmitter {
     get isClosed() {
       return this._isClosed;
     }
@@ -16267,7 +16281,7 @@ a=extmap-allow-mixed`) !== -1) {
     }
     constructor(e) {
       var t;
-      super(), this.options = e, this.rtcConfig = {}, this.peerConnectionTimeout = ir.peerConnectionTimeout, this.fullReconnectOnNext = false, this.latestRemoteOfferId = 0, this.subscriberPrimary = false, this.pcState = _e.New, this._isClosed = true, this._isNewlyCreated = true, this.pendingTrackResolvers = {}, this.reconnectAttempts = 0, this.reconnectStart = 0, this.attemptingReconnect = false, this.joinAttempts = 0, this.maxJoinAttempts = 1, this.shouldFailNext = false, this.shouldFailOnV1Path = false, this.log = U, this.reliableDataSequence = 1, this.reliableMessageBuffer = new Zr(), this.reliableReceivedState = new ph(Kh), this.lossyDataStatCurrentBytes = 0, this.lossyDataStatByterate = 0, this.lossyDataDropCount = 0, this.midToTrackId = {}, this.isWaitingForNetworkReconnect = false, this.handleDataChannel = (n) => m(this, [n], void 0, function(s) {
+      super(), this.options = e, this.rtcConfig = {}, this.peerConnectionTimeout = sr.peerConnectionTimeout, this.fullReconnectOnNext = false, this.latestRemoteOfferId = 0, this.subscriberPrimary = false, this.pcState = _e.New, this._isClosed = true, this._isNewlyCreated = true, this.pendingTrackResolvers = {}, this.reconnectAttempts = 0, this.reconnectStart = 0, this.attemptingReconnect = false, this.joinAttempts = 0, this.maxJoinAttempts = 1, this.shouldFailNext = false, this.shouldFailOnV1Path = false, this.log = U, this.reliableDataSequence = 1, this.reliableMessageBuffer = new ea(), this.reliableReceivedState = new gh(Wh), this.lossyDataStatCurrentBytes = 0, this.lossyDataStatByterate = 0, this.lossyDataDropCount = 0, this.midToTrackId = {}, this.isWaitingForNetworkReconnect = false, this.bufferStatusLowClosingFuture = new be(), this.handleDataChannel = (n) => f(this, [n], void 0, function(s) {
         var r = this;
         let {
           channel: a
@@ -16276,17 +16290,17 @@ a=extmap-allow-mixed`) !== -1) {
           if (!a)
             return;
           let o;
-          if (a.label === fa)
+          if (a.label === ma)
             r.reliableDCSub = a, o = r.handleDataMessage;
-          else if (a.label === ha)
+          else if (a.label === fa)
             r.lossyDCSub = a, o = r.handleDataMessage;
-          else if (a.label === ma)
+          else if (a.label === pa)
             r.dataTrackDCSub = a, o = r.handleDataTrackMessage;
           else
             return;
           r.log.debug("on data channel ".concat(a.id, ", ").concat(a.label), r.logContext), a.onmessage = o;
         })();
-      }), this.handleDataMessage = (n) => m(this, void 0, void 0, function* () {
+      }), this.handleDataMessage = (n) => f(this, void 0, void 0, function* () {
         var s, r, a, o, d;
         const c = yield this.dataProcessLock.lock();
         try {
@@ -16309,24 +16323,24 @@ a=extmap-allow-mixed`) !== -1) {
             this.reliableReceivedState.set(u.participantSid, u.sequence);
           }
           if (((s = u.value) === null || s === void 0 ? void 0 : s.case) === "speaker")
-            this.emit(_.ActiveSpeakersUpdate, u.value.value.speakers);
+            this.emit(P.ActiveSpeakersUpdate, u.value.value.speakers);
           else if (((r = u.value) === null || r === void 0 ? void 0 : r.case) === "encryptedPacket") {
             if (!this.e2eeManager) {
               this.log.error("Received encrypted packet but E2EE not set up", this.logContext);
               return;
             }
-            const h = yield (a = this.e2eeManager) === null || a === void 0 ? void 0 : a.handleEncryptedData(u.value.value.encryptedValue, u.value.value.iv, u.participantIdentity, u.value.value.keyIndex), f = $a.fromBinary(h.payload), v = new ge({
-              value: f.value,
+            const h = yield (a = this.e2eeManager) === null || a === void 0 ? void 0 : a.handleEncryptedData(u.value.value.encryptedValue, u.value.value.iv, u.participantIdentity, u.value.value.keyIndex), m = Za.fromBinary(h.payload), v = new ge({
+              value: m.value,
               participantIdentity: u.participantIdentity,
               participantSid: u.participantSid
             });
-            ((o = v.value) === null || o === void 0 ? void 0 : o.case) === "user" && pa(v, v.value.value), this.emit(_.DataPacketReceived, v, u.value.value.encryptionType);
+            ((o = v.value) === null || o === void 0 ? void 0 : o.case) === "user" && ga(v, v.value.value), this.emit(P.DataPacketReceived, v, u.value.value.encryptionType);
           } else
-            ((d = u.value) === null || d === void 0 ? void 0 : d.case) === "user" && pa(u, u.value.value), this.emit(_.DataPacketReceived, u, J.NONE);
+            ((d = u.value) === null || d === void 0 ? void 0 : d.case) === "user" && ga(u, u.value.value), this.emit(P.DataPacketReceived, u, J.NONE);
         } finally {
           c();
         }
-      }), this.handleDataTrackMessage = (n) => m(this, void 0, void 0, function* () {
+      }), this.handleDataTrackMessage = (n) => f(this, void 0, void 0, function* () {
         let s;
         if (n.data instanceof ArrayBuffer)
           s = n.data;
@@ -16359,7 +16373,7 @@ a=extmap-allow-mixed`) !== -1) {
           return;
         this.log.warn("".concat(n, " disconnected"), this.logContext), this.reconnectAttempts === 0 && (this.reconnectStart = Date.now());
         const r = (d) => {
-          this.log.warn("could not recover connection after ".concat(this.reconnectAttempts, " attempts, ").concat(d, "ms. giving up"), this.logContext), this.emit(_.Disconnected), this.close();
+          this.log.warn("could not recover connection after ".concat(this.reconnectAttempts, " attempts, ").concat(d, "ms. giving up"), this.logContext), this.emit(P.Disconnected), this.close();
         }, a = Date.now() - this.reconnectStart;
         let o = this.getNextRetryDelay({
           elapsedMs: a,
@@ -16369,33 +16383,33 @@ a=extmap-allow-mixed`) !== -1) {
           r(a);
           return;
         }
-        n === Ji && (o = 0), this.log.debug("reconnecting in ".concat(o, "ms"), this.logContext), this.clearReconnectTimeout(), this.token && this.regionUrlProvider && this.regionUrlProvider.updateToken(this.token), this.reconnectTimeout = se.setTimeout(() => this.attemptReconnect(s).finally(() => this.reconnectTimeout = void 0), o);
+        n === zi && (o = 0), this.log.debug("reconnecting in ".concat(o, "ms"), this.logContext), this.clearReconnectTimeout(), this.token && this.emit(P.TokenRefreshed, this.token), this.reconnectTimeout = se.setTimeout(() => this.attemptReconnect(s).finally(() => this.reconnectTimeout = void 0), o);
       }, this.waitForRestarted = () => new Promise((n, s) => {
         this.pcState === _e.Connected && n();
         const r = () => {
-          this.off(_.Disconnected, a), n();
+          this.off(P.Disconnected, a), n();
         }, a = () => {
-          this.off(_.Restarted, r), s();
+          this.off(P.Restarted, r), s();
         };
-        this.once(_.Restarted, r), this.once(_.Disconnected, a);
+        this.once(P.Restarted, r), this.once(P.Disconnected, a);
       }), this.updateAndEmitDCBufferStatus = (n) => {
         if (n === B.RELIABLE) {
           const r = this.dataChannelForKind(n);
           r && this.reliableMessageBuffer.alignBufferedAmount(r.bufferedAmount);
         }
         const s = this.isBufferStatusLow(n);
-        typeof s < "u" && s !== this.dcBufferStatus.get(n) && (this.dcBufferStatus.set(n, s), this.emit(_.DCBufferStatusChanged, s, n));
+        typeof s < "u" && s !== this.dcBufferStatus.get(n) && (this.dcBufferStatus.set(n, s), this.emit(P.DCBufferStatusChanged, s, n));
       }, this.isBufferStatusLow = (n) => {
         const s = this.dataChannelForKind(n);
         if (s)
           return s.bufferedAmount <= s.bufferedAmountLowThreshold;
-      }, this.handleBrowserOnLine = () => m(this, void 0, void 0, function* () {
+      }, this.handleBrowserOnLine = () => f(this, void 0, void 0, function* () {
         !this.url || !(yield fetch(bn(this.url), {
           method: "HEAD"
         }).then((s) => s.ok).catch(() => false)) || (this.log.info("detected network reconnected"), // in case the engine is currently reconnecting, attempt a reconnect immediately after the browser state has changed to 'onLine'
         (this.client.currentState === K.RECONNECTING || // also if the browser went offline before and the engine still thinks it's in a connected state, treat it as a network interruption that we haven't noticed yet
-        this.isWaitingForNetworkReconnect && this.client.currentState === K.CONNECTED) && (this.clearReconnectTimeout(), this.attemptReconnect(vt.RR_SIGNAL_DISCONNECTED), this.isWaitingForNetworkReconnect = false));
-      }), this.handleBrowserOffline = () => m(this, void 0, void 0, function* () {
+        this.isWaitingForNetworkReconnect && this.client.currentState === K.CONNECTED) && (this.clearReconnectTimeout(), this.attemptReconnect(bt.RR_SIGNAL_DISCONNECTED), this.isWaitingForNetworkReconnect = false));
+      }), this.handleBrowserOffline = () => f(this, void 0, void 0, function* () {
         if (this.url)
           try {
             yield Promise.race([
@@ -16411,7 +16425,11 @@ a=extmap-allow-mixed`) !== -1) {
       }), this.log = Ee((t = e.loggerName) !== null && t !== void 0 ? t : fe.Engine), this.loggerOptions = {
         loggerName: e.loggerName,
         loggerContextCb: () => this.logContext
-      }, this.client = new Zs(void 0, this.loggerOptions), this.client.signalLatency = this.options.expSignalLatency, this.reconnectPolicy = this.options.reconnectPolicy, this.closingLock = new ce(), this.dataProcessLock = new ce(), this.dcBufferStatus = /* @__PURE__ */ new Map([[B.RELIABLE, true], [B.LOSSY, true], [B.DATA_TRACK_LOSSY, true]]), this.client.onParticipantUpdate = (n) => this.emit(_.ParticipantUpdate, n), this.client.onConnectionQuality = (n) => this.emit(_.ConnectionQualityUpdate, n), this.client.onRoomUpdate = (n) => this.emit(_.RoomUpdate, n), this.client.onSubscriptionError = (n) => this.emit(_.SubscriptionError, n), this.client.onSubscriptionPermissionUpdate = (n) => this.emit(_.SubscriptionPermissionUpdate, n), this.client.onSpeakersChanged = (n) => this.emit(_.SpeakersChanged, n), this.client.onStreamStateUpdate = (n) => this.emit(_.StreamStateChanged, n), this.client.onRequestResponse = (n) => this.emit(_.SignalRequestResponse, n), this.client.onParticipantUpdate = (n) => this.emit(_.ParticipantUpdate, n), this.client.onJoined = (n) => this.emit(_.Joined, n);
+      }, this.client = new er(void 0, this.loggerOptions), this.client.signalLatency = this.options.expSignalLatency, this.reconnectPolicy = this.options.reconnectPolicy, this.closingLock = new ce(), this.dataProcessLock = new ce(), this.dcBufferStatus = /* @__PURE__ */ new Map([[B.RELIABLE, true], [B.LOSSY, true], [B.DATA_TRACK_LOSSY, true]]), this.client.onParticipantUpdate = (n) => this.emit(P.ParticipantUpdate, n), this.client.onConnectionQuality = (n) => this.emit(P.ConnectionQualityUpdate, n), this.client.onRoomUpdate = (n) => this.emit(P.RoomUpdate, n), this.client.onSubscriptionError = (n) => this.emit(P.SubscriptionError, n), this.client.onSubscriptionPermissionUpdate = (n) => this.emit(P.SubscriptionPermissionUpdate, n), this.client.onSpeakersChanged = (n) => this.emit(P.SpeakersChanged, n), this.client.onStreamStateUpdate = (n) => this.emit(P.StreamStateChanged, n), this.client.onRequestResponse = (n) => this.emit(P.SignalRequestResponse, n), this.client.onParticipantUpdate = (n) => this.emit(P.ParticipantUpdate, n), this.client.onJoined = (n) => this.emit(P.Joined, n), this.on(P.Closing, () => {
+        var n, s;
+        (s = (n = this.bufferStatusLowClosingFuture).reject) === null || s === void 0 || s.call(n, new X("engine closed"));
+      }), this.bufferStatusLowClosingFuture.promise.catch(() => {
+      });
     }
     /** @internal */
     get logContext() {
@@ -16424,42 +16442,41 @@ a=extmap-allow-mixed`) !== -1) {
       };
     }
     join(e, t, n, s) {
-      return m(this, arguments, void 0, function(r, a, o, d) {
+      return f(this, arguments, void 0, function(r, a, o, d) {
         var c = this;
         let l = arguments.length > 4 && arguments[4] !== void 0 ? arguments[4] : false;
         return (function* () {
-          var u, h, f, v, g, T;
+          var u, h, m, v, g, T;
           c._isNewlyCreated = false, c.url = r, c.token = a, c.signalOpts = o, c.maxJoinAttempts = o.maxRetries;
           try {
             c.joinAttempts += 1, c.setupSignalClientCallbacks();
             let k;
-            if (!l && ks()) {
-              c.pcManager || (yield c.configure(), c.createDataChannels(), c.addMediaSections(zh, Yh));
+            if (!l && Ts()) {
+              c.pcManager || (yield c.configure(), c.createDataChannels(), c.addMediaSections(Gh, Jh));
               const b = yield (u = c.pcManager) === null || u === void 0 ? void 0 : u.publisher.createInitialOffer();
-              b && (k = Tt(b.offer, b.offerId));
+              b && (k = St(b.offer, b.offerId));
             }
             if (d != null && d.aborted)
               throw L.cancelled("Connection aborted");
             if (!l && c.shouldFailOnV1Path)
               throw c.shouldFailOnV1Path = !1, L.serviceNotFound("Simulated v1 path failure", "v0-rtc");
-            U.warn("joining signal with ", r);
-            const w = yield c.client.join(r, a, o, d, l, k);
-            c._isClosed = !1, c.latestJoinResponse = w, c.participantSid = (h = w.participant) === null || h === void 0 ? void 0 : h.sid, c.subscriberPrimary = w.subscriberPrimary, !l && ks() ? (f = c.pcManager) === null || f === void 0 || f.updateConfiguration(c.makeRTCConfiguration(w)) : (c.pcManager || (yield c.configure(w, !l)), (!c.subscriberPrimary || w.fastPublish) && c.negotiate().catch((b) => {
+            const S = yield c.client.join(r, a, o, d, l, k);
+            c._isClosed = !1, c.latestJoinResponse = S, c.participantSid = (h = S.participant) === null || h === void 0 ? void 0 : h.sid, c.subscriberPrimary = S.subscriberPrimary, !l && Ts() ? (m = c.pcManager) === null || m === void 0 || m.updateConfiguration(c.makeRTCConfiguration(S)) : (c.pcManager || (yield c.configure(S, !l)), (!c.subscriberPrimary || S.fastPublish) && c.negotiate().catch((b) => {
               U.error(b, c.logContext);
-            })), c.registerOnLineListener(), c.clientConfiguration = w.clientConfiguration, c.emit(_.SignalConnected, w);
-            let O = w.serverInfo;
+            })), c.registerOnLineListener(), c.clientConfiguration = S.clientConfiguration, c.emit(P.SignalConnected, S);
+            let O = S.serverInfo;
             return O || (O = {
-              version: w.serverVersion,
-              region: w.serverRegion
+              version: S.serverVersion,
+              region: S.serverRegion
             }), c.log.debug("connected to Livekit Server ".concat(Object.entries(O).map((b) => {
-              let [y, S] = b;
-              return "".concat(y, ": ").concat(S);
+              let [y, C] = b;
+              return "".concat(y, ": ").concat(C);
             }).join(", ")), {
-              room: (v = w.room) === null || v === void 0 ? void 0 : v.name,
-              roomSid: (g = w.room) === null || g === void 0 ? void 0 : g.sid,
-              identity: (T = w.participant) === null || T === void 0 ? void 0 : T.identity
+              room: (v = S.room) === null || v === void 0 ? void 0 : v.name,
+              roomSid: (g = S.room) === null || g === void 0 ? void 0 : g.sid,
+              identity: (T = S.participant) === null || T === void 0 ? void 0 : T.identity
             }), {
-              joinResponse: w,
+              joinResponse: S,
               serverInfo: O
             };
           } catch (k) {
@@ -16476,35 +16493,38 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     close() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         const e = yield this.closingLock.lock();
         if (this.isClosed) {
           e();
           return;
         }
         try {
-          this._isClosed = !0, this.joinAttempts = 0, this.emit(_.Closing), this.removeAllListeners(), this.deregisterOnLineListener(), this.clearPendingReconnect(), this.cleanupLossyDataStats(), yield this.cleanupPeerConnections(), yield this.cleanupClient();
+          this._isClosed = !0, this.joinAttempts = 0, this.emit(P.Closing), this.removeAllListeners(), this.deregisterOnLineListener(), this.clearPendingReconnect(), this.cleanupLossyDataStats(), yield this.cleanupPeerConnections(), yield this.cleanupClient();
         } finally {
           e();
         }
       });
     }
     cleanupPeerConnections() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var e;
         yield (e = this.pcManager) === null || e === void 0 ? void 0 : e.close(), this.pcManager = void 0;
         const t = (n) => {
           n && (n.close(), n.onbufferedamountlow = null, n.onclose = null, n.onclosing = null, n.onerror = null, n.onmessage = null, n.onopen = null);
         };
-        t(this.lossyDC), t(this.lossyDCSub), t(this.reliableDC), t(this.reliableDCSub), t(this.dataTrackDC), t(this.dataTrackDCSub), this.lossyDC = void 0, this.lossyDCSub = void 0, this.reliableDC = void 0, this.reliableDCSub = void 0, this.dataTrackDC = void 0, this.dataTrackDCSub = void 0, this.reliableMessageBuffer = new Zr(), this.reliableDataSequence = 1, this.reliableReceivedState.clear();
+        t(this.lossyDC), t(this.lossyDCSub), t(this.reliableDC), t(this.reliableDCSub), t(this.dataTrackDC), t(this.dataTrackDCSub), this.lossyDC = void 0, this.lossyDCSub = void 0, this.reliableDC = void 0, this.reliableDCSub = void 0, this.dataTrackDC = void 0, this.dataTrackDCSub = void 0, this.reliableMessageBuffer = new ea(), this.reliableDataSequence = 1, this.reliableReceivedState.clear();
       });
     }
     cleanupLossyDataStats() {
       this.lossyDataStatByterate = 0, this.lossyDataStatCurrentBytes = 0, this.lossyDataStatInterval && (clearInterval(this.lossyDataStatInterval), this.lossyDataStatInterval = void 0), this.lossyDataDropCount = 0;
     }
     cleanupClient() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         yield this.client.close(), this.client.resetCallbacks();
+        for (const e of Object.keys(this.pendingTrackResolvers))
+          this.pendingTrackResolvers[e].reject();
+        this.pendingTrackResolvers = {};
       });
     }
     addTrack(e) {
@@ -16554,46 +16574,46 @@ a=extmap-allow-mixed`) !== -1) {
       return (e = this.reliableDCSub) === null || e === void 0 ? void 0 : e.readyState;
     }
     getConnectedServerAddress() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var e;
         return (e = this.pcManager) === null || e === void 0 ? void 0 : e.getConnectedAddress();
       });
     }
     /* @internal */
-    setRegionUrlProvider(e) {
-      this.regionUrlProvider = e;
+    setRegionStrategy(e) {
+      this.regionStrategy = e;
     }
     configure(e, t) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var n;
-        if (!(this.pcManager && this.pcManager.currentState !== X.NEW)) {
+        if (!(this.pcManager && this.pcManager.currentState !== $.NEW)) {
           if (e) {
             this.participantSid = (n = e.participant) === null || n === void 0 ? void 0 : n.sid;
             const s = this.makeRTCConfiguration(e);
-            this.pcManager = new aa(t ? "publisher-only" : e.subscriberPrimary ? "subscriber-primary" : "publisher-primary", this.loggerOptions, s);
+            this.pcManager = new oa(t ? "publisher-only" : e.subscriberPrimary ? "subscriber-primary" : "publisher-primary", this.loggerOptions, s);
           } else {
             const s = this.makeRTCConfiguration();
-            this.pcManager = new aa("publisher-only", this.loggerOptions, s);
+            this.pcManager = new oa("publisher-only", this.loggerOptions, s);
           }
-          this.emit(_.TransportsCreated, this.pcManager.publisher, this.pcManager.subscriber), this.pcManager.onIceCandidate = (s, r) => {
+          this.emit(P.TransportsCreated, this.pcManager.publisher, this.pcManager.subscriber), this.pcManager.onIceCandidate = (s, r) => {
             this.client.sendIceCandidate(s, r);
           }, this.pcManager.onPublisherOffer = (s, r) => {
             this.client.sendOffer(s, r);
-          }, this.pcManager.onDataChannel = this.handleDataChannel, this.pcManager.onStateChange = (s, r, a) => m(this, void 0, void 0, function* () {
-            if (this.log.debug("primary PC state changed ".concat(s), this.logContext), ["closed", "disconnected", "failed"].includes(r) && (this.publisherConnectionPromise = void 0), s === X.CONNECTED) {
+          }, this.pcManager.onDataChannel = this.handleDataChannel, this.pcManager.onStateChange = (s, r, a) => f(this, void 0, void 0, function* () {
+            if (this.log.debug("primary PC state changed ".concat(s), this.logContext), ["closed", "disconnected", "failed"].includes(r) && (this.publisherConnectionPromise = void 0), s === $.CONNECTED) {
               const c = this.pcState === _e.New;
-              this.pcState = _e.Connected, c && this.emit(_.Connected, this.latestJoinResponse);
-            } else s === X.FAILED && (this.pcState === _e.Connected || this.pcState === _e.Reconnecting) && (this.pcState = _e.Disconnected, this.handleDisconnect("peerconnection failed", a === "failed" ? vt.RR_SUBSCRIBER_FAILED : vt.RR_PUBLISHER_FAILED));
-            const o = this.client.isDisconnected || this.client.currentState === K.RECONNECTING, d = [X.FAILED, X.CLOSING, X.CLOSED].includes(s);
-            o && d && !this._isClosed && this.emit(_.Offline);
+              this.pcState = _e.Connected, c && this.emit(P.Connected, this.latestJoinResponse);
+            } else s === $.FAILED && (this.pcState === _e.Connected || this.pcState === _e.Reconnecting) && (this.pcState = _e.Disconnected, this.handleDisconnect("peerconnection failed", a === "failed" ? bt.RR_SUBSCRIBER_FAILED : bt.RR_PUBLISHER_FAILED));
+            const o = this.client.isDisconnected || this.client.currentState === K.RECONNECTING, d = [$.FAILED, $.CLOSING, $.CLOSED].includes(s);
+            o && d && !this._isClosed && this.emit(P.Offline);
           }), this.pcManager.onTrack = (s) => {
-            s.streams.length !== 0 && this.emit(_.MediaTrackAdded, s.track, s.streams[0], s.receiver);
+            s.streams.length !== 0 && this.emit(P.MediaTrackAdded, s.track, s.streams[0], s.receiver);
           };
         }
       });
     }
     setupSignalClientCallbacks() {
-      this.client.onAnswer = (e, t, n) => m(this, void 0, void 0, function* () {
+      this.client.onAnswer = (e, t, n) => f(this, void 0, void 0, function* () {
         this.pcManager && (this.log.debug("received server answer", Object.assign(Object.assign({}, this.logContext), {
           RTCSdpType: e.type,
           sdp: e.sdp,
@@ -16604,7 +16624,7 @@ a=extmap-allow-mixed`) !== -1) {
           candidate: e,
           target: t
         })), this.pcManager.addIceCandidate(e, t));
-      }, this.client.onOffer = (e, t, n) => m(this, void 0, void 0, function* () {
+      }, this.client.onOffer = (e, t, n) => f(this, void 0, void 0, function* () {
         if (this.latestRemoteOfferId = t, !this.pcManager)
           return;
         this.midToTrackId = n;
@@ -16626,45 +16646,40 @@ a=extmap-allow-mixed`) !== -1) {
         } = this.pendingTrackResolvers[e.cid];
         delete this.pendingTrackResolvers[e.cid], n(e.track);
       }, this.client.onLocalTrackUnpublished = (e) => {
-        this.emit(_.LocalTrackUnpublished, e);
+        this.emit(P.LocalTrackUnpublished, e);
       }, this.client.onLocalTrackSubscribed = (e) => {
-        this.emit(_.LocalTrackSubscribed, e);
+        this.emit(P.LocalTrackSubscribed, e);
       }, this.client.onTokenRefresh = (e) => {
-        var t;
-        this.token = e, (t = this.regionUrlProvider) === null || t === void 0 || t.updateToken(e);
+        this.token = e, this.emit(P.TokenRefreshed, e);
       }, this.client.onRemoteMuteChanged = (e, t) => {
-        this.emit(_.RemoteMute, e, t);
+        this.emit(P.RemoteMute, e, t);
       }, this.client.onSubscribedQualityUpdate = (e) => {
-        this.emit(_.SubscribedQualityUpdate, e);
+        this.emit(P.SubscribedQualityUpdate, e);
       }, this.client.onRoomMoved = (e) => {
         var t;
-        this.participantSid = (t = e.participant) === null || t === void 0 ? void 0 : t.sid, this.latestJoinResponse && (this.latestJoinResponse.room = e.room), this.emit(_.RoomMoved, e);
+        this.participantSid = (t = e.participant) === null || t === void 0 ? void 0 : t.sid, this.latestJoinResponse && (this.latestJoinResponse.room = e.room), this.emit(P.RoomMoved, e);
       }, this.client.onMediaSectionsRequirement = (e) => {
         this.addMediaSections(e.numAudios, e.numVideos), this.negotiate();
       }, this.client.onPublishDataTrackResponse = (e) => {
-        this.emit(_.PublishDataTrackResponse, e);
+        this.emit(P.PublishDataTrackResponse, e);
       }, this.client.onUnPublishDataTrackResponse = (e) => {
-        this.emit(_.UnPublishDataTrackResponse, e);
+        this.emit(P.UnPublishDataTrackResponse, e);
       }, this.client.onDataTrackSubscriberHandles = (e) => {
-        this.emit(_.DataTrackSubscriberHandles, e);
+        this.emit(P.DataTrackSubscriberHandles, e);
       }, this.client.onClose = () => {
-        this.handleDisconnect("signal", vt.RR_SIGNAL_DISCONNECTED);
+        this.handleDisconnect("signal", bt.RR_SIGNAL_DISCONNECTED);
       }, this.client.onLeave = (e) => {
         switch (this.log.debug("client leave request", Object.assign(Object.assign({}, this.logContext), {
           reason: e == null ? void 0 : e.reason
-        })), e.regions && this.regionUrlProvider && (this.log.debug("updating regions", this.logContext), this.regionUrlProvider.setServerReportedRegions({
-          updatedAtInMs: Date.now(),
-          maxAgeInMs: Sc,
-          regionSettings: e.regions
-        })), e.action) {
+        })), e.regions && (this.log.debug("updating regions", this.logContext), this.emit(P.ServerRegionsReported, e.regions)), e.action) {
           case Bt.DISCONNECT:
-            this.emit(_.Disconnected, e == null ? void 0 : e.reason), this.close();
+            this.emit(P.Disconnected, e == null ? void 0 : e.reason), this.close();
             break;
           case Bt.RECONNECT:
-            this.fullReconnectOnNext = true, this.handleDisconnect(Ji);
+            this.fullReconnectOnNext = true, this.handleDisconnect(zi);
             break;
           case Bt.RESUME:
-            this.handleDisconnect(Ji);
+            this.handleDisconnect(zi);
         }
       };
     }
@@ -16695,12 +16710,12 @@ a=extmap-allow-mixed`) !== -1) {
         (s = this.pcManager) === null || s === void 0 || s.addPublisherTransceiverOfKind("video", r);
     }
     createDataChannels() {
-      this.pcManager && (this.lossyDC && (this.lossyDC.onmessage = null, this.lossyDC.onerror = null), this.reliableDC && (this.reliableDC.onmessage = null, this.reliableDC.onerror = null), this.dataTrackDC && (this.dataTrackDC.onmessage = null, this.dataTrackDC.onerror = null), this.lossyDC = this.pcManager.createPublisherDataChannel(ha, {
+      this.pcManager && (this.lossyDC && (this.lossyDC.onmessage = null, this.lossyDC.onerror = null), this.reliableDC && (this.reliableDC.onmessage = null, this.reliableDC.onerror = null), this.dataTrackDC && (this.dataTrackDC.onmessage = null, this.dataTrackDC.onerror = null), this.lossyDC = this.pcManager.createPublisherDataChannel(fa, {
         ordered: false,
         maxRetransmits: 0
-      }), this.reliableDC = this.pcManager.createPublisherDataChannel(fa, {
+      }), this.reliableDC = this.pcManager.createPublisherDataChannel(ma, {
         ordered: true
-      }), this.dataTrackDC = this.pcManager.createPublisherDataChannel(ma, {
+      }), this.dataTrackDC = this.pcManager.createPublisherDataChannel(pa, {
         ordered: false,
         maxRetransmits: 0
       }), this.lossyDC.onmessage = this.handleDataMessage, this.reliableDC.onmessage = this.handleDataMessage, this.dataTrackDC.onmessage = this.handleDataTrackMessage, this.lossyDC.onerror = this.handleDataError, this.reliableDC.onerror = this.handleDataError, this.dataTrackDC.onerror = this.handleDataError, this.lossyDC.bufferedAmountLowThreshold = 65535, this.reliableDC.bufferedAmountLowThreshold = 65535, this.dataTrackDC.bufferedAmountLowThreshold = 65535, this.lossyDC.onbufferedamountlow = () => this.handleBufferedAmountLow(B.LOSSY), this.reliableDC.onbufferedamountlow = () => this.handleBufferedAmountLow(B.RELIABLE), this.dataTrackDC.onbufferedamountlow = () => this.handleBufferedAmountLow(B.DATA_TRACK_LOSSY), this.cleanupLossyDataStats(), this.lossyDataStatInterval = setInterval(() => {
@@ -16708,34 +16723,34 @@ a=extmap-allow-mixed`) !== -1) {
         const e = this.dataChannelForKind(B.LOSSY);
         if (e) {
           const t = this.lossyDataStatByterate / 10;
-          e.bufferedAmountLowThreshold = Math.min(Math.max(t, Gh), Jh);
+          e.bufferedAmountLowThreshold = Math.min(Math.max(t, Hh), Kh);
         }
       }, 1e3));
     }
     createSender(e, t, n) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         if ($n())
           return yield this.createTransceiverRTCRtpSender(e, t, n);
-        if (vs())
+        if (bs())
           return this.log.warn("using add-track fallback", this.logContext), yield this.createRTCRtpSender(e.mediaStreamTrack);
-        throw new Q("Required webRTC APIs not supported on this device");
+        throw new X("Required webRTC APIs not supported on this device");
       });
     }
     createSimulcastSender(e, t, n, s) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         if ($n())
           return this.createSimulcastTransceiverSender(e, t, n, s);
-        if (vs())
+        if (bs())
           return this.log.debug("using add-track fallback", this.logContext), this.createRTCRtpSender(e.mediaStreamTrack);
-        throw new Q("Cannot stream on this device");
+        throw new X("Cannot stream on this device");
       });
     }
     createTransceiverRTCRtpSender(e, t, n) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         if (!this.pcManager)
-          throw new Q("publisher is closed");
+          throw new X("publisher is closed");
         const s = [];
-        e.mediaStream && s.push(e.mediaStream), pt(e) && (e.codec = t.videoCodec);
+        e.mediaStream && s.push(e.mediaStream), gt(e) && (e.codec = t.videoCodec);
         const r = {
           direction: "sendonly",
           streams: s
@@ -16744,9 +16759,9 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     createSimulcastTransceiverSender(e, t, n, s) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         if (!this.pcManager)
-          throw new Q("publisher is closed");
+          throw new X("publisher is closed");
         const r = {
           direction: "sendonly"
         };
@@ -16757,14 +16772,14 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     createRTCRtpSender(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         if (!this.pcManager)
-          throw new Q("publisher is closed");
+          throw new X("publisher is closed");
         return this.pcManager.addPublisherTrack(e);
       });
     }
     attemptReconnect(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var t, n, s;
         if (!this._isClosed) {
           if (this.attemptingReconnect) {
@@ -16773,15 +16788,15 @@ a=extmap-allow-mixed`) !== -1) {
           }
           (((t = this.clientConfiguration) === null || t === void 0 ? void 0 : t.resumeConnection) === hn.DISABLED || // signaling state could change to closed due to hardware sleep
           // those connections cannot be resumed
-          ((s = (n = this.pcManager) === null || n === void 0 ? void 0 : n.currentState) !== null && s !== void 0 ? s : X.NEW) === X.NEW) && (this.fullReconnectOnNext = true);
+          ((s = (n = this.pcManager) === null || n === void 0 ? void 0 : n.currentState) !== null && s !== void 0 ? s : $.NEW) === $.NEW) && (this.fullReconnectOnNext = true);
           try {
             this.attemptingReconnect = !0, this.fullReconnectOnNext ? yield this.restartConnection() : yield this.resumeConnection(e), this.clearPendingReconnect(), this.fullReconnectOnNext = !1;
           } catch (r) {
             this.reconnectAttempts += 1;
             let a = true;
-            r instanceof Q ? (this.log.debug("received unrecoverable error", Object.assign(Object.assign({}, this.logContext), {
+            r instanceof X ? (this.log.debug("received unrecoverable error", Object.assign(Object.assign({}, this.logContext), {
               error: r
-            })), a = false) : r instanceof Nt || (this.fullReconnectOnNext = true), a ? this.handleDisconnect("reconnect", vt.RR_UNKNOWN) : (this.log.info("could not recover connection after ".concat(this.reconnectAttempts, " attempts, ").concat(Date.now() - this.reconnectStart, "ms. giving up"), this.logContext), this.emit(_.Disconnected), yield this.close());
+            })), a = false) : r instanceof Nt || (this.fullReconnectOnNext = true), a ? this.handleDisconnect("reconnect", bt.RR_UNKNOWN) : (this.log.info("could not recover connection after ".concat(this.reconnectAttempts, " attempts, ").concat(Date.now() - this.reconnectStart, "ms. giving up"), this.logContext), this.emit(P.Disconnected), yield this.close());
           } finally {
             this.attemptingReconnect = false;
           }
@@ -16799,43 +16814,43 @@ a=extmap-allow-mixed`) !== -1) {
       return null;
     }
     restartConnection(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var t, n, s;
         try {
           if (!this.url || !this.token)
-            throw new Q("could not reconnect, url or token not saved");
-          this.log.info("reconnecting, attempt: ".concat(this.reconnectAttempts), this.logContext), this.emit(_.Restarting), this.client.isDisconnected || (yield this.client.sendLeave()), yield this.cleanupPeerConnections(), yield this.cleanupClient();
+            throw new X("could not reconnect, url or token not saved");
+          this.log.info("reconnecting, attempt: ".concat(this.reconnectAttempts), this.logContext), this.emit(P.Restarting), this.client.isDisconnected || (yield this.client.sendLeave()), yield this.cleanupPeerConnections(), yield this.cleanupClient();
           let r;
           try {
             if (!this.signalOpts)
               throw this.log.warn("attempted connection restart, without signal options present", this.logContext), new Nt();
             r = (yield this.join(e ?? this.url, this.token, this.signalOpts, void 0, !this.options.singlePeerConnection)).joinResponse;
           } catch (a) {
-            throw a instanceof L && a.reason === G.NotAllowed ? new Q("could not reconnect, token might be expired") : new Nt();
+            throw a instanceof L && a.reason === G.NotAllowed ? new X("could not reconnect, token might be expired") : new Nt();
           }
           if (this.shouldFailNext)
             throw this.shouldFailNext = !1, new Error("simulated failure");
-          if (this.client.setReconnected(), this.emit(_.SignalRestarted, r), yield this.waitForPCReconnected(), this.client.currentState !== K.CONNECTED)
+          if (this.client.setReconnected(), this.emit(P.SignalRestarted, r), yield this.waitForPCReconnected(), this.client.currentState !== K.CONNECTED)
             throw new Nt("Signal connection got severed during reconnect");
-          (t = this.regionUrlProvider) === null || t === void 0 || t.resetAttempts(), this.emit(_.Restarted);
+          (t = this.regionStrategy) === null || t === void 0 || t.resetAttempts(), this.emit(P.Restarted);
         } catch (r) {
-          const a = yield (n = this.regionUrlProvider) === null || n === void 0 ? void 0 : n.getNextBestRegionUrl();
+          const a = yield (n = this.regionStrategy) === null || n === void 0 ? void 0 : n.getNextUrl();
           if (a) {
             yield this.restartConnection(a);
             return;
           } else
-            throw (s = this.regionUrlProvider) === null || s === void 0 || s.resetAttempts(), r;
+            throw (s = this.regionStrategy) === null || s === void 0 || s.resetAttempts(), r;
         }
       });
     }
     resumeConnection(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var t;
         if (!this.url || !this.token)
-          throw new Q("could not reconnect, url or token not saved");
+          throw new X("could not reconnect, url or token not saved");
         if (!this.pcManager)
-          throw new Q("publisher and subscriber connections unset");
-        this.log.info("resuming signal connection, attempt ".concat(this.reconnectAttempts), this.logContext), this.emit(_.Resuming);
+          throw new X("publisher and subscriber connections unset");
+        this.log.info("resuming signal connection, attempt ".concat(this.reconnectAttempts), this.logContext), this.emit(P.Resuming);
         let n;
         try {
           this.setupSignalClientCallbacks(), n = yield this.client.reconnect(this.url, this.token, this.participantSid, e);
@@ -16843,9 +16858,9 @@ a=extmap-allow-mixed`) !== -1) {
           let r = "";
           throw s instanceof Error && (r = s.message, this.log.error(s.message, Object.assign(Object.assign({}, this.logContext), {
             error: s
-          }))), s instanceof L && s.reason === G.NotAllowed ? new Q("could not reconnect, token might be expired") : s instanceof L && s.reason === G.LeaveRequest ? s : new Nt(r);
+          }))), s instanceof L && s.reason === G.NotAllowed ? new X("could not reconnect, token might be expired") : s instanceof L && s.reason === G.LeaveRequest ? s : new Nt(r);
         }
-        if (this.emit(_.SignalResumed), n) {
+        if (this.emit(P.SignalResumed), n) {
           const s = this.makeRTCConfiguration(n);
           this.pcManager.updateConfiguration(s), this.latestJoinResponse && (this.latestJoinResponse.serverInfo = n.serverInfo);
         } else
@@ -16854,22 +16869,22 @@ a=extmap-allow-mixed`) !== -1) {
           throw this.shouldFailNext = false, new Error("simulated failure");
         if (yield this.pcManager.triggerIceRestart(), yield this.waitForPCReconnected(), this.client.currentState !== K.CONNECTED)
           throw new Nt("Signal connection got severed during reconnect");
-        this.client.setReconnected(), ((t = this.reliableDC) === null || t === void 0 ? void 0 : t.readyState) === "open" && this.reliableDC.id === null && this.createDataChannels(), n != null && n.lastMessageSeq && this.resendReliableMessagesForResume(n.lastMessageSeq), this.emit(_.Resumed);
+        this.client.setReconnected(), ((t = this.reliableDC) === null || t === void 0 ? void 0 : t.readyState) === "open" && this.reliableDC.id === null && this.createDataChannels(), n != null && n.lastMessageSeq && this.resendReliableMessagesForResume(n.lastMessageSeq), this.emit(P.Resumed);
       });
     }
     waitForPCInitialConnection(e, t) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         if (!this.pcManager)
-          throw new Q("PC manager is closed");
+          throw new X("PC manager is closed");
         yield this.pcManager.ensurePCTransportConnection(t, e);
       });
     }
     waitForPCReconnected() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         this.pcState = _e.Reconnecting, this.log.debug("waiting for peer connection to reconnect", this.logContext);
         try {
-          if (yield he(Hh), !this.pcManager)
-            throw new Q("PC manager is closed");
+          if (yield he(Vh), !this.pcManager)
+            throw new X("PC manager is closed");
           yield this.pcManager.ensurePCTransportConnection(void 0, this.peerConnectionTimeout), this.pcState = _e.Connected;
         } catch (e) {
           throw this.pcState = _e.Disconnected, L.internal("could not establish PC connection, ".concat(e.message));
@@ -16878,13 +16893,13 @@ a=extmap-allow-mixed`) !== -1) {
     }
     /** @internal */
     publishRpcResponse(e, t, n, s) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         const r = new ge({
           destinationIdentities: [e],
-          kind: Et.RELIABLE,
+          kind: wt.RELIABLE,
           value: {
             case: "rpcResponse",
-            value: new Ls({
+            value: new Us({
               requestId: t,
               value: s ? {
                 case: "error",
@@ -16901,13 +16916,13 @@ a=extmap-allow-mixed`) !== -1) {
     }
     /** @internal */
     publishRpcAck(e, t) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         const n = new ge({
           destinationIdentities: [e],
-          kind: Et.RELIABLE,
+          kind: wt.RELIABLE,
           value: {
             case: "rpcAck",
-            value: new Ns({
+            value: new Ls({
               requestId: t
             })
           }
@@ -16917,14 +16932,14 @@ a=extmap-allow-mixed`) !== -1) {
     }
     /* @internal */
     sendDataPacket(e, t) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         if (yield this.ensurePublisherConnected(t), this.e2eeManager && this.e2eeManager.isDataChannelEncryptionEnabled) {
-          const s = th(e);
+          const s = nh(e);
           if (s) {
             const r = yield this.e2eeManager.encryptData(s.toBinary());
             e.value = {
               case: "encryptedPacket",
-              value: new Xa({
+              value: new $a({
                 encryptedValue: r.payload,
                 iv: r.iv,
                 keyIndex: r.keyIndex
@@ -16955,7 +16970,7 @@ a=extmap-allow-mixed`) !== -1) {
     }
     /* @internal */
     sendLossyBytes(e, t) {
-      return m(this, arguments, void 0, function(n, s) {
+      return f(this, arguments, void 0, function(n, s) {
         var r = this;
         let a = arguments.length > 2 && arguments[2] !== void 0 ? arguments[2] : "drop";
         return (function* () {
@@ -16980,7 +16995,7 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     resendReliableMessagesForResume(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         yield this.ensurePublisherConnected(B.RELIABLE);
         const t = this.dataChannelForKind(B.RELIABLE);
         t && (this.reliableMessageBuffer.popToSequence(e), this.reliableMessageBuffer.getAll().forEach((n) => {
@@ -16989,21 +17004,17 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     waitForBufferStatusLow(e) {
-      return m(this, void 0, void 0, function* () {
-        return new ue((t, n) => m(this, void 0, void 0, function* () {
-          if (this.isClosed && n(new Q("engine closed")), this.isBufferStatusLow(e))
+      return f(this, void 0, void 0, function* () {
+        return new ue((t, n) => f(this, void 0, void 0, function* () {
+          if (this.isClosed && n(new X("engine closed")), this.isBufferStatusLow(e))
             t();
           else {
-            const s = () => n(new Q("engine closed"));
-            this.once(_.Closing, s);
-            const r = this.dataChannelForKind(e);
-            if (!r) {
-              n(new Q("DataChannel not found, kind: ".concat(e)));
+            const s = this.dataChannelForKind(e);
+            if (!s) {
+              n(new X("DataChannel not found, kind: ".concat(e)));
               return;
             }
-            r.addEventListener("bufferedamountlow", () => {
-              this.off(_.Closing, s), t();
-            }, {
+            this.bufferStatusLowClosingFuture.promise.catch((r) => n(r)), s.addEventListener("bufferedamountlow", () => t(), {
               once: true
             });
           }
@@ -17014,13 +17025,13 @@ a=extmap-allow-mixed`) !== -1) {
      * @internal
      */
     ensureDataTransportConnected(e) {
-      return m(this, arguments, void 0, function(t) {
+      return f(this, arguments, void 0, function(t) {
         var n = this;
         let s = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : this.subscriberPrimary;
         return (function* () {
           var r;
           if (!n.pcManager)
-            throw new Q("PC manager is closed");
+            throw new X("PC manager is closed");
           const a = s ? n.pcManager.subscriber : n.pcManager.publisher, o = s ? "Subscriber" : "Publisher";
           if (!a)
             throw L.internal("".concat(o, " connection not set"));
@@ -17042,32 +17053,32 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     ensurePublisherConnected(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         this.publisherConnectionPromise || (this.publisherConnectionPromise = this.ensureDataTransportConnected(e, false)), yield this.publisherConnectionPromise;
       });
     }
     /* @internal */
     verifyTransport() {
-      return !(!this.pcManager || ![X.CONNECTING, X.CONNECTED].includes(this.pcManager.currentState) || !this.client.ws || this.client.ws.readyState === WebSocket.CLOSED);
+      return !(!this.pcManager || ![$.CONNECTING, $.CONNECTED].includes(this.pcManager.currentState) || !this.client.ws || this.client.ws.readyState === WebSocket.CLOSED);
     }
     /** @internal */
     negotiate() {
-      return m(this, void 0, void 0, function* () {
-        return new ue((e, t) => m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
+        return new ue((e, t) => f(this, void 0, void 0, function* () {
           if (!this.pcManager) {
-            t(new wt("PC manager is closed"));
+            t(new ht("PC manager is closed"));
             return;
           }
           this.pcManager.requirePublisher(), this.pcManager.publisher.getTransceivers().length == 0 && !this.lossyDC && !this.reliableDC && !this.dataTrackDC && this.createDataChannels();
           const n = new AbortController(), s = () => {
             n.abort(), this.log.debug("engine disconnected while negotiation was ongoing", this.logContext), e();
           };
-          this.isClosed && t(new wt("cannot negotiate on closed engine")), this.on(_.Closing, s), this.on(_.Restarting, s), this.pcManager.publisher.once(It.RTPVideoPayloadTypes, (r) => {
+          this.isClosed && t(new ht("cannot negotiate on closed engine")), this.on(P.Closing, s), this.on(P.Restarting, s), this.pcManager.publisher.once(It.RTPVideoPayloadTypes, (r) => {
             const a = /* @__PURE__ */ new Map();
             r.forEach((o) => {
               const d = o.codec.toLowerCase();
-              Nu(d) && a.set(o.payload, d);
-            }), this.emit(_.RTPVideoMapUpdate, a);
+              Lu(d) && a.set(o.payload, d);
+            }), this.emit(P.RTPVideoMapUpdate, a);
           });
           try {
             yield this.pcManager.negotiate(n), e();
@@ -17076,9 +17087,9 @@ a=extmap-allow-mixed`) !== -1) {
               e();
               return;
             }
-            r instanceof wt && (this.fullReconnectOnNext = true), this.handleDisconnect("negotiation", vt.RR_UNKNOWN), r instanceof Error ? t(r) : t(new Error(String(r)));
+            r instanceof ht && (this.fullReconnectOnNext = true), this.handleDisconnect("negotiation", bt.RR_UNKNOWN), r instanceof Error ? t(r) : t(new Error(String(r)));
           } finally {
-            this.off(_.Closing, s), this.off(_.Restarting, s);
+            this.off(P.Closing, s), this.off(P.Restarting, s);
           }
         }));
       });
@@ -17100,37 +17111,37 @@ a=extmap-allow-mixed`) !== -1) {
         this.log.warn("sync state cannot be sent without peer connection setup", this.logContext);
         return;
       }
-      const d = this.pcManager.publisher.getLocalDescription(), c = this.pcManager.publisher.getRemoteDescription(), l = (s = this.pcManager.subscriber) === null || s === void 0 ? void 0 : s.getRemoteDescription(), u = (r = this.pcManager.subscriber) === null || r === void 0 ? void 0 : r.getLocalDescription(), h = (o = (a = this.signalOpts) === null || a === void 0 ? void 0 : a.autoSubscribe) !== null && o !== void 0 ? o : true, f = new Array(), v = new Array();
+      const d = this.pcManager.publisher.getLocalDescription(), c = this.pcManager.publisher.getRemoteDescription(), l = (s = this.pcManager.subscriber) === null || s === void 0 ? void 0 : s.getRemoteDescription(), u = (r = this.pcManager.subscriber) === null || r === void 0 ? void 0 : r.getLocalDescription(), h = (o = (a = this.signalOpts) === null || a === void 0 ? void 0 : a.autoSubscribe) !== null && o !== void 0 ? o : true, m = new Array(), v = new Array();
       e.forEach((g) => {
-        g.isDesired !== h && f.push(g.trackSid), g.isEnabled || v.push(g.trackSid);
-      }), this.client.sendSyncState(new Hs({
-        answer: this.pcManager.mode === "publisher-only" ? c ? Tt({
+        g.isDesired !== h && m.push(g.trackSid), g.isEnabled || v.push(g.trackSid);
+      }), this.client.sendSyncState(new Ks({
+        answer: this.pcManager.mode === "publisher-only" ? c ? St({
           sdp: c.sdp,
           type: c.type
-        }) : void 0 : u ? Tt({
+        }) : void 0 : u ? St({
           sdp: u.sdp,
           type: u.type
         }) : void 0,
-        offer: this.pcManager.mode === "publisher-only" ? d ? Tt({
+        offer: this.pcManager.mode === "publisher-only" ? d ? St({
           sdp: d.sdp,
           type: d.type
-        }) : void 0 : l ? Tt({
+        }) : void 0 : l ? St({
           sdp: l.sdp,
           type: l.type
         }) : void 0,
-        subscription: new ci({
-          trackSids: f,
+        subscription: new di({
+          trackSids: m,
           subscribe: !h,
           participantTracks: []
         }),
-        publishTracks: yu(t),
+        publishTracks: ku(t),
         dataChannels: this.dataChannelsInfo(),
         trackSidsDisabled: v,
-        datachannelReceiveStates: this.reliableReceivedState.map((g, T) => new ko({
+        datachannelReceiveStates: this.reliableReceivedState.map((g, T) => new To({
           publisherSid: T,
           lastSeq: g
         })),
-        publishDataTracks: n.map((g) => new Fs({
+        publishDataTracks: n.map((g) => new Bs({
           info: ei.toProtobuf(g)
         }))
       }));
@@ -17145,7 +17156,7 @@ a=extmap-allow-mixed`) !== -1) {
     }
     dataChannelsInfo() {
       const e = [], t = (n, s) => {
-        (n == null ? void 0 : n.id) !== void 0 && n.id !== null && e.push(new To({
+        (n == null ? void 0 : n.id) !== void 0 && n.id !== null && e.push(new So({
           label: n.label,
           id: n.id,
           target: s
@@ -17160,10 +17171,10 @@ a=extmap-allow-mixed`) !== -1) {
       this.clearReconnectTimeout(), this.reconnectAttempts = 0;
     }
     registerOnLineListener() {
-      Te() && (window.addEventListener("online", this.handleBrowserOnLine), window.addEventListener("offline", this.handleBrowserOffline));
+      Se() && (window.addEventListener("online", this.handleBrowserOnLine), window.addEventListener("offline", this.handleBrowserOffline));
     }
     deregisterOnLineListener() {
-      Te() && (window.removeEventListener("online", this.handleBrowserOnLine), window.removeEventListener("offline", this.handleBrowserOffline));
+      Se() && (window.removeEventListener("online", this.handleBrowserOnLine), window.removeEventListener("offline", this.handleBrowserOffline));
     }
     getTrackIdForReceiver(e) {
       var t;
@@ -17178,13 +17189,140 @@ a=extmap-allow-mixed`) !== -1) {
       }
     }
   }
-  function pa(i, e) {
+  function ga(i, e) {
     const t = i.participantIdentity ? i.participantIdentity : e.participantIdentity;
     i.participantIdentity = t, e.participantIdentity = t;
     const n = i.destinationIdentities.length !== 0 ? i.destinationIdentities : e.destinationIdentities;
     i.destinationIdentities = n, e.destinationIdentities = n;
   }
-  class _c {
+  const Ps = 5e3, Yh = 3e4;
+  class V {
+    static fetchRegionSettings(e, t, n) {
+      return f(this, void 0, void 0, function* () {
+        const s = yield V.fetchLock.lock();
+        try {
+          const r = yield fetch("".concat(Qh(e), "/regions"), {
+            headers: {
+              authorization: "Bearer ".concat(t)
+            },
+            signal: n
+          });
+          if (r.ok) {
+            const a = Wu(r.headers), o = a ? a * 1e3 : Ps;
+            return {
+              regionSettings: yield r.json(),
+              updatedAtInMs: Date.now(),
+              maxAgeInMs: o
+            };
+          } else
+            throw r.status === 401 ? L.notAllowed("Could not fetch region settings: ".concat(r.statusText), r.status) : L.internal("Could not fetch region settings: ".concat(r.statusText));
+        } catch (r) {
+          throw r instanceof L ? r : n != null && n.aborted ? L.cancelled("Region fetching was aborted") : L.serverUnreachable("Could not fetch region settings, ".concat(r instanceof Error ? "".concat(r.name, ": ").concat(r.message) : r));
+        } finally {
+          s();
+        }
+      });
+    }
+    static scheduleRefetch(e, t, n) {
+      return f(this, void 0, void 0, function* () {
+        const s = V.settingsTimeouts.get(e.hostname);
+        clearTimeout(s), V.settingsTimeouts.set(e.hostname, setTimeout(() => f(this, void 0, void 0, function* () {
+          try {
+            const r = yield V.fetchRegionSettings(e, t);
+            V.updateCachedRegionSettings(e, t, r);
+          } catch (r) {
+            if (r instanceof L && r.reason === G.NotAllowed) {
+              U.debug("token is not valid, cancelling auto region refresh");
+              return;
+            }
+            U.debug("auto refetching of region settings failed", {
+              error: r
+            }), V.scheduleRefetch(e, t, n);
+          }
+        }), n));
+      });
+    }
+    static updateCachedRegionSettings(e, t, n) {
+      V.cache.set(e.hostname, n), V.scheduleRefetch(e, t, n.maxAgeInMs);
+    }
+    static stopRefetch(e) {
+      const t = V.settingsTimeouts.get(e);
+      t && (clearTimeout(t), V.settingsTimeouts.delete(e));
+    }
+    static scheduleCleanup(e) {
+      let t = V.connectionTrackers.get(e);
+      t && (t.cleanupTimeout && clearTimeout(t.cleanupTimeout), t.cleanupTimeout = setTimeout(() => {
+        const n = V.connectionTrackers.get(e);
+        n && n.connectionCount === 0 && (U.debug("stopping region refetch after disconnect delay", {
+          hostname: e
+        }), V.stopRefetch(e)), n && (n.cleanupTimeout = void 0);
+      }, Yh));
+    }
+    static cancelCleanup(e) {
+      const t = V.connectionTrackers.get(e);
+      t != null && t.cleanupTimeout && (clearTimeout(t.cleanupTimeout), t.cleanupTimeout = void 0);
+    }
+    notifyConnected() {
+      const e = this.serverUrl.hostname;
+      let t = V.connectionTrackers.get(e);
+      t || (t = {
+        connectionCount: 0
+      }, V.connectionTrackers.set(e, t)), t.connectionCount++, V.cancelCleanup(e);
+    }
+    notifyDisconnected() {
+      const e = this.serverUrl.hostname, t = V.connectionTrackers.get(e);
+      t && (t.connectionCount = Math.max(0, t.connectionCount - 1), t.connectionCount === 0 && V.scheduleCleanup(e));
+    }
+    constructor(e, t) {
+      this.attemptedRegions = [], this.serverUrl = new URL(e), this.token = t;
+    }
+    updateToken(e) {
+      var t;
+      this.token = e;
+      const n = this.getServerUrl(), s = V.cache.get(n.hostname);
+      V.scheduleRefetch(this.serverUrl, this.token, (t = s == null ? void 0 : s.maxAgeInMs) !== null && t !== void 0 ? t : Ps);
+    }
+    isCloud() {
+      return Jt(this.serverUrl);
+    }
+    getServerUrl() {
+      return this.serverUrl;
+    }
+    /** @internal */
+    fetchRegionSettings(e) {
+      return f(this, void 0, void 0, function* () {
+        return V.fetchRegionSettings(this.serverUrl, this.token, e);
+      });
+    }
+    getNextBestRegionUrl(e) {
+      return f(this, void 0, void 0, function* () {
+        if (!this.isCloud())
+          throw Error("region availability is only supported for LiveKit Cloud domains");
+        let t = V.cache.get(this.serverUrl.hostname);
+        (!t || Date.now() - t.updatedAtInMs > t.maxAgeInMs) && (t = yield this.fetchRegionSettings(e), V.updateCachedRegionSettings(this.serverUrl, this.token, t));
+        const n = t.regionSettings.regions.filter((s) => !this.attemptedRegions.find((r) => r.url === s.url));
+        if (n.length > 0) {
+          const s = n[0];
+          return this.attemptedRegions.push(s), U.debug("next region: ".concat(s.region)), s.url;
+        } else
+          return null;
+      });
+    }
+    resetAttempts() {
+      this.attemptedRegions = [];
+    }
+    setServerReportedRegions(e) {
+      V.updateCachedRegionSettings(this.serverUrl, this.token, e);
+    }
+  }
+  V.cache = /* @__PURE__ */ new Map();
+  V.settingsTimeouts = /* @__PURE__ */ new Map();
+  V.connectionTrackers = /* @__PURE__ */ new Map();
+  V.fetchLock = new ce();
+  function Qh(i) {
+    return "".concat(i.protocol.replace("ws", "http"), "//").concat(i.host, "/settings");
+  }
+  class Ic {
     get info() {
       return this._info;
     }
@@ -17202,7 +17340,7 @@ a=extmap-allow-mixed`) !== -1) {
       this.reader = t, this.totalByteSize = n, this._info = e, this.bytesReceived = 0;
     }
   }
-  class Xh extends _c {
+  class Xh extends Ic {
     handleChunkReceived(e) {
       var t;
       this.bytesReceived += e.content.byteLength, this.validateBytesReceived();
@@ -17217,7 +17355,7 @@ a=extmap-allow-mixed`) !== -1) {
         e.releaseLock(), this.signal = void 0;
       };
       return {
-        next: () => m(this, void 0, void 0, function* () {
+        next: () => f(this, void 0, void 0, function* () {
           try {
             const n = this.signal;
             if (n != null && n.aborted)
@@ -17247,7 +17385,7 @@ a=extmap-allow-mixed`) !== -1) {
         // note: `return` runs only for premature exits, see:
         // https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols#errors_during_iteration
         return() {
-          return m(this, void 0, void 0, function* () {
+          return f(this, void 0, void 0, function* () {
             return t(), {
               done: true,
               value: void 0
@@ -17267,7 +17405,7 @@ a=extmap-allow-mixed`) !== -1) {
       return this.signal = e, this;
     }
     readAll() {
-      return m(this, arguments, void 0, function() {
+      return f(this, arguments, void 0, function() {
         var e = this;
         let t = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : {};
         return (function* () {
@@ -17296,7 +17434,7 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
   }
-  class $h extends _c {
+  class $h extends Ic {
     /**
      * A TextStreamReader instance can be used as an AsyncIterator that returns the entire string
      * that has been received up to the current point in time.
@@ -17328,7 +17466,7 @@ a=extmap-allow-mixed`) !== -1) {
         e.releaseLock(), this.signal = void 0;
       };
       return {
-        next: () => m(this, void 0, void 0, function* () {
+        next: () => f(this, void 0, void 0, function* () {
           try {
             if (n != null && n.aborted)
               throw n.reason;
@@ -17368,7 +17506,7 @@ a=extmap-allow-mixed`) !== -1) {
         // note: `return` runs only for premature exits, see:
         // https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols#errors_during_iteration
         return() {
-          return m(this, void 0, void 0, function* () {
+          return f(this, void 0, void 0, function* () {
             return s(), {
               done: true,
               value: void 0
@@ -17388,7 +17526,7 @@ a=extmap-allow-mixed`) !== -1) {
       return this.signal = e, this;
     }
     readAll() {
-      return m(this, arguments, void 0, function() {
+      return f(this, arguments, void 0, function() {
         var e = this;
         let t = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : {};
         return (function* () {
@@ -17557,7 +17695,7 @@ a=extmap-allow-mixed`) !== -1) {
       s && (s.info.encryptionType !== t ? s.controller.error(new Re("Encryption type mismatch for stream ".concat(e.streamId, ". Expected ").concat(t, ", got ").concat(s.info.encryptionType), pe.EncryptionTypeMismatch)) : (s.info.attributes = Object.assign(Object.assign({}, s.info.attributes), e.attributes), s.controller.close()), this.byteStreamControllers.delete(e.streamId));
     }
   }
-  class Rc {
+  class Oc {
     constructor(e, t, n) {
       this.writableStream = e, this.defaultWriter = e.getWriter(), this.onClose = n, this.info = t;
     }
@@ -17565,17 +17703,17 @@ a=extmap-allow-mixed`) !== -1) {
       return this.defaultWriter.write(e);
     }
     close() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var e;
         yield this.defaultWriter.close(), this.defaultWriter.releaseLock(), (e = this.onClose) === null || e === void 0 || e.call(this);
       });
     }
   }
-  class ef extends Rc {
+  class ef extends Oc {
   }
-  class tf extends Rc {
+  class tf extends Oc {
   }
-  const ga = 15e3;
+  const va = 15e3;
   class nf {
     constructor(e, t) {
       this.engine = e, this.log = t;
@@ -17585,13 +17723,13 @@ a=extmap-allow-mixed`) !== -1) {
     }
     /** {@inheritDoc LocalParticipant.sendText} */
     sendText(e, t) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var n;
         const s = crypto.randomUUID(), a = new TextEncoder().encode(e).byteLength, o = (n = t == null ? void 0 : t.attachments) === null || n === void 0 ? void 0 : n.map(() => crypto.randomUUID()), d = new Array(o ? o.length + 1 : 1).fill(0), c = (u, h) => {
-          var f;
+          var m;
           d[h] = u;
           const v = d.reduce((g, T) => g + T, 0);
-          (f = t == null ? void 0 : t.onProgress) === null || f === void 0 || f.call(t, v);
+          (m = t == null ? void 0 : t.onProgress) === null || m === void 0 || m.call(t, v);
         }, l = yield this.streamText({
           streamId: s,
           totalSize: a,
@@ -17600,12 +17738,12 @@ a=extmap-allow-mixed`) !== -1) {
           attachedStreamIds: o,
           attributes: t == null ? void 0 : t.attributes
         });
-        return yield l.write(e), c(1, 0), yield l.close(), t != null && t.attachments && o && (yield Promise.all(t.attachments.map((u, h) => m(this, void 0, void 0, function* () {
+        return yield l.write(e), c(1, 0), yield l.close(), t != null && t.attachments && o && (yield Promise.all(t.attachments.map((u, h) => f(this, void 0, void 0, function* () {
           return this._sendFile(o[h], u, {
             topic: t.topic,
             mimeType: u.type,
-            onProgress: (f) => {
-              c(f, h + 1);
+            onProgress: (m) => {
+              c(m, h + 1);
             }
           });
         })))), l.info;
@@ -17615,7 +17753,7 @@ a=extmap-allow-mixed`) !== -1) {
      * @internal
      */
     streamText(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var t, n, s;
         const r = (t = e == null ? void 0 : e.streamId) !== null && t !== void 0 ? t : crypto.randomUUID(), a = {
           id: r,
@@ -17630,16 +17768,16 @@ a=extmap-allow-mixed`) !== -1) {
           streamId: r,
           mimeType: a.mimeType,
           topic: a.topic,
-          timestamp: bt(a.timestamp),
-          totalLength: bt(a.size),
+          timestamp: yt(a.timestamp),
+          totalLength: yt(a.size),
           attributes: a.attributes,
           contentHeader: {
             case: "textHeader",
-            value: new lo({
+            value: new uo({
               version: e == null ? void 0 : e.version,
               attachedStreamIds: a.attachedStreamIds,
               replyToStreamId: e == null ? void 0 : e.replyToStreamId,
-              operationType: (e == null ? void 0 : e.type) === "update" ? Zi.UPDATE : Zi.CREATE
+              operationType: (e == null ? void 0 : e.type) === "update" ? es.UPDATE : es.CREATE
             })
           }
         }), d = e == null ? void 0 : e.destinationIdentities, c = new ge({
@@ -17654,25 +17792,25 @@ a=extmap-allow-mixed`) !== -1) {
         const u = this.engine, h = new WritableStream({
           // Implement the sink
           write(g) {
-            return m(this, void 0, void 0, function* () {
-              for (const T of qu(g, ga)) {
+            return f(this, void 0, void 0, function* () {
+              for (const T of Vu(g, va)) {
                 const k = new zn({
                   content: T,
                   streamId: r,
-                  chunkIndex: bt(l)
-                }), w = new ge({
+                  chunkIndex: yt(l)
+                }), S = new ge({
                   destinationIdentities: d,
                   value: {
                     case: "streamChunk",
                     value: k
                   }
                 });
-                yield u.sendDataPacket(w, B.RELIABLE), l += 1;
+                yield u.sendDataPacket(S, B.RELIABLE), l += 1;
               }
             });
           },
           close() {
-            return m(this, void 0, void 0, function* () {
+            return f(this, void 0, void 0, function* () {
               const g = new Yn({
                 streamId: r
               }), T = new ge({
@@ -17689,16 +17827,16 @@ a=extmap-allow-mixed`) !== -1) {
             console.log("Sink error:", g);
           }
         });
-        let f = () => m(this, void 0, void 0, function* () {
+        let m = () => f(this, void 0, void 0, function* () {
           yield v.close();
         });
-        u.once(_.Closing, f);
-        const v = new ef(h, a, () => this.engine.off(_.Closing, f));
+        u.once(P.Closing, m);
+        const v = new ef(h, a, () => this.engine.off(P.Closing, m));
         return v;
       });
     }
     sendFile(e, t) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         const n = crypto.randomUUID();
         return yield this._sendFile(n, e, t), {
           id: n
@@ -17706,7 +17844,7 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     _sendFile(e, t, n) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var s;
         const r = yield this.streamBytes({
           streamId: e,
@@ -17729,7 +17867,7 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     streamBytes(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var t, n, s, r, a;
         const o = (t = e == null ? void 0 : e.streamId) !== null && t !== void 0 ? t : crypto.randomUUID(), d = e == null ? void 0 : e.destinationIdentities, c = {
           id: o,
@@ -17741,15 +17879,15 @@ a=extmap-allow-mixed`) !== -1) {
           name: (r = e == null ? void 0 : e.name) !== null && r !== void 0 ? r : "unknown",
           encryptionType: !((a = this.engine.e2eeManager) === null || a === void 0) && a.isDataChannelEncryptionEnabled ? J.GCM : J.NONE
         }, l = new Jn({
-          totalLength: bt(c.size),
+          totalLength: yt(c.size),
           mimeType: c.mimeType,
           streamId: o,
           topic: c.topic,
-          timestamp: bt(Date.now()),
+          timestamp: yt(Date.now()),
           attributes: c.attributes,
           contentHeader: {
             case: "byteHeader",
-            value: new uo({
+            value: new ho({
               name: c.name
             })
           }
@@ -17762,25 +17900,25 @@ a=extmap-allow-mixed`) !== -1) {
         });
         yield this.engine.sendDataPacket(u, B.RELIABLE);
         let h = 0;
-        const f = new ce(), v = this.engine, g = this.log, T = new WritableStream({
-          write(w) {
-            return m(this, void 0, void 0, function* () {
-              const O = yield f.lock();
+        const m = new ce(), v = this.engine, g = this.log, T = new WritableStream({
+          write(S) {
+            return f(this, void 0, void 0, function* () {
+              const O = yield m.lock();
               let b = 0;
               try {
-                for (; b < w.byteLength; ) {
-                  const y = w.slice(b, b + ga), S = new ge({
+                for (; b < S.byteLength; ) {
+                  const y = S.slice(b, b + va), C = new ge({
                     destinationIdentities: d,
                     value: {
                       case: "streamChunk",
                       value: new zn({
                         content: y,
                         streamId: o,
-                        chunkIndex: bt(h)
+                        chunkIndex: yt(h)
                       })
                     }
                   });
-                  yield v.sendDataPacket(S, B.RELIABLE), h += 1, b += y.byteLength;
+                  yield v.sendDataPacket(C, B.RELIABLE), h += 1, b += y.byteLength;
                 }
               } finally {
                 O();
@@ -17788,28 +17926,28 @@ a=extmap-allow-mixed`) !== -1) {
             });
           },
           close() {
-            return m(this, void 0, void 0, function* () {
-              const w = new Yn({
+            return f(this, void 0, void 0, function* () {
+              const S = new Yn({
                 streamId: o
               }), O = new ge({
                 destinationIdentities: d,
                 value: {
                   case: "streamTrailer",
-                  value: w
+                  value: S
                 }
               });
               yield v.sendDataPacket(O, B.RELIABLE);
             });
           },
-          abort(w) {
-            g.error("Sink error:", w);
+          abort(S) {
+            g.error("Sink error:", S);
           }
         });
         return new tf(T, c);
       });
     }
   }
-  function Ic(i) {
+  function Mc(i) {
     if (i.length === 0)
       return new AbortController().signal;
     if (i.length === 1)
@@ -17828,40 +17966,40 @@ a=extmap-allow-mixed`) !== -1) {
       s.addEventListener("abort", a), t[r] = () => s.removeEventListener("abort", a);
     }), e.signal;
   }
-  function Oc(i) {
+  function Dc(i) {
     const e = new AbortController();
     return setTimeout(() => {
       e.abort(new DOMException("signal timed out after ".concat(i, " ms"), "TimeoutError"));
     }, i), e.signal;
   }
-  const ee = 1, $e = 2, va = 4, sf = 8, ba = 0, ya = 12, ka = 5, rf = 7, Ta = 3, af = 3, Sa = 2, Ca = 1, Ea = 0, wa = 3, of = 2, Pa = 2, cf = 1, df = 0;
-  var tt;
+  const te = 1, Ze = 2, ba = 4, sf = 8, ya = 0, ka = 12, Ta = 5, rf = 7, Sa = 3, af = 3, Ca = 2, Ea = 1, wa = 0, Pa = 3, of = 2, _a = 2, cf = 1, df = 0;
+  var nt;
   (function(i) {
     i[i.TooShort = 0] = "TooShort", i[i.HeaderOverrun = 1] = "HeaderOverrun", i[i.MissingExtWords = 2] = "MissingExtWords", i[i.UnsupportedVersion = 3] = "UnsupportedVersion", i[i.InvalidHandle = 4] = "InvalidHandle", i[i.MalformedExt = 5] = "MalformedExt";
-  })(tt || (tt = {}));
+  })(nt || (nt = {}));
   class ve extends Oe {
     constructor(e, t, n) {
-      super(19, e, n), this.name = "DataTrackDeserializeError", this.reason = t, this.reasonName = tt[t];
+      super(19, e, n), this.name = "DataTrackDeserializeError", this.reason = t, this.reasonName = nt[t];
     }
     static tooShort() {
-      return new ve("Too short to contain a valid header", tt.TooShort);
+      return new ve("Too short to contain a valid header", nt.TooShort);
     }
     static headerOverrun() {
-      return new ve("Header exceeds total packet length", tt.HeaderOverrun);
+      return new ve("Header exceeds total packet length", nt.HeaderOverrun);
     }
     static missingExtWords() {
-      return new ve("Extension word indicator is missing", tt.MissingExtWords);
+      return new ve("Extension word indicator is missing", nt.MissingExtWords);
     }
     static unsupportedVersion(e) {
-      return new ve("Unsupported version ".concat(e), tt.UnsupportedVersion);
+      return new ve("Unsupported version ".concat(e), nt.UnsupportedVersion);
     }
     static invalidHandle(e) {
-      return new ve("invalid track handle: ".concat(e.message), tt.InvalidHandle, {
+      return new ve("invalid track handle: ".concat(e.message), nt.InvalidHandle, {
         cause: e
       });
     }
     static malformedExt(e) {
-      return new ve("Extension with tag ".concat(e, " is malformed"), tt.MalformedExt);
+      return new ve("Extension with tag ".concat(e, " is malformed"), nt.MalformedExt);
     }
   }
   var dn;
@@ -17879,7 +18017,7 @@ a=extmap-allow-mixed`) !== -1) {
       return new Tn("Buffer cannot fit payload", dn.TooSmallForPayload);
     }
   }
-  class vi {
+  class bi {
     /** Encodes the instance as binary and returns the data as a Uint8Array. */
     toBinary() {
       const e = this.toBinaryLengthBytes(), t = new ArrayBuffer(e), n = new DataView(t), s = this.toBinaryInto(n);
@@ -17892,18 +18030,18 @@ a=extmap-allow-mixed`) !== -1) {
   (function(i) {
     i[i.UserTimestamp = 2] = "UserTimestamp", i[i.E2ee = 1] = "E2ee";
   })(Yt || (Yt = {}));
-  class Mc extends vi {
+  class Ac extends bi {
   }
-  class Be extends Mc {
+  class Be extends Ac {
     constructor(e) {
       super(), this.timestamp = e;
     }
     toBinaryLengthBytes() {
-      return ee + ee + Be.lengthBytes;
+      return te + te + Be.lengthBytes;
     }
     toBinaryInto(e) {
       let t = 0;
-      e.setUint8(t, Be.tag), t += ee, e.setUint8(t, Be.lengthBytes), t += ee, e.setBigUint64(t, this.timestamp), t += sf;
+      e.setUint8(t, Be.tag), t += te, e.setUint8(t, Be.lengthBytes), t += te, e.setBigUint64(t, this.timestamp), t += sf;
       const n = this.toBinaryLengthBytes();
       if (t !== n)
         throw new Error("DataTrackUserTimestampExtension.toBinaryInto: Wrote ".concat(t, " bytes but expected length was ").concat(n, " bytes"));
@@ -17919,18 +18057,18 @@ a=extmap-allow-mixed`) !== -1) {
   }
   Be.tag = Yt.UserTimestamp;
   Be.lengthBytes = 8;
-  class je extends Mc {
+  class je extends Ac {
     constructor(e, t) {
       super(), this.keyIndex = e, this.iv = t;
     }
     toBinaryLengthBytes() {
-      return ee + ee + je.lengthBytes;
+      return te + te + je.lengthBytes;
     }
     toBinaryInto(e) {
       let t = 0;
-      e.setUint8(t, je.tag), t += ee, e.setUint8(t, je.lengthBytes), t += ee, e.setUint8(t, this.keyIndex), t += ee;
+      e.setUint8(t, je.tag), t += te, e.setUint8(t, je.lengthBytes), t += te, e.setUint8(t, this.keyIndex), t += te;
       for (let s = 0; s < this.iv.length; s += 1)
-        e.setUint8(t, this.iv[s]), t += ee;
+        e.setUint8(t, this.iv[s]), t += te;
       const n = this.toBinaryLengthBytes();
       if (t !== n)
         throw new Error("DataTrackE2eeExtension.toBinaryInto: Wrote ".concat(t, " bytes but expected length was ").concat(n, " bytes"));
@@ -17947,7 +18085,7 @@ a=extmap-allow-mixed`) !== -1) {
   }
   je.tag = Yt.E2ee;
   je.lengthBytes = 13;
-  class Ht extends vi {
+  class Ht extends bi {
     constructor() {
       let e = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : {};
       super(), this.userTimestamp = e.userTimestamp, this.e2ee = e.e2ee;
@@ -17972,13 +18110,13 @@ a=extmap-allow-mixed`) !== -1) {
       return t;
     }
     static fromBinary(e) {
-      const t = $s(e);
+      const t = Zs(e);
       let n, s, r = 0;
-      for (; t.byteLength - r >= ee + ee; ) {
+      for (; t.byteLength - r >= te + te; ) {
         const a = t.getUint8(r);
-        r += ee;
+        r += te;
         const o = t.getUint8(r);
-        if (r += ee, a !== df)
+        if (r += te, a !== df)
           switch (a) {
             case Yt.UserTimestamp:
               if (t.byteLength - r < Be.lengthBytes)
@@ -17991,7 +18129,7 @@ a=extmap-allow-mixed`) !== -1) {
               const d = t.getUint8(r), c = new Uint8Array(12);
               for (let l = 0; l < c.length; l += 1) {
                 let u = r;
-                u += ee, u += l * ee, c[l] = t.getUint8(u);
+                u += te, u += l * te, c[l] = t.getUint8(u);
               }
               s = new je(d, c), r += o;
               break;
@@ -18015,7 +18153,7 @@ a=extmap-allow-mixed`) !== -1) {
       };
     }
   }
-  const Dc = {
+  const xc = {
     from(i) {
       return {
         payload: i.payload,
@@ -18033,11 +18171,11 @@ a=extmap-allow-mixed`) !== -1) {
         userTimestamp: (e = i.extensions.userTimestamp) === null || e === void 0 ? void 0 : e.timestamp
       };
     }
-  }, Ac = Symbol.for("lk.track"), xc = Symbol.for("lk.data-track");
-  class Nc {
+  }, Nc = Symbol.for("lk.track"), Lc = Symbol.for("lk.data-track");
+  class Uc {
     /** @internal */
     constructor(e, t, n) {
-      this.trackSymbol = Ac, this.isLocal = false, this.typeSymbol = xc, this.info = e, this.manager = t, this.publisherIdentity = n.publisherIdentity;
+      this.trackSymbol = Nc, this.isLocal = false, this.typeSymbol = Lc, this.info = e, this.manager = t, this.publisherIdentity = n.publisherIdentity;
     }
     /** Subscribes to the data track to receive frames.
      *
@@ -18067,7 +18205,7 @@ a=extmap-allow-mixed`) !== -1) {
       }
     }
   }
-  class Sn extends vi {
+  class Sn extends bi {
     constructor(e) {
       var t;
       super(), this.marker = e.marker, this.trackHandle = e.trackHandle, this.sequence = e.sequence, this.frameNumber = e.frameNumber, this.timestamp = e.timestamp, this.extensions = (t = e.extensions) !== null && t !== void 0 ? t : new Ht();
@@ -18085,42 +18223,42 @@ a=extmap-allow-mixed`) !== -1) {
         lengthBytes: e,
         paddingLengthBytes: t
       } = this.extensionsMetrics();
-      let n = ya;
+      let n = ka;
       return e > 0 && (n += of + e + t), n;
     }
     toBinaryInto(e) {
       if (e.byteLength < this.toBinaryLengthBytes())
         throw Tn.tooSmallForHeader();
-      let t = ba << ka, n;
+      let t = ya << Ta, n;
       switch (this.marker) {
         case z.Inter:
-          n = Ea;
-          break;
-        case z.Final:
-          n = Ca;
-          break;
-        case z.Start:
-          n = Sa;
-          break;
-        case z.Single:
           n = wa;
           break;
+        case z.Final:
+          n = Ea;
+          break;
+        case z.Start:
+          n = Ca;
+          break;
+        case z.Single:
+          n = Pa;
+          break;
       }
-      t |= n << Ta;
+      t |= n << Sa;
       const {
         lengthBytes: s,
         lengthWords: r,
         paddingLengthBytes: a
       } = this.extensionsMetrics();
-      s > 0 && (t |= 1 << Pa);
+      s > 0 && (t |= 1 << _a);
       let o = 0;
-      if (e.setUint8(o, t), o += ee, e.setUint8(o, 0), o += ee, e.setUint16(o, this.trackHandle), o += $e, e.setUint16(o, this.sequence.value), o += $e, e.setUint16(o, this.frameNumber.value), o += $e, e.setUint32(o, this.timestamp.asTicks()), o += va, s > 0) {
+      if (e.setUint8(o, t), o += te, e.setUint8(o, 0), o += te, e.setUint16(o, this.trackHandle), o += Ze, e.setUint16(o, this.sequence.value), o += Ze, e.setUint16(o, this.frameNumber.value), o += Ze, e.setUint32(o, this.timestamp.asTicks()), o += ba, s > 0) {
         const c = r - 1;
-        e.setUint16(o, c), o += $e;
+        e.setUint16(o, c), o += Ze;
         const l = this.extensions.toBinaryInto(new DataView(e.buffer, e.byteOffset + o));
         o += l;
         for (let u = 0; u < a; u += 1)
-          e.setUint8(o, 0), o += ee;
+          e.setUint8(o, 0), o += te;
       }
       const d = this.toBinaryLengthBytes();
       if (o !== d)
@@ -18128,58 +18266,58 @@ a=extmap-allow-mixed`) !== -1) {
       return d;
     }
     static fromBinary(e) {
-      const t = $s(e);
-      if (t.byteLength < ya)
+      const t = Zs(e);
+      if (t.byteLength < ka)
         throw ve.tooShort();
       let n = 0;
       const s = t.getUint8(n);
-      n += ee;
-      const r = s >> ka & rf;
-      if (r > ba)
+      n += te;
+      const r = s >> Ta & rf;
+      if (r > ya)
         throw ve.unsupportedVersion(r);
       let a;
-      switch (s >> Ta & af) {
-        case Sa:
+      switch (s >> Sa & af) {
+        case Ca:
           a = z.Start;
           break;
-        case Ca:
+        case Ea:
           a = z.Final;
           break;
-        case wa:
+        case Pa:
           a = z.Single;
           break;
-        case Ea:
+        case wa:
         default:
           a = z.Inter;
           break;
       }
-      const o = (s >> Pa & cf) > 0;
-      n += ee;
+      const o = (s >> _a & cf) > 0;
+      n += te;
       let d;
       try {
-        d = ah.fromNumber(t.getUint16(n));
-      } catch (f) {
-        throw f instanceof zt && (f.isReason(Rt.Reserved) || f.isReason(Rt.TooLarge)) ? ve.invalidHandle(f) : f;
+        d = oh.fromNumber(t.getUint16(n));
+      } catch (m) {
+        throw m instanceof zt && (m.isReason(Rt.Reserved) || m.isReason(Rt.TooLarge)) ? ve.invalidHandle(m) : m;
       }
-      n += $e;
+      n += Ze;
       const c = Ve.u16(t.getUint16(n));
-      n += $e;
+      n += Ze;
       const l = Ve.u16(t.getUint16(n));
-      n += $e;
+      n += Ze;
       const u = Wt.fromRtpTicks(t.getUint32(n));
-      n += va;
+      n += ba;
       let h = new Ht();
       if (o) {
-        if (t.byteLength - n < $e)
+        if (t.byteLength - n < Ze)
           throw ve.missingExtWords();
-        let f = t.getUint16(n);
-        n += $e;
-        let g = 4 * (f + 1);
+        let m = t.getUint16(n);
+        n += Ze;
+        let g = 4 * (m + 1);
         if (n + g > t.byteLength)
           throw ve.headerOverrun();
         let T = new DataView(t.buffer, t.byteOffset + n, g);
-        const [k, w] = Ht.fromBinary(T);
-        h = k, n += w;
+        const [k, S] = Ht.fromBinary(T);
+        h = k, n += S;
       }
       return [new Sn({
         marker: a,
@@ -18205,7 +18343,7 @@ a=extmap-allow-mixed`) !== -1) {
   (function(i) {
     i[i.Start = 0] = "Start", i[i.Inter = 1] = "Inter", i[i.Final = 2] = "Final", i[i.Single = 3] = "Single";
   })(z || (z = {}));
-  class bi extends vi {
+  class yi extends bi {
     constructor(e, t) {
       super(), this.header = e, this.payload = t;
     }
@@ -18218,15 +18356,15 @@ a=extmap-allow-mixed`) !== -1) {
       if (t += n, e.byteLength - t < this.payload.byteLength)
         throw Tn.tooSmallForPayload();
       for (let r = 0; r < this.payload.length; r += 1)
-        e.setUint8(t, this.payload[r]), t += ee;
+        e.setUint8(t, this.payload[r]), t += te;
       const s = this.toBinaryLengthBytes();
       if (t !== s)
         throw new Error("DataTrackPacket.toBinaryInto: Wrote ".concat(t, " bytes but expected length was ").concat(s, " bytes"));
       return s;
     }
     static fromBinary(e) {
-      const t = $s(e), [n, s] = Sn.fromBinary(t), r = t.buffer.slice(t.byteOffset + s, t.byteOffset + t.byteLength);
-      return [new bi(n, new Uint8Array(r)), t.byteLength];
+      const t = Zs(e), [n, s] = Sn.fromBinary(t), r = t.buffer.slice(t.byteOffset + s, t.byteOffset + t.byteLength);
+      return [new yi(n, new Uint8Array(r)), t.byteLength];
     }
     toJSON() {
       return {
@@ -18235,29 +18373,29 @@ a=extmap-allow-mixed`) !== -1) {
       };
     }
   }
-  const zi = Ee(fe.DataTracks);
+  const Yi = Ee(fe.DataTracks);
   class xe extends Oe {
     constructor(e, t, n, s) {
-      super(19, "Frame ".concat(n, " dropped: ").concat(e), s), this.name = "DataTrackDepacketizerDropError", this.reason = t, this.reasonName = St[t], this.frameNumber = n;
+      super(19, "Frame ".concat(n, " dropped: ").concat(e), s), this.name = "DataTrackDepacketizerDropError", this.reason = t, this.reasonName = Ct[t], this.frameNumber = n;
     }
     static interrupted(e, t) {
-      return new xe("Interrupted by the start of a new frame ".concat(t), St.Interrupted, e);
+      return new xe("Interrupted by the start of a new frame ".concat(t), Ct.Interrupted, e);
     }
     static unknownFrame(e) {
-      return new xe("Initial packet was never received.", St.UnknownFrame, e);
+      return new xe("Initial packet was never received.", Ct.UnknownFrame, e);
     }
     static bufferFull(e) {
-      return new xe("Reorder buffer is full.", St.BufferFull, e);
+      return new xe("Reorder buffer is full.", Ct.BufferFull, e);
     }
     static incomplete(e, t, n) {
-      return new xe("Not all packets received before final packet. Received ".concat(t, " packets, expected ").concat(n, " packets."), St.Incomplete, e);
+      return new xe("Not all packets received before final packet. Received ".concat(t, " packets, expected ").concat(n, " packets."), Ct.Incomplete, e);
     }
   }
-  var St;
+  var Ct;
   (function(i) {
     i[i.Interrupted = 0] = "Interrupted", i[i.UnknownFrame = 1] = "UnknownFrame", i[i.BufferFull = 2] = "BufferFull", i[i.Incomplete = 3] = "Incomplete";
-  })(St || (St = {}));
-  class yi {
+  })(Ct || (Ct = {}));
+  class ki {
     constructor() {
       this.partial = null;
     }
@@ -18288,7 +18426,7 @@ a=extmap-allow-mixed`) !== -1) {
           const n = this.partial.frameNumber;
           throw this.reset(), xe.interrupted(n, e.header.frameNumber.value);
         } else
-          zi.warn("Data track frame ".concat(this.partial.frameNumber, " was interrupted by the start of a new frame, dropping."));
+          Yi.warn("Data track frame ".concat(this.partial.frameNumber, " was interrupted by the start of a new frame, dropping."));
       return this.reset(), {
         payload: e.payload,
         extensions: e.header.extensions
@@ -18303,7 +18441,7 @@ a=extmap-allow-mixed`) !== -1) {
           const s = this.partial.frameNumber;
           throw this.reset(), xe.interrupted(s, e.header.frameNumber.value);
         } else
-          zi.warn("Data track frame ".concat(this.partial.frameNumber, " was interrupted by the start of a new frame ").concat(e.header.frameNumber.value, ", dropping."));
+          Yi.warn("Data track frame ".concat(this.partial.frameNumber, " was interrupted by the start of a new frame ").concat(e.header.frameNumber.value, ", dropping."));
       this.reset();
       const n = e.header.sequence;
       return this.partial = {
@@ -18323,11 +18461,11 @@ a=extmap-allow-mixed`) !== -1) {
         const t = this.partial.frameNumber;
         throw this.reset(), xe.interrupted(t, e.header.frameNumber.value);
       }
-      if (this.partial.payloads.size >= yi.MAX_BUFFER_PACKETS) {
+      if (this.partial.payloads.size >= ki.MAX_BUFFER_PACKETS) {
         const t = this.partial.frameNumber;
         throw this.reset(), xe.bufferFull(t);
       }
-      return this.partial.payloads.has(e.header.sequence.value) && zi.warn("Data track frame ".concat(this.partial.frameNumber, " received duplicate packet for sequence ").concat(e.header.sequence.value, ", so replacing with newly received packet.")), this.partial.payloads.set(e.header.sequence.value, e.payload), e.header.marker === z.Final ? this.finalize(this.partial, e.header.sequence.value) : null;
+      return this.partial.payloads.has(e.header.sequence.value) && Yi.warn("Data track frame ".concat(this.partial.frameNumber, " received duplicate packet for sequence ").concat(e.header.sequence.value, ", so replacing with newly received packet.")), this.partial.payloads.set(e.header.sequence.value, e.payload), e.header.marker === z.Final ? this.finalize(this.partial, e.header.sequence.value) : null;
     }
     /** Try to reassemble the complete frame. */
     finalize(e, t) {
@@ -18357,30 +18495,30 @@ a=extmap-allow-mixed`) !== -1) {
       throw this.reset(), xe.incomplete(e.frameNumber, n, t - e.startSequence.value + 1);
     }
   }
-  yi.MAX_BUFFER_PACKETS = 128;
-  var Ct;
+  ki.MAX_BUFFER_PACKETS = 128;
+  var Et;
   (function(i) {
     i[i.Unpublished = 0] = "Unpublished", i[i.Timeout = 1] = "Timeout", i[i.Disconnected = 2] = "Disconnected", i[i.Cancelled = 4] = "Cancelled";
-  })(Ct || (Ct = {}));
-  class ye extends Oe {
+  })(Et || (Et = {}));
+  class ke extends Oe {
     constructor(e, t, n) {
-      super(22, e, n), this.name = "DataTrackSubscribeError", this.reason = t, this.reasonName = Ct[t];
+      super(22, e, n), this.name = "DataTrackSubscribeError", this.reason = t, this.reasonName = Et[t];
     }
     static unpublished() {
-      return new ye("The track has been unpublished and is no longer available", Ct.Unpublished);
+      return new ke("The track has been unpublished and is no longer available", Et.Unpublished);
     }
     static timeout() {
-      return new ye("Request to subscribe to data track timed-out", Ct.Timeout);
+      return new ke("Request to subscribe to data track timed-out", Et.Timeout);
     }
     static disconnected() {
-      return new ye("Cannot subscribe to data track when disconnected", Ct.Disconnected);
+      return new ke("Cannot subscribe to data track when disconnected", Et.Disconnected);
     }
     // NOTE: this was introduced by web / there isn't a corresponding case in the rust version.
     static cancelled() {
-      return new ye("Subscription to data track cancelled by caller", Ct.Cancelled);
+      return new ke("Subscription to data track cancelled by caller", Et.Cancelled);
     }
   }
-  const Yi = Ee(fe.DataTracks);
+  const Qi = Ee(fe.DataTracks);
   class lf {
     /**
      * Creates a new pipeline with the given options.
@@ -18390,14 +18528,14 @@ a=extmap-allow-mixed`) !== -1) {
       const n = e.e2eeManager !== null;
       if (e.info.usesE2ee !== n)
         throw new Error("IncomingDataTrackPipeline: DataTrackInfo.usesE2ee must match presence of decryptionProvider");
-      const s = new yi();
+      const s = new ki();
       this.publisherIdentity = e.publisherIdentity, this.e2eeManager = (t = e.e2eeManager) !== null && t !== void 0 ? t : null, this.depacketizer = s;
     }
     updateE2eeManager(e) {
       this.e2eeManager = e;
     }
     processPacket(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         const t = this.depacketize(e);
         if (!t)
           return null;
@@ -18413,7 +18551,7 @@ a=extmap-allow-mixed`) !== -1) {
       try {
         t = this.depacketizer.push(e);
       } catch (n) {
-        return Yi.warn("Data frame depacketize error: ".concat(n)), null;
+        return Qi.warn("Data frame depacketize error: ".concat(n)), null;
       }
       return t;
     }
@@ -18421,19 +18559,19 @@ a=extmap-allow-mixed`) !== -1) {
      * Decrypt the frame's payload if E2EE is enabled for this track.
      */
     decryptIfNeeded(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var t, n;
         const s = this.e2eeManager;
         if (!s)
           return e;
         const r = (n = (t = e.extensions) === null || t === void 0 ? void 0 : t.e2ee) !== null && n !== void 0 ? n : null;
         if (!r)
-          return Yi.error("Missing E2EE meta"), null;
+          return Qi.error("Missing E2EE meta"), null;
         let a;
         try {
           a = yield s.handleEncryptedData(e.payload, r.iv, this.publisherIdentity, r.keyIndex);
         } catch (o) {
-          return Yi.error("Error decrypting packet: ".concat(o)), null;
+          return Qi.error("Error decrypting packet: ".concat(o)), null;
         }
         return e.payload = a.payload, e;
       });
@@ -18461,7 +18599,7 @@ a=extmap-allow-mixed`) !== -1) {
      **/
     openSubscriptionStream(e, t) {
       let n = arguments.length > 2 && arguments[2] !== void 0 ? arguments[2] : hf, s = null;
-      const r = new Se(), a = () => {
+      const r = new be(), a = () => {
         t == null || t.removeEventListener("abort", d);
       }, o = () => {
         if (a(), !s) {
@@ -18483,22 +18621,22 @@ a=extmap-allow-mixed`) !== -1) {
         if (!s)
           return;
         const u = this.descriptors.get(e);
-        (u == null ? void 0 : u.subscription.type) === "active" && u.subscription.streamControllers.delete(s), s.error(ye.cancelled()), (l = r.reject) === null || l === void 0 || l.call(r, ye.cancelled()), o();
+        (u == null ? void 0 : u.subscription.type) === "active" && u.subscription.streamControllers.delete(s), s.error(ke.cancelled()), (l = r.reject) === null || l === void 0 || l.call(r, ke.cancelled()), o();
       };
       return [new ReadableStream({
         start: (l) => {
-          s = l, this.subscribeRequest(e, t).then(() => m(this, void 0, void 0, function* () {
-            var u, h, f;
+          s = l, this.subscribeRequest(e, t).then(() => f(this, void 0, void 0, function* () {
+            var u, h, m;
             const v = this.descriptors.get(e);
             if (!v) {
               le.error("Unknown track ".concat(e));
-              const g = ye.disconnected();
+              const g = ke.disconnected();
               l.error(g), (u = r.reject) === null || u === void 0 || u.call(r, g);
               return;
             }
             if (v.subscription.type !== "active") {
               le.error("Subscription for track ".concat(e, " is not active"));
-              const g = ye.disconnected();
+              const g = ke.disconnected();
               l.error(g), (h = r.reject) === null || h === void 0 || h.call(r, g);
               return;
             }
@@ -18506,7 +18644,7 @@ a=extmap-allow-mixed`) !== -1) {
               d();
               return;
             }
-            t == null || t.addEventListener("abort", d), v.subscription.streamControllers.set(l, a), (f = r.resolve) === null || f === void 0 || f.call(r);
+            t == null || t.addEventListener("abort", d), v.subscription.streamControllers.set(l, a), (m = r.resolve) === null || m === void 0 || m.call(r);
           })).catch((u) => {
             var h;
             l.error(u), (h = r.reject) === null || h === void 0 || h.call(r, u);
@@ -18528,16 +18666,16 @@ a=extmap-allow-mixed`) !== -1) {
      * frames from the existing subscription pipeline.
      */
     subscribeRequest(e, t) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         const n = this.descriptors.get(e);
         if (!n)
           throw new Error("Cannot subscribe to unknown track");
-        const s = (r, a, o) => m(this, void 0, void 0, function* () {
+        const s = (r, a, o) => f(this, void 0, void 0, function* () {
           if (r.subscription.type === "active")
             return;
           if (r.subscription.type !== "pending")
             throw new Error("Descriptor for track ".concat(e, " is not pending, found ").concat(r.subscription.type));
-          const d = Ic([a, o].filter((u) => typeof u < "u")), c = new Se();
+          const d = Mc([a, o].filter((u) => typeof u < "u")), c = new be();
           r.subscription.completionFuture.promise.then(() => {
             var u;
             return (u = c.resolve) === null || u === void 0 ? void 0 : u.call(c);
@@ -18556,7 +18694,7 @@ a=extmap-allow-mixed`) !== -1) {
                 r.subscription.cancel();
                 return;
               }
-              (u = c.reject) === null || u === void 0 || u.call(c, ye.cancelled());
+              (u = c.reject) === null || u === void 0 || u.call(c, ke.cancelled());
             }
           };
           d.aborted && l(), d.addEventListener("abort", l), yield c.promise, d.removeEventListener("abort", l);
@@ -18565,7 +18703,7 @@ a=extmap-allow-mixed`) !== -1) {
           case "none": {
             n.subscription = {
               type: "pending",
-              completionFuture: new Se(),
+              completionFuture: new be(),
               pendingRequestCount: 1,
               cancel: () => {
                 var a, o;
@@ -18575,16 +18713,16 @@ a=extmap-allow-mixed`) !== -1) {
                 }, this.emit("sfuUpdateSubscription", {
                   sid: e,
                   subscribe: false
-                }), d.type === "pending" && ((o = (a = d.completionFuture).reject) === null || o === void 0 || o.call(a, r.aborted ? ye.timeout() : (
+                }), d.type === "pending" && ((o = (a = d.completionFuture).reject) === null || o === void 0 || o.call(a, r.aborted ? ke.timeout() : (
                   // NOTE: the below cancelled case was introduced by web / there isn't a corresponding case in the rust version.
-                  ye.cancelled()
+                  ke.cancelled()
                 )));
               }
             }, this.emit("sfuUpdateSubscription", {
               sid: e,
               subscribe: true
             });
-            const r = Oc(uf);
+            const r = Dc(uf);
             yield s(n, t, r);
             return;
           }
@@ -18601,7 +18739,7 @@ a=extmap-allow-mixed`) !== -1) {
      * Get information about all currently subscribed tracks.
      * @internal */
     querySubscribed() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         return Array.from(this.descriptors.values()).filter((t) => t.subscription.type === "active").map((t) => [t.info, t.publisherIdentity]);
       });
     }
@@ -18647,7 +18785,7 @@ a=extmap-allow-mixed`) !== -1) {
      *   published and existing tracks unpublished).
      */
     receiveSfuPublicationUpdates(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         if (e.size === 0)
           return;
         const t = /* @__PURE__ */ new Map();
@@ -18674,12 +18812,12 @@ a=extmap-allow-mixed`) !== -1) {
      * Get information about all currently remotely published tracks which could be subscribed to.
      * @internal */
     queryPublications() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         return Array.from(this.descriptors.values()).map((e) => e.info);
       });
     }
     handleTrackPublished(e, t) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         if (this.descriptors.has(t.sid)) {
           le.error("Existing descriptor for track ".concat(t.sid));
           return;
@@ -18692,7 +18830,7 @@ a=extmap-allow-mixed`) !== -1) {
           }
         };
         this.descriptors.set(n.info.sid, n);
-        const s = new Nc(n.info, this, {
+        const s = new Uc(n.info, this, {
           publisherIdentity: e
         });
         this.emit("trackPublished", {
@@ -18749,10 +18887,10 @@ a=extmap-allow-mixed`) !== -1) {
     }
     /** Packet has been received over the transport. */
     packetReceived(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         let t;
         try {
-          [t] = bi.fromBinary(e);
+          [t] = yi.fromBinary(e);
         } catch (a) {
           le.error("Failed to deserialize packet: ".concat(a));
           return;
@@ -18778,7 +18916,7 @@ a=extmap-allow-mixed`) !== -1) {
               le.warn("Cannot send frame to subscribers: readable stream is full (desiredSize is ".concat(a.desiredSize, "). To increase this threshold, set a higher 'options.highWaterMark' when calling .subscribe()."));
               continue;
             }
-            const o = Dc.lossyIntoFrame(r);
+            const o = xc.lossyIntoFrame(r);
             a.enqueue(o);
           }
       });
@@ -18805,7 +18943,7 @@ a=extmap-allow-mixed`) !== -1) {
             case "none":
               break;
             case "pending":
-              (n = (t = s.subscription.completionFuture).reject) === null || n === void 0 || n.call(t, ye.disconnected());
+              (n = (t = s.subscription.completionFuture).reject) === null || n === void 0 || n.call(t, ke.disconnected());
               break;
             case "active":
               this.unSubscribeRequest(s.info.sid);
@@ -18819,25 +18957,25 @@ a=extmap-allow-mixed`) !== -1) {
         this.emit("trackUnpublished", {
           sid: n.info.sid,
           publisherIdentity: n.publisherIdentity
-        }), n.subscription.type === "pending" && ((t = (e = n.subscription.completionFuture).reject) === null || t === void 0 || t.call(e, ye.disconnected())), n.subscription.type === "active" && this.closeStreamControllers(n.subscription.streamControllers, n.info.sid);
+        }), n.subscription.type === "pending" && ((t = (e = n.subscription.completionFuture).reject) === null || t === void 0 || t.call(e, ke.disconnected())), n.subscription.type === "active" && this.closeStreamControllers(n.subscription.streamControllers, n.info.sid);
       this.descriptors.clear();
     }
   }
-  class ki extends Oe {
+  class Ti extends Oe {
     constructor(e, t, n) {
-      super(19, e, n), this.name = "DataTrackPacketizerError", this.reason = t, this.reasonName = ti[t];
+      super(19, e, n), this.name = "DataTrackPacketizerError", this.reason = t, this.reasonName = ni[t];
     }
     static mtuTooShort() {
-      return new ki("MTU is too short to send frame", ti.MtuTooShort);
+      return new Ti("MTU is too short to send frame", ni.MtuTooShort);
     }
   }
-  var ti;
+  var ni;
   (function(i) {
     i[i.MtuTooShort = 0] = "MtuTooShort";
-  })(ti || (ti = {}));
-  class or {
+  })(ni || (ni = {}));
+  class cr {
     constructor(e, t) {
-      this.sequence = Ve.u16(0), this.frameNumber = Ve.u16(0), this.clock = kt.rtpStartingNow(Wt.rtpRandom()), this.handle = e, this.mtuSizeBytes = t;
+      this.sequence = Ve.u16(0), this.frameNumber = Ve.u16(0), this.clock = Tt.rtpStartingNow(Wt.rtpRandom()), this.handle = e, this.mtuSizeBytes = t;
     }
     /** @internal */
     static computeFrameMarker(e, t) {
@@ -18859,19 +18997,19 @@ a=extmap-allow-mixed`) !== -1) {
         extensions: e.extensions
       }, a = new Sn(r).toBinaryLengthBytes();
       if (a >= this.mtuSizeBytes)
-        throw ki.mtuTooShort();
+        throw Ti.mtuTooShort();
       const o = this.mtuSizeBytes - a, d = Math.ceil(e.payload.byteLength / o);
       for (let c = 0, l = 0; l < e.payload.byteLength; [c, l] = [c + 1, l + o]) {
         const u = this.sequence.getThenIncrement(), h = new Sn(Object.assign(Object.assign({}, r), {
-          marker: or.computeFrameMarker(c, d),
+          marker: cr.computeFrameMarker(c, d),
           sequence: u
-        })), f = Math.min(
+        })), m = Math.min(
           // All but the last packet will be max length ...
           o,
           // ... and the last packet will be as long as it needs to be to finish out the buffer.
           e.payload.byteLength - l
-        ), v = new Uint8Array(e.payload.buffer, e.payload.byteOffset + l, f);
-        yield new bi(h, v);
+        ), v = new Uint8Array(e.payload.buffer, e.payload.byteOffset + l, m);
+        yield new yi(h, v);
       }
     }
   }
@@ -18953,14 +19091,14 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
   }
-  class Ti {
+  class Si {
     /** @internal */
     constructor(e, t) {
-      this.trackSymbol = Ac, this.isLocal = true, this.typeSymbol = xc, this.handle = null, this.log = U, this.options = e, this.manager = t, this.log = Ee(fe.DataTracks);
+      this.trackSymbol = Nc, this.isLocal = true, this.typeSymbol = Lc, this.handle = null, this.log = U, this.options = e, this.manager = t, this.log = Ee(fe.DataTracks);
     }
     /** @internal */
     static withExplicitHandle(e, t, n) {
-      const s = new Ti(e, t);
+      const s = new Si(e, t);
       return s.handle = n, s;
     }
     /** Metrics about the data track publication. */
@@ -18978,7 +19116,7 @@ a=extmap-allow-mixed`) !== -1) {
      * @internal
      * */
     publish(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         try {
           this.handle = yield this.manager.publishRequest(this.options, e);
         } catch (t) {
@@ -19000,7 +19138,7 @@ a=extmap-allow-mixed`) !== -1) {
     tryPush(e) {
       if (!this.handle)
         throw lt.trackUnpublished();
-      const t = Dc.from(e);
+      const t = xc.from(e);
       try {
         return this.manager.tryProcessAndSend(this.handle, t);
       } catch (n) {
@@ -19012,7 +19150,7 @@ a=extmap-allow-mixed`) !== -1) {
      * will fail.
      * */
     unpublish() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         if (!this.handle) {
           U.warn('Data track "'.concat(this.options.name, '" is not published, so unpublishing has no effect.'));
           return;
@@ -19025,25 +19163,25 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
   }
-  class Si {
+  class Ci {
     constructor(e) {
-      this.e2eeManager = e.e2eeManager, this.packetizer = new or(e.info.pubHandle, Si.TRANSPORT_MTU_BYTES);
+      this.e2eeManager = e.e2eeManager, this.packetizer = new cr(e.info.pubHandle, Ci.TRANSPORT_MTU_BYTES);
     }
     updateE2eeManager(e) {
       this.e2eeManager = e;
     }
     processFrame(e) {
-      return Yl(this, arguments, function* () {
+      return Xl(this, arguments, function* () {
         const n = yield Gt(this.encryptIfNeeded(e));
         try {
-          yield Gt(yield* Ql(Ue(this.packetizer.packetize(n))));
+          yield Gt(yield* $l(Ue(this.packetizer.packetize(n))));
         } catch (s) {
-          throw s instanceof ki ? Cn.packetizer(s) : s;
+          throw s instanceof Ti ? Cn.packetizer(s) : s;
         }
       });
     }
     encryptIfNeeded(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         if (!this.e2eeManager)
           return e;
         let t;
@@ -19056,12 +19194,12 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
   }
-  Si.TRANSPORT_MTU_BYTES = 16e3;
-  const Ze = Ee(fe.DataTracks), _a = {
+  Ci.TRANSPORT_MTU_BYTES = 16e3;
+  const et = Ee(fe.DataTracks), Ra = {
     pending() {
       return {
         type: "pending",
-        completionFuture: new Se()
+        completionFuture: new be()
       };
     },
     active(i, e) {
@@ -19069,21 +19207,21 @@ a=extmap-allow-mixed`) !== -1) {
         type: "active",
         info: i,
         publishState: "published",
-        pipeline: new Si({
+        pipeline: new Ci({
           info: i,
           e2eeManager: e
         }),
-        unpublishingFuture: new Se()
+        unpublishingFuture: new be()
       };
     }
   }, mf = 1e4;
-  class cr extends Ie.EventEmitter {
+  class dr extends Ie.EventEmitter {
     constructor(e) {
       var t;
-      super(), this.handleAllocator = new oh(), this.descriptors = /* @__PURE__ */ new Map(), this.e2eeManager = (t = e == null ? void 0 : e.e2eeManager) !== null && t !== void 0 ? t : null;
+      super(), this.handleAllocator = new ch(), this.descriptors = /* @__PURE__ */ new Map(), this.e2eeManager = (t = e == null ? void 0 : e.e2eeManager) !== null && t !== void 0 ? t : null;
     }
     static withDescriptors(e) {
-      const t = new cr();
+      const t = new dr();
       return t.descriptors = e, t;
     }
     /** @internal */
@@ -19105,7 +19243,7 @@ a=extmap-allow-mixed`) !== -1) {
      * @internal
      */
     tryProcessAndSend(e, t) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var n, s, r, a;
         const o = this.getDescriptor(e);
         if ((o == null ? void 0 : o.type) !== "active" || o.publishState === "unpublished")
@@ -19146,20 +19284,20 @@ a=extmap-allow-mixed`) !== -1) {
      * @internal
      **/
     publishRequest(e, t) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         const n = this.handleAllocator.get();
         if (!n)
           throw re.limitReached();
-        const s = Oc(mf), r = t ? Ic([t, s]) : s;
+        const s = Dc(mf), r = t ? Mc([t, s]) : s;
         if (this.descriptors.has(n))
           throw new Error("Descriptor for handle already exists");
-        const a = _a.pending();
+        const a = Ra.pending();
         this.descriptors.set(n, a);
         const o = () => {
           var d, c;
           const l = this.descriptors.get(n);
           if (!l) {
-            Ze.warn("No descriptor for ".concat(n));
+            et.warn("No descriptor for ".concat(n));
             return;
           }
           this.descriptors.delete(n), this.emit("sfuUnpublishRequest", {
@@ -19177,7 +19315,7 @@ a=extmap-allow-mixed`) !== -1) {
           name: e.name,
           usesE2ee: this.e2eeManager !== null
         }), yield a.completionFuture.promise, r.removeEventListener("abort", o), this.emit("trackPublished", {
-          track: Ti.withExplicitHandle(e, this, n)
+          track: Si.withExplicitHandle(e, this, n)
         }), n);
       });
     }
@@ -19193,14 +19331,14 @@ a=extmap-allow-mixed`) !== -1) {
      * @internal
      **/
     unpublishRequest(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         const t = this.descriptors.get(e);
         if (!t) {
-          Ze.warn("No descriptor for ".concat(e));
+          et.warn("No descriptor for ".concat(e));
           return;
         }
         if (t.type !== "active") {
-          Ze.warn("Track ".concat(e, " not active"));
+          et.warn("Track ".concat(e, " not active"));
           return;
         }
         this.emit("sfuUnpublishRequest", {
@@ -19218,28 +19356,28 @@ a=extmap-allow-mixed`) !== -1) {
       var n, s, r, a;
       const o = this.descriptors.get(e);
       if (!o) {
-        Ze.warn("No descriptor for ".concat(e));
+        et.warn("No descriptor for ".concat(e));
         return;
       }
       switch (this.descriptors.delete(e), o.type) {
         case "pending": {
           if (t.type === "ok") {
             const d = t.data, c = d.usesE2ee ? this.e2eeManager : null;
-            this.descriptors.set(d.pubHandle, _a.active(d, c)), (s = (n = o.completionFuture).resolve) === null || s === void 0 || s.call(n);
+            this.descriptors.set(d.pubHandle, Ra.active(d, c)), (s = (n = o.completionFuture).resolve) === null || s === void 0 || s.call(n);
           } else
             (a = (r = o.completionFuture).reject) === null || a === void 0 || a.call(r, t.error);
           return;
         }
         case "active": {
           if (o.publishState !== "republishing") {
-            Ze.warn("Track ".concat(e, " already active"));
+            et.warn("Track ".concat(e, " already active"));
             return;
           }
           if (t.type === "error") {
-            Ze.warn("Republish failed for track ".concat(e));
+            et.warn("Republish failed for track ".concat(e));
             return;
           }
-          Ze.debug("Track ".concat(e, " republished")), o.info.sid = t.data.sid, o.publishState = "published", this.descriptors.set(o.info.pubHandle, o);
+          et.debug("Track ".concat(e, " republished")), o.info.sid = t.data.sid, o.publishState = "published", this.descriptors.set(o.info.pubHandle, o);
         }
       }
     }
@@ -19251,11 +19389,11 @@ a=extmap-allow-mixed`) !== -1) {
       var t, n;
       const s = this.descriptors.get(e);
       if (!s) {
-        Ze.warn("No descriptor for ".concat(e));
+        et.warn("No descriptor for ".concat(e));
         return;
       }
       if (this.descriptors.delete(e), s.type !== "active") {
-        Ze.warn("Track ".concat(e, " not active"));
+        et.warn("Track ".concat(e, " not active"));
         return;
       }
       s.publishState = "unpublished", (n = (t = s.unpublishingFuture).resolve) === null || n === void 0 || n.call(t);
@@ -19286,7 +19424,7 @@ a=extmap-allow-mixed`) !== -1) {
      * @internal
      **/
     shutdown() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var e, t, n, s;
         for (const r of this.descriptors.values())
           switch (r.type) {
@@ -19301,7 +19439,7 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
   }
-  class Lc extends C {
+  class Fc extends E {
     constructor(e, t, n, s, r) {
       super(e, n, r), this.sid = t, this.receiver = s;
     }
@@ -19333,7 +19471,7 @@ a=extmap-allow-mixed`) !== -1) {
      * @returns Promise<RTCStatsReport> | undefined
      */
     getRTCStatsReport() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var e;
         return !((e = this.receiver) === null || e === void 0) && e.getStats ? yield this.receiver.getStats() : void 0;
       });
@@ -19360,7 +19498,7 @@ a=extmap-allow-mixed`) !== -1) {
     }
     /* @internal */
     startMonitor() {
-      this.monitorInterval || (this.monitorInterval = setInterval(() => this.monitorReceiver(), rr)), ku() && this.registerTimeSyncUpdate();
+      this.monitorInterval || (this.monitorInterval = setInterval(() => this.monitorReceiver(), ar)), Tu() && this.registerTimeSyncUpdate();
     }
     registerTimeSyncUpdate() {
       const e = () => {
@@ -19381,15 +19519,15 @@ a=extmap-allow-mixed`) !== -1) {
       e();
     }
   }
-  class pf extends Lc {
+  class pf extends Fc {
     constructor(e, t, n, s, r, a) {
-      super(e, t, C.Kind.Audio, n, a), this.monitorReceiver = () => m(this, void 0, void 0, function* () {
+      super(e, t, E.Kind.Audio, n, a), this.monitorReceiver = () => f(this, void 0, void 0, function* () {
         if (!this.receiver) {
           this._currentBitrate = 0;
           return;
         }
         const o = yield this.getReceiverStats();
-        o && this.prevStats && this.receiver && (this._currentBitrate = gi(o, this.prevStats)), this.prevStats = o;
+        o && this.prevStats && this.receiver && (this._currentBitrate = vi(o, this.prevStats)), this.prevStats = o;
       }), this.audioContext = s, this.webAudioPluginNodes = [], r && (this.sinkId = r.deviceId);
     }
     /**
@@ -19419,7 +19557,7 @@ a=extmap-allow-mixed`) !== -1) {
      * @param deviceId audio output device
      */
     setSinkId(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         this.sinkId = e, yield Promise.all(this.attachedElements.map((t) => {
           if (Zn(t))
             return t.setSinkId(e);
@@ -19467,7 +19605,7 @@ a=extmap-allow-mixed`) !== -1) {
       (e = this.gainNode) === null || e === void 0 || e.disconnect(), (t = this.sourceNode) === null || t === void 0 || t.disconnect(), this.gainNode = void 0, this.sourceNode = void 0;
     }
     getReceiverStats() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         if (!this.receiver || !this.receiver.getStats)
           return;
         const e = yield this.receiver.getStats();
@@ -19490,25 +19628,25 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
   }
-  const Qi = 100;
-  class gf extends Lc {
+  const Xi = 100;
+  class gf extends Fc {
     constructor(e, t, n, s, r) {
-      super(e, t, C.Kind.Video, n, r), this.elementInfos = [], this.monitorReceiver = () => m(this, void 0, void 0, function* () {
+      super(e, t, E.Kind.Video, n, r), this.elementInfos = [], this.monitorReceiver = () => f(this, void 0, void 0, function* () {
         if (!this.receiver) {
           this._currentBitrate = 0;
           return;
         }
         const a = yield this.getReceiverStats();
-        a && this.prevStats && this.receiver && (this._currentBitrate = gi(a, this.prevStats)), this.prevStats = a;
-      }), this.debouncedHandleResize = tr(() => {
+        a && this.prevStats && this.receiver && (this._currentBitrate = vi(a, this.prevStats)), this.prevStats = a;
+      }), this.debouncedHandleResize = nr(() => {
         this.updateDimensions();
-      }, Qi), this.adaptiveStreamSettings = s;
+      }, Xi), this.adaptiveStreamSettings = s;
     }
     get isAdaptiveStream() {
       return this.adaptiveStreamSettings !== void 0;
     }
     setStreamState(e) {
-      super.setStreamState(e), this.log.debug("setStreamState", e), this.isAdaptiveStream && e === C.StreamState.Active && this.updateVisibility();
+      super.setStreamState(e), this.log.debug("setStreamState", e), this.isAdaptiveStream && e === E.StreamState.Active && this.updateVisibility();
     }
     /**
      * Note: When using adaptiveStream, you need to use remoteVideoTrack.attach() to add the track to a HTMLVideoElement, otherwise your video tracks might never start
@@ -19571,7 +19709,7 @@ a=extmap-allow-mixed`) !== -1) {
       return (e = this.prevStats) === null || e === void 0 ? void 0 : e.decoderImplementation;
     }
     getReceiverStats() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         if (!this.receiver || !this.receiver.getStats)
           return;
         const e = yield this.receiver.getStats();
@@ -19609,7 +19747,7 @@ a=extmap-allow-mixed`) !== -1) {
           get: () => super.handleAppVisibilityChanged
         }
       });
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         yield e.handleAppVisibilityChanged.call(this), this.isAdaptiveStream && this.updateVisibility();
       });
     }
@@ -19617,10 +19755,10 @@ a=extmap-allow-mixed`) !== -1) {
       var t, n;
       const s = this.elementInfos.reduce((d, c) => Math.max(d, c.visibilityChangedAt || 0), 0), r = !((n = (t = this.adaptiveStreamSettings) === null || t === void 0 ? void 0 : t.pauseVideoInBackground) !== null && n !== void 0) || n ? this.isInBackground : false, a = this.elementInfos.some((d) => d.pictureInPicture), o = this.elementInfos.some((d) => d.visible) && !r || a;
       if (!(this.lastVisible === o && !e)) {
-        if (!o && Date.now() - s < Qi) {
+        if (!o && Date.now() - s < Xi) {
           se.setTimeout(() => {
             this.updateVisibility();
-          }, Qi);
+          }, Xi);
           return;
         }
         this.lastVisible = o, this.emit(R.VisibilityChanged, o, this);
@@ -19642,7 +19780,7 @@ a=extmap-allow-mixed`) !== -1) {
     getPixelDensity() {
       var e;
       const t = (e = this.adaptiveStreamSettings) === null || e === void 0 ? void 0 : e.pixelDensity;
-      return t === "screen" ? Hr() : t || (Hr() > 2 ? 2 : 1);
+      return t === "screen" ? Kr() : t || (Kr() > 2 ? 2 : 1);
     }
   }
   class vf {
@@ -19661,12 +19799,17 @@ a=extmap-allow-mixed`) !== -1) {
         } = n;
         r === this.element && (this.isIntersecting = a, this.isPiP = tn(this.element), this.visibilityChangedAt = Date.now(), (s = this.handleVisibilityChanged) === null || s === void 0 || s.call(this));
       }, this.onEnterPiP = () => {
-        var n, s, r;
-        (s = (n = window.documentPictureInPicture) === null || n === void 0 ? void 0 : n.window) === null || s === void 0 || s.addEventListener("pagehide", this.onLeavePiP), this.isPiP = tn(this.element), (r = this.handleVisibilityChanged) === null || r === void 0 || r.call(this);
+        var n, s;
+        (s = (n = window.documentPictureInPicture) === null || n === void 0 ? void 0 : n.window) === null || s === void 0 || s.addEventListener("pagehide", this.onLeavePiP), queueMicrotask(() => {
+          requestAnimationFrame(() => {
+            var r;
+            this.isPiP = tn(this.element), (r = this.handleVisibilityChanged) === null || r === void 0 || r.call(this);
+          });
+        });
       }, this.onLeavePiP = () => {
         var n;
         this.isPiP = tn(this.element), (n = this.handleVisibilityChanged) === null || n === void 0 || n.call(this);
-      }, this.element = e, this.isIntersecting = t ?? Ps(e), this.isPiP = Te() && tn(e), this.visibilityChangedAt = 0;
+      }, this.element = e, this.isIntersecting = t ?? _s(e), this.isPiP = Se() && tn(e), this.visibilityChangedAt = 0;
     }
     width() {
       return this.element.clientWidth;
@@ -19676,21 +19819,21 @@ a=extmap-allow-mixed`) !== -1) {
     }
     observe() {
       var e, t, n;
-      this.isIntersecting = Ps(this.element), this.isPiP = tn(this.element), this.element.handleResize = () => {
+      this.isIntersecting = _s(this.element), this.isPiP = tn(this.element), this.element.handleResize = () => {
         var s;
         (s = this.handleResize) === null || s === void 0 || s.call(this);
-      }, this.element.handleVisibilityChanged = this.onVisibilityChanged, Gr().observe(this.element), Kr().observe(this.element), this.element.addEventListener("enterpictureinpicture", this.onEnterPiP), this.element.addEventListener("leavepictureinpicture", this.onLeavePiP), (e = window.documentPictureInPicture) === null || e === void 0 || e.addEventListener("enter", this.onEnterPiP), (n = (t = window.documentPictureInPicture) === null || t === void 0 ? void 0 : t.window) === null || n === void 0 || n.addEventListener("pagehide", this.onLeavePiP);
+      }, this.element.handleVisibilityChanged = this.onVisibilityChanged, Jr().observe(this.element), Gr().observe(this.element), this.element.addEventListener("enterpictureinpicture", this.onEnterPiP), this.element.addEventListener("leavepictureinpicture", this.onLeavePiP), (e = window.documentPictureInPicture) === null || e === void 0 || e.addEventListener("enter", this.onEnterPiP), (n = (t = window.documentPictureInPicture) === null || t === void 0 ? void 0 : t.window) === null || n === void 0 || n.addEventListener("pagehide", this.onLeavePiP);
     }
     stopObserving() {
       var e, t, n, s, r;
-      (e = Gr()) === null || e === void 0 || e.unobserve(this.element), (t = Kr()) === null || t === void 0 || t.unobserve(this.element), this.element.removeEventListener("enterpictureinpicture", this.onEnterPiP), this.element.removeEventListener("leavepictureinpicture", this.onLeavePiP), (n = window.documentPictureInPicture) === null || n === void 0 || n.removeEventListener("enter", this.onEnterPiP), (r = (s = window.documentPictureInPicture) === null || s === void 0 ? void 0 : s.window) === null || r === void 0 || r.removeEventListener("pagehide", this.onLeavePiP);
+      (e = Jr()) === null || e === void 0 || e.unobserve(this.element), (t = Gr()) === null || t === void 0 || t.unobserve(this.element), this.element.removeEventListener("enterpictureinpicture", this.onEnterPiP), this.element.removeEventListener("leavepictureinpicture", this.onLeavePiP), (n = window.documentPictureInPicture) === null || n === void 0 || n.removeEventListener("enter", this.onEnterPiP), (r = (s = window.documentPictureInPicture) === null || s === void 0 ? void 0 : s.window) === null || r === void 0 || r.removeEventListener("pagehide", this.onLeavePiP);
     }
   }
   function tn(i) {
     var e, t;
-    return document.pictureInPictureElement === i ? true : !((e = window.documentPictureInPicture) === null || e === void 0) && e.window ? Ps(i, (t = window.documentPictureInPicture) === null || t === void 0 ? void 0 : t.window) : false;
+    return document.pictureInPictureElement === i ? true : !((e = window.documentPictureInPicture) === null || e === void 0) && e.window ? _s(i, (t = window.documentPictureInPicture) === null || t === void 0 ? void 0 : t.window) : false;
   }
-  function Ps(i, e) {
+  function _s(i, e) {
     const t = e || window;
     let n = i.offsetTop, s = i.offsetLeft;
     const r = i.offsetWidth, a = i.offsetHeight, {
@@ -19702,14 +19845,14 @@ a=extmap-allow-mixed`) !== -1) {
       i = i.offsetParent, n += i.offsetTop, s += i.offsetLeft;
     return n < t.pageYOffset + t.innerHeight && s < t.pageXOffset + t.innerWidth && n + a > t.pageYOffset && s + r > t.pageXOffset && !o && d !== "none";
   }
-  class nt extends Ie.EventEmitter {
+  class it extends Ie.EventEmitter {
     constructor(e, t, n, s) {
       var r;
       super(), this.metadataMuted = false, this.encryption = J.NONE, this.log = U, this.handleMuted = () => {
         this.emit(R.Muted);
       }, this.handleUnmuted = () => {
         this.emit(R.Unmuted);
-      }, this.log = Ee((r = s == null ? void 0 : s.loggerName) !== null && r !== void 0 ? r : fe.Publication), this.loggerContextCb = this.loggerContextCb, this.setMaxListeners(100), this.kind = e, this.trackSid = t, this.trackName = n, this.source = C.Source.Unknown;
+      }, this.log = Ee((r = s == null ? void 0 : s.loggerName) !== null && r !== void 0 ? r : fe.Publication), this.loggerContextCb = this.loggerContextCb, this.setMaxListeners(100), this.kind = e, this.trackSid = t, this.trackName = n, this.source = E.Source.Unknown;
     }
     /** @internal */
     setTrack(e) {
@@ -19742,12 +19885,12 @@ a=extmap-allow-mixed`) !== -1) {
      * an [VideoTrack] if this publication holds a video track
      */
     get videoTrack() {
-      if (pt(this.track))
+      if (gt(this.track))
         return this.track;
     }
     /** @internal */
     updateInfo(e) {
-      this.trackSid = e.sid, this.trackName = e.name, this.source = C.sourceFromProto(e.source), this.mimeType = e.mimeType, this.kind === C.Kind.Video && e.width > 0 && (this.dimensions = {
+      this.trackSid = e.sid, this.trackName = e.name, this.source = E.sourceFromProto(e.source), this.mimeType = e.mimeType, this.kind === E.Kind.Video && e.width > 0 && (this.dimensions = {
         width: e.width,
         height: e.height
       }, this.simulcasted = e.simulcast), this.encryption = e.encryption, this.trackInfo = e, this.log.debug("update publication info", Object.assign(Object.assign({}, this.logContext), {
@@ -19761,8 +19904,8 @@ a=extmap-allow-mixed`) !== -1) {
     }))(i.SubscriptionStatus || (i.SubscriptionStatus = {})), (function(e) {
       e.Allowed = "allowed", e.NotAllowed = "not_allowed";
     })(i.PermissionStatus || (i.PermissionStatus = {}));
-  })(nt || (nt = {}));
-  class _s extends nt {
+  })(it || (it = {}));
+  class Rs extends it {
     get isUpstreamPaused() {
       var e;
       return (e = this.track) === null || e === void 0 ? void 0 : e.isUpstreamPaused;
@@ -19771,7 +19914,7 @@ a=extmap-allow-mixed`) !== -1) {
       super(e, t.sid, t.name, s), this.track = void 0, this.handleTrackEnded = () => {
         this.emit(R.Ended);
       }, this.handleCpuConstrained = () => {
-        this.track && pt(this.track) && this.emit(R.CpuConstrained, this.track);
+        this.track && gt(this.track) && this.emit(R.CpuConstrained, this.track);
       }, this.updateInfo(t), this.setTrack(n);
     }
     setTrack(e) {
@@ -19793,7 +19936,7 @@ a=extmap-allow-mixed`) !== -1) {
      * Mute the track associated with this publication
      */
     mute() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var e;
         return (e = this.track) === null || e === void 0 ? void 0 : e.mute();
       });
@@ -19802,7 +19945,7 @@ a=extmap-allow-mixed`) !== -1) {
      * Unmute track associated with this publication
      */
     unmute() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var e;
         return (e = this.track) === null || e === void 0 ? void 0 : e.unmute();
       });
@@ -19813,7 +19956,7 @@ a=extmap-allow-mixed`) !== -1) {
      * Useful if you want to pause the stream without pausing the local media stream track
      */
     pauseUpstream() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var e;
         yield (e = this.track) === null || e === void 0 ? void 0 : e.pauseUpstream();
       });
@@ -19823,7 +19966,7 @@ a=extmap-allow-mixed`) !== -1) {
      * and signals "unmuted" event to other participants (unless the track is explicitly muted)
      */
     resumeUpstream() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var e;
         yield (e = this.track) === null || e === void 0 ? void 0 : e.resumeUpstream();
       });
@@ -19836,15 +19979,15 @@ a=extmap-allow-mixed`) !== -1) {
       } else return [];
     }
   }
-  function Ci(i, e) {
-    return m(this, void 0, void 0, function* () {
+  function Ei(i, e) {
+    return f(this, void 0, void 0, function* () {
       i ?? (i = {});
       let t = false;
       const {
         audioProcessor: n,
         videoProcessor: s,
         optionsWithoutProcessor: r
-      } = uc(i);
+      } = fc(i);
       let a = r.audio, o = r.video;
       if (n && typeof r.audio == "object" && (r.audio.processor = n), s && typeof r.video == "object" && (r.video.processor = s), i.audio && typeof r.audio == "object" && typeof r.audio.deviceId == "string") {
         const u = r.audio.deviceId;
@@ -19873,28 +20016,28 @@ a=extmap-allow-mixed`) !== -1) {
       })), r.video === true ? r.video = {
         deviceId: "default"
       } : typeof r.video == "object" && !r.video.deviceId && (r.video.deviceId = "default");
-      const d = cc(r, kc, Tc), c = zs(d), l = navigator.mediaDevices.getUserMedia(c);
+      const d = lc(r, Sc, Cc), c = Ys(d), l = navigator.mediaDevices.getUserMedia(c);
       r.audio && (oe.userMediaPromiseMap.set("audioinput", l), l.catch(() => oe.userMediaPromiseMap.delete("audioinput"))), r.video && (oe.userMediaPromiseMap.set("videoinput", l), l.catch(() => oe.userMediaPromiseMap.delete("videoinput")));
       try {
         const u = yield l;
-        return yield Promise.all(u.getTracks().map((h) => m(this, void 0, void 0, function* () {
-          const f = h.kind === "audio";
-          let v = f ? d.audio : d.video;
+        return yield Promise.all(u.getTracks().map((h) => f(this, void 0, void 0, function* () {
+          const m = h.kind === "audio";
+          let v = m ? d.audio : d.video;
           (typeof v == "boolean" || !v) && (v = {});
           let g;
-          const T = f ? c.audio : c.video;
+          const T = m ? c.audio : c.video;
           typeof T != "boolean" && (g = T);
           const k = h.getSettings().deviceId;
           g != null && g.deviceId && Pt(g.deviceId) !== k ? g.deviceId = k : g || (g = {
             deviceId: k
           });
-          const w = Dh(h, g, e);
-          return w.kind === C.Kind.Video ? w.source = C.Source.Camera : w.kind === C.Kind.Audio && (w.source = C.Source.Microphone), w.mediaStream = u, ze(w) && n ? yield w.setProcessor(n) : pt(w) && s && (yield w.setProcessor(s)), w;
+          const S = Mh(h, g, e);
+          return S.kind === E.Kind.Video ? S.source = E.Source.Camera : S.kind === E.Kind.Audio && (S.source = E.Source.Microphone), S.mediaStream = u, ze(S) && n ? yield S.setProcessor(n) : gt(S) && s && (yield S.setProcessor(s)), S;
         })));
       } catch (u) {
         if (!t)
           throw u;
-        return Ci(Object.assign(Object.assign({}, i), {
+        return Ei(Object.assign(Object.assign({}, i), {
           audio: a,
           video: o
         }), e);
@@ -19902,34 +20045,34 @@ a=extmap-allow-mixed`) !== -1) {
     });
   }
   function bf(i) {
-    return m(this, void 0, void 0, function* () {
-      return (yield Ci({
+    return f(this, void 0, void 0, function* () {
+      return (yield Ei({
         audio: false,
         video: i ?? true
       }))[0];
     });
   }
   function yf(i) {
-    return m(this, void 0, void 0, function* () {
-      return (yield Ci({
+    return f(this, void 0, void 0, function* () {
+      return (yield Ei({
         audio: i ?? true,
         video: false
       }))[0];
     });
   }
   function Lm(i) {
-    return m(this, void 0, void 0, function* () {
-      if (i === void 0 && (i = {}), i.resolution === void 0 && !hc() && (i.resolution = pi.h1080fps30.resolution), navigator.mediaDevices.getDisplayMedia === void 0)
-        throw new mi("getDisplayMedia not supported");
-      const e = lc(i), t = yield navigator.mediaDevices.getDisplayMedia(e), n = t.getVideoTracks();
+    return f(this, void 0, void 0, function* () {
+      if (i === void 0 && (i = {}), i.resolution === void 0 && !mc() && (i.resolution = gi.h1080fps30.resolution), navigator.mediaDevices.getDisplayMedia === void 0)
+        throw new pi("getDisplayMedia not supported");
+      const e = hc(i), t = yield navigator.mediaDevices.getDisplayMedia(e), n = t.getVideoTracks();
       if (n.length === 0)
         throw new Je("no video track found");
       const s = new kn(n[0], void 0, false);
-      s.source = C.Source.ScreenShare;
+      s.source = E.Source.ScreenShare;
       const r = [s];
       if (t.getAudioTracks().length > 0) {
         const a = new yn(t.getAudioTracks()[0], void 0, false);
-        a.source = C.Source.ScreenShareAudio, r.push(a);
+        a.source = E.Source.ScreenShareAudio, r.push(a);
       }
       return r;
     });
@@ -19952,7 +20095,7 @@ a=extmap-allow-mixed`) !== -1) {
         return ct.Unknown;
     }
   }
-  class Uc extends Ie.EventEmitter {
+  class Bc extends Ie.EventEmitter {
     get logContext() {
       var e, t;
       return Object.assign({}, (t = (e = this.loggerOptions) === null || e === void 0 ? void 0 : e.loggerContextCb) === null || t === void 0 ? void 0 : t.call(e));
@@ -20006,7 +20149,7 @@ a=extmap-allow-mixed`) !== -1) {
      * @returns a promise that resolves when the participant is active
      */
     waitUntilActive() {
-      return this.isActive ? Promise.resolve() : this.activeFuture ? this.activeFuture.promise : (this.activeFuture = new Se(), this.once(I.Active, () => {
+      return this.isActive ? Promise.resolve() : this.activeFuture ? this.activeFuture.promise : (this.activeFuture = new be(), this.once(I.Active, () => {
         var e, t;
         (t = (e = this.activeFuture) === null || e === void 0 ? void 0 : e.resolve) === null || t === void 0 || t.call(e), this.activeFuture = void 0;
       }), this.activeFuture.promise);
@@ -20016,16 +20159,16 @@ a=extmap-allow-mixed`) !== -1) {
     }
     get isCameraEnabled() {
       var e;
-      const t = this.getTrackPublication(C.Source.Camera);
+      const t = this.getTrackPublication(E.Source.Camera);
       return !(!((e = t == null ? void 0 : t.isMuted) !== null && e !== void 0) || e);
     }
     get isMicrophoneEnabled() {
       var e;
-      const t = this.getTrackPublication(C.Source.Microphone);
+      const t = this.getTrackPublication(E.Source.Microphone);
       return !(!((e = t == null ? void 0 : t.isMuted) !== null && e !== void 0) || e);
     }
     get isScreenShareEnabled() {
-      return !!this.getTrackPublication(C.Source.ScreenShare);
+      return !!this.getTrackPublication(E.Source.ScreenShare);
     }
     get isLocal() {
       return false;
@@ -20054,7 +20197,7 @@ a=extmap-allow-mixed`) !== -1) {
      * Updates metadata from server
      **/
     _setAttributes(e) {
-      const t = Tu(this.attributes, e);
+      const t = Su(this.attributes, e);
       this._attributes = e, Object.keys(t).length > 0 && this.emit(I.AttributesChanged, t);
     }
     /** @internal */
@@ -20096,10 +20239,10 @@ a=extmap-allow-mixed`) !== -1) {
       });
       const t = e;
       switch (t.track && (t.track.sid = e.trackSid), this.trackPublications.set(e.trackSid, e), e.kind) {
-        case C.Kind.Audio:
+        case E.Kind.Audio:
           this.audioTrackPublications.set(e.trackSid, e);
           break;
-        case C.Kind.Video:
+        case E.Kind.Video:
           this.videoTrackPublications.set(e.trackSid, e);
           break;
       }
@@ -20109,59 +20252,59 @@ a=extmap-allow-mixed`) !== -1) {
     var e, t, n;
     if (!i.participantSid && !i.participantIdentity)
       throw new Error("Invalid track permission, must provide at least one of participantIdentity and participantSid");
-    return new bo({
+    return new yo({
       participantIdentity: (e = i.participantIdentity) !== null && e !== void 0 ? e : "",
       participantSid: (t = i.participantSid) !== null && t !== void 0 ? t : "",
       allTracks: (n = i.allowAll) !== null && n !== void 0 ? n : false,
       trackSids: i.allowedTrackSids || []
     });
   }
-  class Sf extends Uc {
+  class Sf extends Bc {
     /** @internal */
     constructor(e, t, n, s, r, a, o) {
       super(e, t, void 0, void 0, void 0, {
         loggerName: s.loggerName,
         loggerContextCb: () => this.engine.logContext
       }), this.pendingPublishing = /* @__PURE__ */ new Set(), this.pendingPublishPromises = /* @__PURE__ */ new Map(), this.participantTrackPermissions = [], this.allParticipantsAllowedToSubscribe = true, this.encryptionType = J.NONE, this.e2eeStateMutex = new ce(), this.enabledPublishVideoCodecs = [], this.pendingAcks = /* @__PURE__ */ new Map(), this.pendingResponses = /* @__PURE__ */ new Map(), this.handleReconnecting = () => {
-        this.reconnectFuture || (this.reconnectFuture = new Se());
+        this.reconnectFuture || (this.reconnectFuture = new be());
       }, this.handleReconnected = () => {
         var d, c;
         (c = (d = this.reconnectFuture) === null || d === void 0 ? void 0 : d.resolve) === null || c === void 0 || c.call(d), this.reconnectFuture = void 0, this.updateTrackSubscriptionPermissions();
       }, this.handleClosing = () => {
-        var d, c, l, u, h, f;
-        this.reconnectFuture && (this.reconnectFuture.promise.catch((v) => this.log.warn(v.message, this.logContext)), (c = (d = this.reconnectFuture) === null || d === void 0 ? void 0 : d.reject) === null || c === void 0 || c.call(d, new Error("Got disconnected during reconnection attempt")), this.reconnectFuture = void 0), this.signalConnectedFuture && ((u = (l = this.signalConnectedFuture).reject) === null || u === void 0 || u.call(l, new Error("Got disconnected without signal connected")), this.signalConnectedFuture = void 0), (f = (h = this.activeAgentFuture) === null || h === void 0 ? void 0 : h.reject) === null || f === void 0 || f.call(h, new Error("Got disconnected without active agent present")), this.activeAgentFuture = void 0, this.firstActiveAgent = void 0;
+        var d, c, l, u, h, m;
+        this.reconnectFuture && (this.reconnectFuture.promise.catch((v) => this.log.warn(v.message, this.logContext)), (c = (d = this.reconnectFuture) === null || d === void 0 ? void 0 : d.reject) === null || c === void 0 || c.call(d, new Error("Got disconnected during reconnection attempt")), this.reconnectFuture = void 0), this.signalConnectedFuture && ((u = (l = this.signalConnectedFuture).reject) === null || u === void 0 || u.call(l, new Error("Got disconnected without signal connected")), this.signalConnectedFuture = void 0), (m = (h = this.activeAgentFuture) === null || h === void 0 ? void 0 : h.reject) === null || m === void 0 || m.call(h, new Error("Got disconnected without active agent present")), this.activeAgentFuture = void 0, this.firstActiveAgent = void 0;
       }, this.handleSignalConnected = (d) => {
         var c, l;
-        d.participant && this.updateInfo(d.participant), this.signalConnectedFuture || (this.signalConnectedFuture = new Se()), (l = (c = this.signalConnectedFuture).resolve) === null || l === void 0 || l.call(c);
+        d.participant && this.updateInfo(d.participant), this.signalConnectedFuture || (this.signalConnectedFuture = new be()), (l = (c = this.signalConnectedFuture).resolve) === null || l === void 0 || l.call(c);
       }, this.handleSignalRequestResponse = (d) => {
         const {
           requestId: c,
           reason: l,
           message: u
         } = d, h = this.pendingSignalRequests.get(c);
-        switch (h && (l !== yt.OK && h.reject(new Br(u, l)), this.pendingSignalRequests.delete(c)), d.request.case) {
+        switch (h && (l !== kt.OK && h.reject(new jr(u, l)), this.pendingSignalRequests.delete(c)), d.request.case) {
           case "publishDataTrack": {
-            let f;
+            let m;
             switch (d.reason) {
-              case yt.NOT_ALLOWED:
-                f = re.notAllowed(d.message);
+              case kt.NOT_ALLOWED:
+                m = re.notAllowed(d.message);
                 break;
-              case yt.DUPLICATE_NAME:
-                f = re.duplicateName(d.message);
+              case kt.DUPLICATE_NAME:
+                m = re.duplicateName(d.message);
                 break;
-              case yt.INVALID_NAME:
-                f = re.invalidName(d.message);
+              case kt.INVALID_NAME:
+                m = re.invalidName(d.message);
                 break;
-              case yt.LIMIT_EXCEEDED:
-                f = re.limitReached(d.message);
+              case kt.LIMIT_EXCEEDED:
+                m = re.limitReached(d.message);
                 break;
               default:
-                f = re.unknown(d.reason, d.message);
+                m = re.unknown(d.reason, d.message);
                 return;
             }
             this.roomOutgoingDataTrackManager.receivedSfuPublishResponse(d.request.value.pubHandle, {
               type: "error",
-              error: f
+              error: m
             });
             break;
           }
@@ -20170,7 +20313,7 @@ a=extmap-allow-mixed`) !== -1) {
         switch (d.value.case) {
           case "rpcResponse":
             let c = d.value.value, l = null, u = null;
-            c.value.case === "payload" ? l = c.value.value : c.value.case === "error" && (u = Z.fromProto(c.value.value)), this.handleIncomingRpcResponse(c.requestId, l, u);
+            c.value.case === "payload" ? l = c.value.value : c.value.case === "error" && (u = ee.fromProto(c.value.value)), this.handleIncomingRpcResponse(c.requestId, l, u);
             break;
           case "rpcAck":
             let h = d.value.value;
@@ -20203,9 +20346,9 @@ a=extmap-allow-mixed`) !== -1) {
         this.engine.client.sendUpdateLocalAudioTrack(c.trackSid, c.getTrackFeatures());
       }, this.onTrackCpuConstrained = (d, c) => {
         this.log.debug("track cpu constrained", Object.assign(Object.assign({}, this.logContext), j(c))), this.emit(I.LocalTrackCpuConstrained, d, c);
-      }, this.handleSubscribedQualityUpdate = (d) => m(this, void 0, void 0, function* () {
-        var c, l, u, h, f;
-        if (!(!((f = this.roomOptions) === null || f === void 0) && f.dynacast))
+      }, this.handleSubscribedQualityUpdate = (d) => f(this, void 0, void 0, function* () {
+        var c, l, u, h, m;
+        if (!(!((m = this.roomOptions) === null || m === void 0) && m.dynacast))
           return;
         const v = this.videoTrackPublications.get(d.trackSid);
         if (!v) {
@@ -20218,10 +20361,10 @@ a=extmap-allow-mixed`) !== -1) {
           return;
         const g = yield v.videoTrack.setPublishingCodecs(d.subscribedCodecs);
         try {
-          for (var T = !0, k = Ue(g), w; w = yield k.next(), c = w.done, !c; T = !0) {
-            h = w.value, T = !1;
+          for (var T = !0, k = Ue(g), S; S = yield k.next(), c = S.done, !c; T = !0) {
+            h = S.value, T = !1;
             const O = h;
-            vu(O) && (this.log.debug("publish ".concat(O, " for ").concat(v.videoTrack.sid), Object.assign(Object.assign({}, this.logContext), j(v))), yield this.publishAdditionalCodecForTrack(v.videoTrack, O, v.options));
+            bu(O) && (this.log.debug("publish ".concat(O, " for ").concat(v.videoTrack.sid), Object.assign(Object.assign({}, this.logContext), j(v))), yield this.publishAdditionalCodecForTrack(v.videoTrack, O, v.options));
           }
         } catch (O) {
           l = {
@@ -20243,19 +20386,19 @@ a=extmap-allow-mixed`) !== -1) {
           return;
         }
         this.unpublishTrack(c.track);
-      }, this.handleTrackEnded = (d) => m(this, void 0, void 0, function* () {
-        if (d.source === C.Source.ScreenShare || d.source === C.Source.ScreenShareAudio)
+      }, this.handleTrackEnded = (d) => f(this, void 0, void 0, function* () {
+        if (d.source === E.Source.ScreenShare || d.source === E.Source.ScreenShareAudio)
           this.log.debug("unpublishing local track due to TrackEnded", Object.assign(Object.assign({}, this.logContext), j(d))), this.unpublishTrack(d);
         else if (d.isUserProvided)
           yield d.mute();
-        else if (et(d) || at(d))
+        else if (tt(d) || $e(d))
           try {
-            if (Te())
+            if (Se())
               try {
                 const c = yield navigator == null ? void 0 : navigator.permissions.query({
                   // the permission query for camera and microphone currently not supported in Safari and Firefox
                   // @ts-ignore
-                  name: d.source === C.Source.Camera ? "camera" : "microphone"
+                  name: d.source === E.Source.Camera ? "camera" : "microphone"
                 });
                 if (c && c.state === "denied")
                   throw this.log.warn("user has revoked access to ".concat(d.source), Object.assign(Object.assign({}, this.logContext), j(d))), c.onchange = () => {
@@ -20263,7 +20406,7 @@ a=extmap-allow-mixed`) !== -1) {
                   }, new Error("GetUserMedia Permission denied");
               } catch {
               }
-            d.isMuted || (this.log.debug("track ended, attempting to use a different device", Object.assign(Object.assign({}, this.logContext), j(d))), et(d) ? yield d.restartTrack({
+            d.isMuted || (this.log.debug("track ended, attempting to use a different device", Object.assign(Object.assign({}, this.logContext), j(d))), tt(d) ? yield d.restartTrack({
               deviceId: "default"
             }) : yield d.restartTrack());
           } catch {
@@ -20295,10 +20438,10 @@ a=extmap-allow-mixed`) !== -1) {
      */
     setupEngine(e) {
       var t;
-      this.engine = e, this.engine.on(_.RemoteMute, (n, s) => {
+      this.engine = e, this.engine.on(P.RemoteMute, (n, s) => {
         const r = this.trackPublications.get(n);
         !r || !r.track || (s ? r.mute() : r.unmute());
-      }), !((t = this.signalConnectedFuture) === null || t === void 0) && t.isResolved && (this.signalConnectedFuture = void 0), this.engine.on(_.Connected, this.handleReconnected).on(_.SignalConnected, this.handleSignalConnected).on(_.SignalRestarted, this.handleReconnected).on(_.SignalResumed, this.handleReconnected).on(_.Restarting, this.handleReconnecting).on(_.Resuming, this.handleReconnecting).on(_.LocalTrackUnpublished, this.handleLocalTrackUnpublished).on(_.SubscribedQualityUpdate, this.handleSubscribedQualityUpdate).on(_.Closing, this.handleClosing).on(_.SignalRequestResponse, this.handleSignalRequestResponse).on(_.DataPacketReceived, this.handleDataPacket);
+      }), !((t = this.signalConnectedFuture) === null || t === void 0) && t.isResolved && (this.signalConnectedFuture = void 0), this.engine.on(P.Connected, this.handleReconnected).on(P.SignalConnected, this.handleSignalConnected).on(P.SignalRestarted, this.handleReconnected).on(P.SignalResumed, this.handleReconnected).on(P.Restarting, this.handleReconnecting).on(P.Resuming, this.handleReconnecting).on(P.LocalTrackUnpublished, this.handleLocalTrackUnpublished).on(P.SubscribedQualityUpdate, this.handleSubscribedQualityUpdate).on(P.Closing, this.handleClosing).on(P.SignalRequestResponse, this.handleSignalRequestResponse).on(P.DataPacketReceived, this.handleDataPacket);
     }
     /**
      * Sets and updates the metadata of the local participant.
@@ -20307,7 +20450,7 @@ a=extmap-allow-mixed`) !== -1) {
      * @param metadata
      */
     setMetadata(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         yield this.requestMetadataUpdate({
           metadata: e
         });
@@ -20320,7 +20463,7 @@ a=extmap-allow-mixed`) !== -1) {
      * @param metadata
      */
     setName(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         yield this.requestMetadataUpdate({
           name: e
         });
@@ -20333,14 +20476,14 @@ a=extmap-allow-mixed`) !== -1) {
      * @param attributes attributes to update
      */
     setAttributes(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         yield this.requestMetadataUpdate({
           attributes: e
         });
       });
     }
     requestMetadataUpdate(e) {
-      return m(this, arguments, void 0, function(t) {
+      return f(this, arguments, void 0, function(t) {
         var n = this;
         let {
           metadata: s,
@@ -20348,11 +20491,11 @@ a=extmap-allow-mixed`) !== -1) {
           attributes: a
         } = t;
         return (function* () {
-          return new ue((o, d) => m(n, void 0, void 0, function* () {
+          return new ue((o, d) => f(n, void 0, void 0, function* () {
             var c, l;
             try {
               let u = !1;
-              const h = yield this.engine.client.sendUpdateLocalMetadata((c = s ?? this.metadata) !== null && c !== void 0 ? c : "", (l = r ?? this.name) !== null && l !== void 0 ? l : "", a), f = performance.now();
+              const h = yield this.engine.client.sendUpdateLocalMetadata((c = s ?? this.metadata) !== null && c !== void 0 ? c : "", (l = r ?? this.name) !== null && l !== void 0 ? l : "", a), m = performance.now();
               for (this.pendingSignalRequests.set(h, {
                 resolve: o,
                 reject: (v) => {
@@ -20363,7 +20506,7 @@ a=extmap-allow-mixed`) !== -1) {
                   metadata: s,
                   attributes: a
                 }
-              }); performance.now() - f < 5e3 && !u; ) {
+              }); performance.now() - m < 5e3 && !u; ) {
                 if ((!r || this.name === r) && (!s || this.metadata === s) && (!a || Object.entries(a).every((v) => {
                   let [g, T] = v;
                   return this.attributes[g] === T || T === "" && !this.attributes[g];
@@ -20373,7 +20516,7 @@ a=extmap-allow-mixed`) !== -1) {
                 }
                 yield he(50);
               }
-              d(new Br("Request to update local metadata timed out", "TimeoutError"));
+              d(new jr("Request to update local metadata timed out", "TimeoutError"));
             } catch (u) {
               u instanceof Error ? d(u) : d(new Error(String(u)));
             }
@@ -20388,7 +20531,7 @@ a=extmap-allow-mixed`) !== -1) {
      * Resolves with a `LocalTrackPublication` instance if successful and `undefined` otherwise
      */
     setCameraEnabled(e, t, n) {
-      return this.setTrackEnabled(C.Source.Camera, e, t, n);
+      return this.setTrackEnabled(E.Source.Camera, e, t, n);
     }
     /**
      * Enable or disable a participant's microphone track.
@@ -20397,18 +20540,18 @@ a=extmap-allow-mixed`) !== -1) {
      * Resolves with a `LocalTrackPublication` instance if successful and `undefined` otherwise
      */
     setMicrophoneEnabled(e, t, n) {
-      return this.setTrackEnabled(C.Source.Microphone, e, t, n);
+      return this.setTrackEnabled(E.Source.Microphone, e, t, n);
     }
     /**
      * Start or stop sharing a participant's screen
      * Resolves with a `LocalTrackPublication` instance if successful and `undefined` otherwise
      */
     setScreenShareEnabled(e, t, n) {
-      return this.setTrackEnabled(C.Source.ScreenShare, e, t, n);
+      return this.setTrackEnabled(E.Source.ScreenShare, e, t, n);
     }
     /** @internal */
     setE2EEEnabled(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         const t = yield this.e2eeStateMutex.lock();
         try {
           if (this.encryptionType = e ? J.GCM : J.NONE, yield Promise.all(this.pendingPublishPromises.values()), this.trackPublications.size === 0 || Array.from(this.trackPublications.values()).every((n) => n.isEncrypted === e))
@@ -20420,7 +20563,7 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     setTrackEnabled(e, t, n, s) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var r, a;
         this.log.debug("setTrackEnabled", Object.assign(Object.assign({}, this.logContext), {
           source: e,
@@ -20441,17 +20584,17 @@ a=extmap-allow-mixed`) !== -1) {
             this.pendingPublishing.add(e);
             try {
               switch (e) {
-                case C.Source.Camera:
+                case E.Source.Camera:
                   d = yield this.createTracks({
                     video: (r = n) !== null && r !== void 0 ? r : !0
                   });
                   break;
-                case C.Source.Microphone:
+                case E.Source.Microphone:
                   d = yield this.createTracks({
                     audio: (a = n) !== null && a !== void 0 ? a : !0
                   });
                   break;
-                case C.Source.ScreenShare:
+                case E.Source.ScreenShare:
                   d = yield this.createScreenTracks(Object.assign({}, n));
                   break;
                 default:
@@ -20460,11 +20603,11 @@ a=extmap-allow-mixed`) !== -1) {
             } catch (c) {
               throw d == null || d.forEach((l) => {
                 l.stop();
-              }), c instanceof Error && this.emit(I.MediaDevicesError, c, gs(e)), this.pendingPublishing.delete(e), c;
+              }), c instanceof Error && this.emit(I.MediaDevicesError, c, vs(e)), this.pendingPublishing.delete(e), c;
             }
             for (const c of d) {
               const l = Object.assign(Object.assign({}, this.roomOptions.publishDefaults), n);
-              e === C.Source.Microphone && ze(c) && l.preConnectBuffer && (this.log.info("starting preconnect buffer for microphone", Object.assign({}, this.logContext)), c.startPreConnectBuffer());
+              e === E.Source.Microphone && ze(c) && l.preConnectBuffer && (this.log.info("starting preconnect buffer for microphone", Object.assign({}, this.logContext)), c.startPreConnectBuffer());
             }
             try {
               const c = [];
@@ -20482,10 +20625,9 @@ a=extmap-allow-mixed`) !== -1) {
         else if (!(o != null && o.track) && this.pendingPublishing.has(e) && (o = yield this.waitForPendingPublicationOfSource(e), o || this.log.info("waiting for pending publication promise timed out", Object.assign(Object.assign({}, this.logContext), {
           source: e
         }))), o && o.track)
-          if (e === C.Source.ScreenShare) {
-            o = yield this.unpublishTrack(o.track);
-            const d = this.getTrackPublication(C.Source.ScreenShareAudio);
-            d && d.track && this.unpublishTrack(d.track);
+          if (e === E.Source.ScreenShare) {
+            const d = [this.unpublishTrack(o.track)], c = this.getTrackPublication(E.Source.ScreenShareAudio);
+            c && c.track && d.push(this.unpublishTrack(c.track)), [o] = yield Promise.all(d);
           } else
             yield o.mute();
         return o;
@@ -20496,9 +20638,9 @@ a=extmap-allow-mixed`) !== -1) {
      * displaying a single Permission Dialog box to the end user.
      */
     enableCameraAndMicrophone() {
-      return m(this, void 0, void 0, function* () {
-        if (!(this.pendingPublishing.has(C.Source.Camera) || this.pendingPublishing.has(C.Source.Microphone))) {
-          this.pendingPublishing.add(C.Source.Camera), this.pendingPublishing.add(C.Source.Microphone);
+      return f(this, void 0, void 0, function* () {
+        if (!(this.pendingPublishing.has(E.Source.Camera) || this.pendingPublishing.has(E.Source.Microphone))) {
+          this.pendingPublishing.add(E.Source.Camera), this.pendingPublishing.add(E.Source.Microphone);
           try {
             const e = yield this.createTracks({
               audio: !0,
@@ -20506,7 +20648,7 @@ a=extmap-allow-mixed`) !== -1) {
             });
             yield Promise.all(e.map((t) => this.publishTrack(t)));
           } finally {
-            this.pendingPublishing.delete(C.Source.Camera), this.pendingPublishing.delete(C.Source.Microphone);
+            this.pendingPublishing.delete(E.Source.Camera), this.pendingPublishing.delete(E.Source.Microphone);
           }
         }
       });
@@ -20517,15 +20659,15 @@ a=extmap-allow-mixed`) !== -1) {
      * @returns
      */
     createTracks(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var t, n;
         e ?? (e = {});
-        const s = cc(e, (t = this.roomOptions) === null || t === void 0 ? void 0 : t.audioCaptureDefaults, (n = this.roomOptions) === null || n === void 0 ? void 0 : n.videoCaptureDefaults);
+        const s = lc(e, (t = this.roomOptions) === null || t === void 0 ? void 0 : t.audioCaptureDefaults, (n = this.roomOptions) === null || n === void 0 ? void 0 : n.videoCaptureDefaults);
         try {
-          return (yield Ci(s, {
+          return (yield Ei(s, {
             loggerName: this.roomOptions.loggerName,
             loggerContextCb: () => this.logContext
-          })).map((o) => (ze(o) && (this.microphoneError = void 0, o.setAudioContext(this.audioContext), o.source = C.Source.Microphone, this.emit(I.AudioStreamAcquired)), pt(o) && (this.cameraError = void 0, o.source = C.Source.Camera), o));
+          })).map((o) => (ze(o) && (this.microphoneError = void 0, o.setAudioContext(this.audioContext), o.source = E.Source.Microphone, this.emit(I.AudioStreamAcquired)), gt(o) && (this.cameraError = void 0, o.source = E.Source.Camera), o));
         } catch (r) {
           throw r instanceof Error && (e.audio && (this.microphoneError = r), e.video && (this.cameraError = r)), r;
         }
@@ -20537,18 +20679,18 @@ a=extmap-allow-mixed`) !== -1) {
      * If { audio: true }, and the browser supports audio capture, a LocalAudioTrack is also created.
      */
     createScreenTracks(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         if (e === void 0 && (e = {}), navigator.mediaDevices.getDisplayMedia === void 0)
-          throw new mi("getDisplayMedia not supported");
-        e.resolution === void 0 && !hc() && (e.resolution = pi.h1080fps30.resolution);
-        const t = lc(e), n = yield navigator.mediaDevices.getDisplayMedia(t), s = n.getVideoTracks();
+          throw new pi("getDisplayMedia not supported");
+        e.resolution === void 0 && !mc() && (e.resolution = gi.h1080fps30.resolution);
+        const t = hc(e), n = yield navigator.mediaDevices.getDisplayMedia(t), s = n.getVideoTracks();
         if (s.length === 0)
           throw new Je("no video track found");
         const r = new kn(s[0], void 0, false, {
           loggerName: this.roomOptions.loggerName,
           loggerContextCb: () => this.logContext
         });
-        r.source = C.Source.ScreenShare, e.contentHint && (r.mediaStreamTrack.contentHint = e.contentHint);
+        r.source = E.Source.ScreenShare, e.contentHint && (r.mediaStreamTrack.contentHint = e.contentHint);
         const a = [r];
         if (n.getAudioTracks().length > 0) {
           this.emit(I.AudioStreamAcquired);
@@ -20556,7 +20698,7 @@ a=extmap-allow-mixed`) !== -1) {
             loggerName: this.roomOptions.loggerName,
             loggerContextCb: () => this.logContext
           });
-          o.source = C.Source.ScreenShareAudio, a.push(o);
+          o.source = E.Source.ScreenShareAudio, a.push(o);
         }
         return a;
       });
@@ -20567,44 +20709,66 @@ a=extmap-allow-mixed`) !== -1) {
      * @param options
      */
     publishTrack(e, t) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         return this.publishOrRepublishTrack(e, t);
       });
     }
+    /**
+     * Waits for the engine's next `Restarted` event. Unlike `engine.waitForRestarted`, this does
+     * not short-circuit when `pcState === Connected` — at the point this is called (right after a
+     * `NegotiationError`) the PC transport is still connected, but `fullReconnectOnNext` has been
+     * set and `attemptReconnect` is queued via setTimeout. We need to wait for that restart to
+     * actually complete (which clears `pendingTrackResolvers` via `cleanupClient`) before retrying.
+     */
+    waitForNextEngineRestart() {
+      let e = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : 15e3;
+      return new Promise((t, n) => {
+        const s = () => {
+          clearTimeout(o), this.engine.off(P.Restarted, r), this.engine.off(P.Closing, a);
+        }, r = () => {
+          s(), t();
+        }, a = () => {
+          s(), n(new Error("engine closed before restart completed"));
+        }, o = setTimeout(() => {
+          s(), n(new Error("timed out waiting for engine restart"));
+        }, e);
+        this.engine.once(P.Restarted, r), this.engine.once(P.Closing, a);
+      });
+    }
     publishOrRepublishTrack(e, t) {
-      return m(this, arguments, void 0, function(n, s) {
+      return f(this, arguments, void 0, function(n, s) {
         var r = this;
-        let a = arguments.length > 2 && arguments[2] !== void 0 ? arguments[2] : false;
+        let a = arguments.length > 2 && arguments[2] !== void 0 ? arguments[2] : false, o = arguments.length > 3 && arguments[3] !== void 0 ? arguments[3] : false;
         return (function* () {
-          var o, d, c, l;
-          et(n) && n.setAudioContext(r.audioContext), yield (o = r.reconnectFuture) === null || o === void 0 ? void 0 : o.promise, r.republishPromise && !a && (yield r.republishPromise), _t(n) && r.pendingPublishPromises.has(n) && (yield r.pendingPublishPromises.get(n));
-          let u;
+          var d, c, l, u;
+          tt(n) && n.setAudioContext(r.audioContext), yield (d = r.reconnectFuture) === null || d === void 0 ? void 0 : d.promise, r.republishPromise && !a && (yield r.republishPromise), _t(n) && r.pendingPublishPromises.has(n) && (yield r.pendingPublishPromises.get(n));
+          let h;
           if (n instanceof MediaStreamTrack)
-            u = n.getConstraints();
+            h = n.getConstraints();
           else {
-            u = n.constraints;
-            let k;
+            h = n.constraints;
+            let S;
             switch (n.source) {
-              case C.Source.Microphone:
-                k = "audioinput";
+              case E.Source.Microphone:
+                S = "audioinput";
                 break;
-              case C.Source.Camera:
-                k = "videoinput";
+              case E.Source.Camera:
+                S = "videoinput";
             }
-            k && r.activeDeviceMap.has(k) && (u = Object.assign(Object.assign({}, u), {
-              deviceId: r.activeDeviceMap.get(k)
+            S && r.activeDeviceMap.has(S) && (h = Object.assign(Object.assign({}, h), {
+              deviceId: r.activeDeviceMap.get(S)
             }));
           }
           if (n instanceof MediaStreamTrack)
             switch (n.kind) {
               case "audio":
-                n = new yn(n, u, true, r.audioContext, {
+                n = new yn(n, h, true, r.audioContext, {
                   loggerName: r.roomOptions.loggerName,
                   loggerContextCb: () => r.logContext
                 });
                 break;
               case "video":
-                n = new kn(n, u, true, {
+                n = new kn(n, h, true, {
                   loggerName: r.roomOptions.loggerName,
                   loggerContextCb: () => r.logContext
                 });
@@ -20617,44 +20781,48 @@ a=extmap-allow-mixed`) !== -1) {
               loggerName: r.roomOptions.loggerName,
               loggerContextCb: () => r.logContext
             });
-          let h;
-          if (r.trackPublications.forEach((k) => {
-            k.track && k.track === n && (h = k);
-          }), h)
-            return r.log.warn("track has already been published, skipping", Object.assign(Object.assign({}, r.logContext), j(h))), h;
-          const f = Object.assign(Object.assign({}, r.roomOptions.publishDefaults), s), v = "channelCount" in n.mediaStreamTrack.getSettings() && // @ts-ignore `channelCount` on getSettings() is currently only available for Safari, but is generally the best way to determine a stereo track https://developer.mozilla.org/en-US/docs/Web/API/MediaTrackSettings/channelCount
-          n.mediaStreamTrack.getSettings().channelCount === 2 || n.mediaStreamTrack.getConstraints().channelCount === 2, g = (d = f.forceStereo) !== null && d !== void 0 ? d : v;
-          g && (f.dtx === void 0 && r.log.info("Opus DTX will be disabled for stereo tracks by default. Enable them explicitly to make it work.", Object.assign(Object.assign({}, r.logContext), j(n))), f.red === void 0 && r.log.info("Opus RED will be disabled for stereo tracks by default. Enable them explicitly to make it work."), (c = f.dtx) !== null && c !== void 0 || (f.dtx = false), (l = f.red) !== null && l !== void 0 || (f.red = false)), !Mu() && r.roomOptions.e2ee && (r.log.info("End-to-end encryption is set up, simulcast publishing will be disabled on Safari versions and iOS browsers running iOS < v17.2", Object.assign({}, r.logContext)), f.simulcast = false), f.source && (n.source = f.source);
-          const T = new Promise((k, w) => m(r, void 0, void 0, function* () {
+          let m;
+          if (r.trackPublications.forEach((S) => {
+            S.track && S.track === n && (m = S);
+          }), m)
+            return r.log.warn("track has already been published, skipping", Object.assign(Object.assign({}, r.logContext), j(m))), m;
+          const v = Object.assign(Object.assign({}, r.roomOptions.publishDefaults), s), g = "channelCount" in n.mediaStreamTrack.getSettings() && // @ts-ignore `channelCount` on getSettings() is currently only available for Safari, but is generally the best way to determine a stereo track https://developer.mozilla.org/en-US/docs/Web/API/MediaTrackSettings/channelCount
+          n.mediaStreamTrack.getSettings().channelCount === 2 || n.mediaStreamTrack.getConstraints().channelCount === 2, T = (c = v.forceStereo) !== null && c !== void 0 ? c : g;
+          T && (v.dtx === void 0 && r.log.info("Opus DTX will be disabled for stereo tracks by default. Enable them explicitly to make it work.", Object.assign(Object.assign({}, r.logContext), j(n))), v.red === void 0 && r.log.info("Opus RED will be disabled for stereo tracks by default. Enable them explicitly to make it work."), (l = v.dtx) !== null && l !== void 0 || (v.dtx = false), (u = v.red) !== null && u !== void 0 || (v.red = false)), !Du() && r.roomOptions.e2ee && (r.log.info("End-to-end encryption is set up, simulcast publishing will be disabled on Safari versions and iOS browsers running iOS < v17.2", Object.assign({}, r.logContext)), v.simulcast = false), v.source && (n.source = v.source);
+          const k = new Promise((S, O) => f(r, void 0, void 0, function* () {
             try {
               if (this.engine.client.currentState !== K.CONNECTED) {
                 this.log.debug("deferring track publication until signal is connected", Object.assign(Object.assign({}, this.logContext), {
                   track: j(n)
                 }));
-                let O = !1;
-                const b = setTimeout(() => {
-                  O = !0, n.stop(), w(new Fr("publishing rejected as engine not connected within timeout", 408));
+                let b = !1;
+                const y = setTimeout(() => {
+                  b = !0, n.stop(), O(new Br("publishing rejected as engine not connected within timeout", 408));
                 }, 15e3);
-                if (yield this.waitUntilEngineConnected(), clearTimeout(b), O)
+                if (yield this.waitUntilEngineConnected(), clearTimeout(y), b)
                   return;
-                const y = yield this.publish(n, f, g);
-                k(y);
+                const C = yield this.publish(n, v, T);
+                S(C);
               } else
                 try {
-                  const O = yield this.publish(n, f, g);
-                  k(O);
-                } catch (O) {
-                  w(O);
+                  const b = yield this.publish(n, v, T);
+                  S(b);
+                } catch (b) {
+                  O(b);
                 }
-            } catch (O) {
-              w(O);
+            } catch (b) {
+              O(b);
             }
           }));
-          r.pendingPublishPromises.set(n, T);
+          r.pendingPublishPromises.set(n, k);
           try {
-            return yield T;
-          } catch (k) {
-            throw k;
+            return yield k;
+          } catch (S) {
+            if (!o && S instanceof ht)
+              return r.log.warn("negotiation due to track publish failed, retrying after reconnect", Object.assign(Object.assign({}, r.logContext), {
+                error: S
+              })), r.pendingPublishPromises.delete(n), yield r.waitForNextEngineRestart(), yield r.publishOrRepublishTrack(n, s, a, true);
+            throw S;
           } finally {
             r.pendingPublishPromises.delete(n);
           }
@@ -20662,7 +20830,7 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     waitUntilEngineConnected() {
-      return this.signalConnectedFuture || (this.signalConnectedFuture = new Se()), this.signalConnectedFuture.promise;
+      return this.signalConnectedFuture || (this.signalConnectedFuture = new be()), this.signalConnectedFuture.promise;
     }
     hasPermissionsToPublish(e) {
       if (!this.permissions)
@@ -20671,25 +20839,25 @@ a=extmap-allow-mixed`) !== -1) {
         canPublish: t,
         canPublishSources: n
       } = this.permissions;
-      return t && (n.length === 0 || n.map((s) => Su(s)).includes(e.source)) ? true : (this.log.warn("insufficient permissions to publish", Object.assign(Object.assign({}, this.logContext), j(e))), false);
+      return t && (n.length === 0 || n.map((s) => Cu(s)).includes(e.source)) ? true : (this.log.warn("insufficient permissions to publish", Object.assign(Object.assign({}, this.logContext), j(e))), false);
     }
     publish(e, t, n) {
-      return m(this, void 0, void 0, function* () {
-        var s, r, a, o, d, c, l, u, h, f;
+      return f(this, void 0, void 0, function* () {
+        var s, r, a, o, d, c, l, u, h, m;
         if (!this.hasPermissionsToPublish(e))
-          throw new Fr("failed to publish track, insufficient permissions", 403);
-        Array.from(this.trackPublications.values()).find((x) => _t(e) && x.source === e.source) && e.source !== C.Source.Unknown && this.log.info("publishing a second track with the same source: ".concat(e.source), Object.assign(Object.assign({}, this.logContext), j(e))), t.stopMicTrackOnMute && ze(e) && (e.stopOnMute = true), e.source === C.Source.ScreenShare && Mt() && (t.simulcast = false), t.videoCodec === "av1" && !_u() && (t.videoCodec = void 0), t.videoCodec === "vp9" && !Ru() && (t.videoCodec = void 0), t.videoCodec === void 0 && (t.videoCodec = Cs), this.enabledPublishVideoCodecs.length > 0 && (this.enabledPublishVideoCodecs.some((x) => t.videoCodec === on(x.mime)) || (t.videoCodec = on(this.enabledPublishVideoCodecs[0].mime)));
+          throw new Br("failed to publish track, insufficient permissions", 403);
+        Array.from(this.trackPublications.values()).find((x) => _t(e) && x.source === e.source) && e.source !== E.Source.Unknown && this.log.info("publishing a second track with the same source: ".concat(e.source), Object.assign(Object.assign({}, this.logContext), j(e))), t.stopMicTrackOnMute && ze(e) && (e.stopOnMute = true), e.source === E.Source.ScreenShare && Mt() && (t.simulcast = false), t.videoCodec === "av1" && !Ru() && (t.videoCodec = void 0), t.videoCodec === "vp9" && !Iu() && (t.videoCodec = void 0), t.videoCodec === void 0 && (t.videoCodec = Es), this.enabledPublishVideoCodecs.length > 0 && (this.enabledPublishVideoCodecs.some((x) => t.videoCodec === on(x.mime)) || (t.videoCodec = on(this.enabledPublishVideoCodecs[0].mime)));
         const g = t.videoCodec;
         e.on(R.Muted, this.onTrackMuted), e.on(R.Unmuted, this.onTrackUnmuted), e.on(R.Ended, this.handleTrackEnded), e.on(R.UpstreamPaused, this.onTrackUpstreamPaused), e.on(R.UpstreamResumed, this.onTrackUpstreamResumed), e.on(R.AudioTrackFeatureUpdate, this.onTrackFeatureUpdate);
-        const T = [], k = !(!((s = t.dtx) !== null && s !== void 0) || s), w = e.getSourceTrackSettings();
-        w.autoGainControl && T.push(ae.TF_AUTO_GAIN_CONTROL), w.echoCancellation && T.push(ae.TF_ECHO_CANCELLATION), w.noiseSuppression && T.push(ae.TF_NOISE_SUPPRESSION), w.channelCount && w.channelCount > 1 && T.push(ae.TF_STEREO), k && T.push(ae.TF_NO_DTX), et(e) && e.hasPreConnectBuffer && T.push(ae.TF_PRECONNECT_BUFFER);
+        const T = [], k = !(!((s = t.dtx) !== null && s !== void 0) || s), S = e.getSourceTrackSettings();
+        S.autoGainControl && T.push(ae.TF_AUTO_GAIN_CONTROL), S.echoCancellation && T.push(ae.TF_ECHO_CANCELLATION), S.noiseSuppression && T.push(ae.TF_NOISE_SUPPRESSION), S.channelCount && S.channelCount > 1 && T.push(ae.TF_STEREO), k && T.push(ae.TF_NO_DTX), tt(e) && e.hasPreConnectBuffer && T.push(ae.TF_PRECONNECT_BUFFER);
         const O = new mn({
           // get local track id for use during publishing
           cid: e.mediaStreamTrack.id,
           name: t.name,
-          type: C.kindToProto(e.kind),
+          type: E.kindToProto(e.kind),
           muted: e.isMuted,
-          source: C.sourceToProto(e.source),
+          source: E.sourceToProto(e.source),
           disableDtx: k,
           encryption: this.encryptionType,
           stereo: n,
@@ -20699,7 +20867,7 @@ a=extmap-allow-mixed`) !== -1) {
           audioFeatures: T
         });
         let b;
-        if (e.kind === C.Kind.Video) {
+        if (e.kind === E.Kind.Video) {
           let x = {
             width: 0,
             height: 0
@@ -20715,33 +20883,33 @@ a=extmap-allow-mixed`) !== -1) {
               dims: x
             }));
           }
-          O.width = x.width, O.height = x.height, at(e) && (Fe(g) && (e.source === C.Source.ScreenShare && (t.scalabilityMode = "L1T3", "contentHint" in e.mediaStreamTrack && (e.mediaStreamTrack.contentHint = "motion", this.log.info("forcing contentHint to motion for screenshare with SVC codecs", Object.assign(Object.assign({}, this.logContext), j(e))))), t.scalabilityMode = (d = t.scalabilityMode) !== null && d !== void 0 ? d : "L3T3_KEY"), O.simulcastCodecs = [new ns({
+          O.width = x.width, O.height = x.height, $e(e) && (Fe(g) && (e.source === E.Source.ScreenShare && (t.scalabilityMode = "L1T3", "contentHint" in e.mediaStreamTrack && (e.mediaStreamTrack.contentHint = "motion", this.log.info("forcing contentHint to motion for screenshare with SVC codecs", Object.assign(Object.assign({}, this.logContext), j(e))))), t.scalabilityMode = (d = t.scalabilityMode) !== null && d !== void 0 ? d : "L3T3_KEY"), O.simulcastCodecs = [new is({
             codec: g,
             cid: e.mediaStreamTrack.id
           })], t.backupCodec === true && (t.backupCodec = {
-            codec: Cs
+            codec: Es
           }), t.backupCodec && g !== t.backupCodec.codec && // TODO remove this once e2ee is supported for backup codecs
-          O.encryption === J.NONE && (this.roomOptions.dynacast || (this.roomOptions.dynacast = true), O.simulcastCodecs.push(new ns({
+          O.encryption === J.NONE && (this.roomOptions.dynacast || (this.roomOptions.dynacast = true), O.simulcastCodecs.push(new is({
             codec: t.backupCodec.codec,
             cid: ""
-          })))), b = ws(e.source === C.Source.ScreenShare, O.width, O.height, t), O.layers = ua(O.width, O.height, b, Fe(t.videoCodec));
-        } else e.kind === C.Kind.Audio && (b = [{
+          })))), b = ti(e.source === E.Source.ScreenShare, O.width, O.height, t), O.layers = ha(O.width, O.height, b, Fe(t.videoCodec));
+        } else e.kind === E.Kind.Audio && (b = [{
           maxBitrate: (c = t.audioPreset) === null || c === void 0 ? void 0 : c.maxBitrate,
           priority: (u = (l = t.audioPreset) === null || l === void 0 ? void 0 : l.priority) !== null && u !== void 0 ? u : "high",
-          networkPriority: (f = (h = t.audioPreset) === null || h === void 0 ? void 0 : h.priority) !== null && f !== void 0 ? f : "high"
+          networkPriority: (m = (h = t.audioPreset) === null || h === void 0 ? void 0 : h.priority) !== null && m !== void 0 ? m : "high"
         }]);
         if (!this.engine || this.engine.isClosed)
-          throw new Q("cannot publish track when not connected");
-        const y = () => m(this, void 0, void 0, function* () {
+          throw new X("cannot publish track when not connected");
+        const y = () => f(this, void 0, void 0, function* () {
           var x, N, A;
           if (!this.engine.pcManager)
-            throw new Q("pcManager is not ready");
-          if (e.sender = yield this.engine.createSender(e, t, b), this.emit(I.LocalSenderCreated, e.sender, e), at(e) && ((x = t.degradationPreference) !== null && x !== void 0 || (t.degradationPreference = Vh(e)), e.setDegradationPreference(t.degradationPreference)), b)
-            if (Mt() && e.kind === C.Kind.Audio) {
+            throw new X("pcManager is not ready");
+          if (e.sender = yield this.engine.createSender(e, t, b), this.emit(I.LocalSenderCreated, e.sender, e), $e(e) && ((x = t.degradationPreference) !== null && x !== void 0 || (t.degradationPreference = jh(e)), e.setDegradationPreference(t.degradationPreference)), b)
+            if (Mt() && e.kind === E.Kind.Audio) {
               let F;
-              for (const te of this.engine.pcManager.publisher.getTransceivers())
-                if (te.sender === e.sender) {
-                  F = te;
+              for (const Q of this.engine.pcManager.publisher.getTransceivers())
+                if (Q.sender === e.sender) {
+                  F = Q;
                   break;
                 }
               F && this.engine.pcManager.publisher.setTrackCodecBitrate({
@@ -20756,90 +20924,101 @@ a=extmap-allow-mixed`) !== -1) {
             });
           yield this.engine.negotiate();
         });
-        let S;
-        const M = new Promise((x, N) => m(this, void 0, void 0, function* () {
+        let C;
+        const M = new Promise((x, N) => f(this, void 0, void 0, function* () {
           var A;
           try {
-            S = yield this.engine.addTrack(O), x(S);
+            C = yield this.engine.addTrack(O), x(C);
           } catch (F) {
-            e.sender && (!((A = this.engine.pcManager) === null || A === void 0) && A.publisher) && (this.engine.pcManager.publisher.removeTrack(e.sender), yield this.engine.negotiate().catch((te) => {
-              this.log.error("failed to negotiate after removing track due to failed add track request", Object.assign(Object.assign(Object.assign({}, this.logContext), j(e)), {
-                error: te
-              }));
-            })), N(F);
+            if (e.sender && (!((A = this.engine.pcManager) === null || A === void 0) && A.publisher)) {
+              try {
+                this.engine.pcManager.publisher.removeTrack(e.sender);
+              } catch (Q) {
+                this.log.error(Q, this.logContext);
+              }
+              yield this.engine.negotiate().catch((Q) => {
+                this.log.error("failed to negotiate after removing track due to failed add track request", Object.assign(Object.assign(Object.assign({}, this.logContext), j(e)), {
+                  error: Q
+                }));
+              });
+            }
+            N(F);
           }
         }));
         if (this.enabledPublishVideoCodecs.length > 0)
-          S = (yield Promise.all([M, y()]))[0];
+          C = (yield Promise.all([M, y()]))[0];
         else {
-          S = yield M;
+          C = yield M;
           let x;
-          if (S.codecs.forEach((N) => {
+          if (C.codecs.forEach((N) => {
             x === void 0 && (x = N.mimeType);
-          }), x && e.kind === C.Kind.Video) {
+          }), x && e.kind === E.Kind.Video) {
             const N = on(x);
             N !== g && (this.log.debug("falling back to server selected codec", Object.assign(Object.assign(Object.assign({}, this.logContext), j(e)), {
               codec: N
-            })), t.videoCodec = N, b = ws(e.source === C.Source.ScreenShare, O.width, O.height, t));
+            })), t.videoCodec = N, b = ti(e.source === E.Source.ScreenShare, O.width, O.height, t));
           }
           yield y();
         }
-        const D = new _s(e.kind, S, e, {
+        const D = new Rs(e.kind, C, e, {
           loggerName: this.roomOptions.loggerName,
           loggerContextCb: () => this.logContext
         });
-        if (D.on(R.CpuConstrained, (x) => this.onTrackCpuConstrained(x, D)), D.options = t, e.sid = S.sid, this.log.debug("publishing ".concat(e.kind, " with encodings"), Object.assign(Object.assign({}, this.logContext), {
+        if (D.on(R.CpuConstrained, (x) => this.onTrackCpuConstrained(x, D)), D.options = t, e.sid = C.sid, $e(e) && (e.publishOptions = t, O.width && O.height && (e.lastEncodedDimensions = {
+          width: O.width,
+          height: O.height
+        })), this.log.debug("publishing ".concat(e.kind, " with encodings"), Object.assign(Object.assign({}, this.logContext), {
           encodings: b,
-          trackInfo: S
-        })), at(e) ? e.startMonitor(this.engine.client) : et(e) && e.startMonitor(), this.addTrackPublication(D), this.emit(I.LocalTrackPublished, D), et(e) && S.audioFeatures.includes(ae.TF_PRECONNECT_BUFFER)) {
+          trackInfo: C
+        })), $e(e) ? e.startMonitor(this.engine.client) : tt(e) && e.startMonitor(), this.addTrackPublication(D), this.emit(I.LocalTrackPublished, D), tt(e) && C.audioFeatures.includes(ae.TF_PRECONNECT_BUFFER)) {
           const x = e.getPreConnectBuffer(), N = e.getPreConnectBufferMimeType();
           this.on(I.LocalTrackSubscribed, (A) => {
-            if (A.trackSid === S.sid) {
+            if (A.trackSid === C.sid) {
               if (!e.hasPreConnectBuffer) {
                 this.log.warn("subscribe event came to late, buffer already closed", this.logContext);
                 return;
               }
               this.log.debug("finished recording preconnect buffer", Object.assign(Object.assign({}, this.logContext), j(e))), e.stopPreConnectBuffer();
             }
-          }), x && new Promise((F, te) => m(this, void 0, void 0, function* () {
-            var de, He, Pn, me, Xe, Ei;
+          }), x && new Promise((F, Q) => f(this, void 0, void 0, function* () {
+            var de, He, Pn, me, Xe, wi;
             try {
               this.log.debug("waiting for agent", Object.assign(Object.assign({}, this.logContext), j(e)));
-              const Ri = setTimeout(() => {
-                te(new Error("agent not active within 10 seconds"));
-              }, 1e4), Wc = yield this.waitUntilActiveAgentPresent();
-              clearTimeout(Ri), this.log.debug("sending preconnect buffer", Object.assign(Object.assign({}, this.logContext), j(e)));
-              const lr = yield this.streamBytes({
+              const Ii = setTimeout(() => {
+                Q(new Error("agent not active within 10 seconds"));
+              }, 1e4), Kc = yield this.waitUntilActiveAgentPresent();
+              clearTimeout(Ii), this.log.debug("sending preconnect buffer", Object.assign(Object.assign({}, this.logContext), j(e)));
+              const ur = yield this.streamBytes({
                 name: "preconnect-buffer",
                 mimeType: N,
                 topic: "lk.agent.pre-connect-audio-buffer",
-                destinationIdentities: [Wc.identity],
+                destinationIdentities: [Kc.identity],
                 attributes: {
                   trackId: D.trackSid,
-                  sampleRate: String((Xe = w.sampleRate) !== null && Xe !== void 0 ? Xe : "48000"),
-                  channels: String((Ei = w.channelCount) !== null && Ei !== void 0 ? Ei : "1")
+                  sampleRate: String((Xe = S.sampleRate) !== null && Xe !== void 0 ? Xe : "48000"),
+                  channels: String((wi = S.channelCount) !== null && wi !== void 0 ? wi : "1")
                 }
               });
               try {
-                for (var wi = !0, Pi = Ue(x), _i; _i = yield Pi.next(), de = _i.done, !de; wi = !0) {
-                  me = _i.value, wi = !1;
-                  const Ii = me;
-                  yield lr.write(Ii);
+                for (var Pi = !0, _i = Ue(x), Ri; Ri = yield _i.next(), de = Ri.done, !de; Pi = !0) {
+                  me = Ri.value, Pi = !1;
+                  const Oi = me;
+                  yield ur.write(Oi);
                 }
-              } catch (Ii) {
+              } catch (Oi) {
                 He = {
-                  error: Ii
+                  error: Oi
                 };
               } finally {
                 try {
-                  !wi && !de && (Pn = Pi.return) && (yield Pn.call(Pi));
+                  !Pi && !de && (Pn = _i.return) && (yield Pn.call(_i));
                 } finally {
                   if (He) throw He.error;
                 }
               }
-              yield lr.close(), F();
-            } catch (Ri) {
-              te(Ri);
+              yield ur.close(), F();
+            } catch (Ii) {
+              Q(Ii);
             }
           })).then(() => {
             this.log.debug("preconnect buffer sent successfully", Object.assign(Object.assign({}, this.logContext), j(e)));
@@ -20859,18 +21038,18 @@ a=extmap-allow-mixed`) !== -1) {
      * publish additional codec to existing track
      */
     publishAdditionalCodecForTrack(e, t, n) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var s;
         if (this.encryptionType !== J.NONE)
           return;
         let r;
-        if (this.trackPublications.forEach((f) => {
-          f.track && f.track === e && (r = f);
+        if (this.trackPublications.forEach((m) => {
+          m.track && m.track === e && (r = m);
         }), !r)
           throw new Je("track is not published");
-        if (!at(e))
+        if (!$e(e))
           throw new Je("track is not a video track");
-        const a = Object.assign(Object.assign({}, (s = this.roomOptions) === null || s === void 0 ? void 0 : s.publishDefaults), n), o = Bh(e, t, a);
+        const a = Object.assign(Object.assign({}, (s = this.roomOptions) === null || s === void 0 ? void 0 : s.publishDefaults), n), o = Pc(e, t, a);
         if (!o) {
           this.log.info("backup codec has been disabled, ignoring request to add additional codec for track", Object.assign(Object.assign({}, this.logContext), j(e)));
           return;
@@ -20880,18 +21059,18 @@ a=extmap-allow-mixed`) !== -1) {
           return;
         const c = new mn({
           cid: d.mediaStreamTrack.id,
-          type: C.kindToProto(e.kind),
+          type: E.kindToProto(e.kind),
           muted: e.isMuted,
-          source: C.sourceToProto(e.source),
+          source: E.sourceToProto(e.source),
           sid: e.sid,
           simulcastCodecs: [{
             codec: a.videoCodec,
             cid: d.mediaStreamTrack.id
           }]
         });
-        if (c.layers = ua(c.width, c.height, o), !this.engine || this.engine.isClosed)
-          throw new Q("cannot publish track when not connected");
-        const l = () => m(this, void 0, void 0, function* () {
+        if (c.layers = ha(c.width, c.height, o), !this.engine || this.engine.isClosed)
+          throw new X("cannot publish track when not connected");
+        const l = () => f(this, void 0, void 0, function* () {
           yield this.engine.createSimulcastSender(e, d, a, o), yield this.engine.negotiate();
         }), h = (yield Promise.all([this.engine.addTrack(c), l()]))[0];
         this.log.debug("published ".concat(t, " for track ").concat(e.sid), Object.assign(Object.assign({}, this.logContext), {
@@ -20901,7 +21080,7 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     unpublishTrack(e, t) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var n, s;
         if (_t(e)) {
           const c = this.pendingPublishPromises.get(e);
@@ -20915,13 +21094,25 @@ a=extmap-allow-mixed`) !== -1) {
         e = r.track, e.off(R.Muted, this.onTrackMuted), e.off(R.Unmuted, this.onTrackUnmuted), e.off(R.Ended, this.handleTrackEnded), e.off(R.UpstreamPaused, this.onTrackUpstreamPaused), e.off(R.UpstreamResumed, this.onTrackUpstreamResumed), e.off(R.AudioTrackFeatureUpdate, this.onTrackFeatureUpdate), t === void 0 && (t = (s = (n = this.roomOptions) === null || n === void 0 ? void 0 : n.stopLocalTrackOnUnpublish) !== null && s !== void 0 ? s : true), t ? e.stop() : e.stopMonitor();
         let o = false;
         const d = e.sender;
-        if (e.sender = void 0, this.engine.pcManager && this.engine.pcManager.currentState < X.FAILED && d)
+        if (e.sender = void 0, this.engine.pcManager && this.engine.pcManager.currentState < $.FAILED && d)
           try {
             for (const c of this.engine.pcManager.publisher.getTransceivers())
               c.sender === d && (c.direction = "inactive", o = !0);
-            if (this.engine.removeTrack(d) && (o = !0), at(e)) {
+            try {
+              o = this.engine.removeTrack(d);
+            } catch (c) {
+              this.log.warn(c, this.logContext), o = !0;
+            }
+            if ($e(e)) {
               for (const [, c] of e.simulcastCodecs)
-                c.sender && (this.engine.removeTrack(c.sender) && (o = !0), c.sender = void 0);
+                if (c.sender) {
+                  try {
+                    o = this.engine.removeTrack(c.sender);
+                  } catch (l) {
+                    this.log.warn(l, this.logContext), o = !0;
+                  }
+                  c.sender = void 0;
+                }
               e.simulcastCodecs.clear();
             }
           } catch (c) {
@@ -20930,10 +21121,10 @@ a=extmap-allow-mixed`) !== -1) {
             }));
           }
         switch (this.trackPublications.delete(r.trackSid), r.kind) {
-          case C.Kind.Audio:
+          case E.Kind.Audio:
             this.audioTrackPublications.delete(r.trackSid);
             break;
-          case C.Kind.Video:
+          case E.Kind.Video:
             this.videoTrackPublications.delete(r.trackSid);
             break;
         }
@@ -20941,23 +21132,23 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     unpublishTracks(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         return (yield Promise.all(e.map((n) => this.unpublishTrack(n)))).filter((n) => !!n);
       });
     }
     republishAllTracks(e) {
-      return m(this, arguments, void 0, function(t) {
+      return f(this, arguments, void 0, function(t) {
         var n = this;
         let s = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : true;
         return (function* () {
-          n.republishPromise && (yield n.republishPromise), n.republishPromise = new ue((r, a) => m(n, void 0, void 0, function* () {
+          n.republishPromise && (yield n.republishPromise), n.republishPromise = new ue((r, a) => f(n, void 0, void 0, function* () {
             try {
               const o = [];
               this.trackPublications.forEach((d) => {
                 d.track && (t && (d.options = Object.assign(Object.assign({}, d.options), t)), o.push(d));
-              }), yield Promise.all(o.map((d) => m(this, void 0, void 0, function* () {
+              }), yield Promise.all(o.map((d) => f(this, void 0, void 0, function* () {
                 const c = d.track;
-                yield this.unpublishTrack(c, !1), s && !c.isMuted && c.source !== C.Source.ScreenShare && c.source !== C.Source.ScreenShareAudio && (et(c) || at(c)) && !c.isUserProvided && (this.log.debug("restarting existing track", Object.assign(Object.assign({}, this.logContext), {
+                yield this.unpublishTrack(c, !1), s && !c.isMuted && c.source !== E.Source.ScreenShare && c.source !== E.Source.ScreenShareAudio && (tt(c) || $e(c)) && !c.isUserProvided && (this.log.debug("restarting existing track", Object.assign(Object.assign({}, this.logContext), {
                   track: d.trackSid
                 })), yield c.restartTrack()), yield this.publishOrRepublishTrack(c, d.options, !0);
               }))), r();
@@ -20978,12 +21169,12 @@ a=extmap-allow-mixed`) !== -1) {
      * @param options optionally specify a `reliable`, `topic` and `destination`
      */
     publishData(e) {
-      return m(this, arguments, void 0, function(t) {
+      return f(this, arguments, void 0, function(t) {
         var n = this;
         let s = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : {};
         return (function* () {
-          const r = s.reliable ? B.RELIABLE : B.LOSSY, a = s.reliable ? Et.RELIABLE : Et.LOSSY, o = s.destinationIdentities, d = s.topic;
-          let c = new As({
+          const r = s.reliable ? B.RELIABLE : B.LOSSY, a = s.reliable ? wt.RELIABLE : wt.LOSSY, o = s.destinationIdentities, d = s.topic;
+          let c = new xs({
             participantIdentity: n.identity,
             payload: t,
             destinationIdentities: o,
@@ -21007,12 +21198,12 @@ a=extmap-allow-mixed`) !== -1) {
      * @param digit DTMF digit
      */
     publishDtmf(e, t) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         const n = new ge({
-          kind: Et.RELIABLE,
+          kind: wt.RELIABLE,
           value: {
             case: "sipDtmf",
-            value: new eo({
+            value: new to({
               code: e,
               digit: t
             })
@@ -21023,7 +21214,7 @@ a=extmap-allow-mixed`) !== -1) {
     }
     /** @deprecated Consider migrating to {@link sendText} */
     sendChatMessage(e, t) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         const n = {
           id: crypto.randomUUID(),
           message: e,
@@ -21042,7 +21233,7 @@ a=extmap-allow-mixed`) !== -1) {
     }
     /** @deprecated Consider migrating to {@link sendText} */
     editChatMessage(e, t) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         const n = Object.assign(Object.assign({}, t), {
           message: e,
           editTimestamp: Date.now()
@@ -21066,7 +21257,7 @@ a=extmap-allow-mixed`) !== -1) {
      * @param options.topic Topic identifier used to route the stream to appropriate handlers.
      */
     sendText(e, t) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         return this.roomOutgoingDataStreamManager.sendText(e, t);
       });
     }
@@ -21080,7 +21271,7 @@ a=extmap-allow-mixed`) !== -1) {
      * @experimental CAUTION, might get removed in a minor release
      */
     streamText(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         return this.roomOutgoingDataStreamManager.streamText(e);
       });
     }
@@ -21090,7 +21281,7 @@ a=extmap-allow-mixed`) !== -1) {
      * @param options.onProgress A callback function used to monitor the upload progress percentage.
      */
     sendFile(e, t) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         return this.roomOutgoingDataStreamManager.sendFile(e, t);
       });
     }
@@ -21101,7 +21292,7 @@ a=extmap-allow-mixed`) !== -1) {
      * @param options.topic Topic identifier used to route the stream to appropriate handlers.
      */
     streamBytes(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         return this.roomOutgoingDataStreamManager.streamBytes(e);
       });
     }
@@ -21119,20 +21310,20 @@ a=extmap-allow-mixed`) !== -1) {
         responseTimeout: r = 15e3
       } = e;
       const a = 7e3, o = a + 1e3;
-      return new ue((d, c) => m(this, void 0, void 0, function* () {
-        var l, u, h, f;
-        if (sr(s) > Cc) {
-          c(Z.builtIn("REQUEST_PAYLOAD_TOO_LARGE"));
+      return new ue((d, c) => f(this, void 0, void 0, function* () {
+        var l, u, h, m;
+        if (rr(s) > Ec) {
+          c(ee.builtIn("REQUEST_PAYLOAD_TOO_LARGE"));
           return;
         }
-        if (!((u = (l = this.engine.latestJoinResponse) === null || l === void 0 ? void 0 : l.serverInfo) === null || u === void 0) && u.version && Qe((f = (h = this.engine.latestJoinResponse) === null || h === void 0 ? void 0 : h.serverInfo) === null || f === void 0 ? void 0 : f.version, "1.8.0") < 0) {
-          c(Z.builtIn("UNSUPPORTED_SERVER"));
+        if (!((u = (l = this.engine.latestJoinResponse) === null || l === void 0 ? void 0 : l.serverInfo) === null || u === void 0) && u.version && Qe((m = (h = this.engine.latestJoinResponse) === null || h === void 0 ? void 0 : h.serverInfo) === null || m === void 0 ? void 0 : m.version, "1.8.0") < 0) {
+          c(ee.builtIn("UNSUPPORTED_SERVER"));
           return;
         }
         const v = Math.max(r, o), g = crypto.randomUUID();
         yield this.publishRpcRequest(t, g, n, s, v);
         const T = setTimeout(() => {
-          this.pendingAcks.delete(g), c(Z.builtIn("CONNECTION_TIMEOUT")), this.pendingResponses.delete(g), clearTimeout(k);
+          this.pendingAcks.delete(g), c(ee.builtIn("CONNECTION_TIMEOUT")), this.pendingResponses.delete(g), clearTimeout(k);
         }, a);
         this.pendingAcks.set(g, {
           resolve: () => {
@@ -21141,11 +21332,11 @@ a=extmap-allow-mixed`) !== -1) {
           participantIdentity: t
         });
         const k = setTimeout(() => {
-          this.pendingResponses.delete(g), c(Z.builtIn("RESPONSE_TIMEOUT"));
+          this.pendingResponses.delete(g), c(ee.builtIn("RESPONSE_TIMEOUT"));
         }, r);
         this.pendingResponses.set(g, {
-          resolve: (w, O) => {
-            clearTimeout(k), this.pendingAcks.has(g) && (this.log.warn("RPC response received before ack", g), this.pendingAcks.delete(g), clearTimeout(T)), O ? c(O) : d(w ?? "");
+          resolve: (S, O) => {
+            clearTimeout(k), this.pendingAcks.has(g) && (this.log.warn("RPC response received before ack", g), this.pendingAcks.delete(g), clearTimeout(T)), O ? c(O) : d(S ?? "");
           },
           participantIdentity: t
         });
@@ -21194,13 +21385,13 @@ a=extmap-allow-mixed`) !== -1) {
     }
     /** @internal */
     publishRpcRequest(e, t, n, s, r) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         const a = new ge({
           destinationIdentities: [e],
-          kind: Et.RELIABLE,
+          kind: wt.RELIABLE,
           value: {
             case: "rpcRequest",
-            value: new xs({
+            value: new Ns({
               id: t,
               method: n,
               payload: s,
@@ -21222,7 +21413,7 @@ a=extmap-allow-mixed`) !== -1) {
         participantIdentity: n,
         resolve: s
       }] of this.pendingResponses)
-        n === e && (s(null, Z.builtIn("RECIPIENT_DISCONNECTED")), this.pendingResponses.delete(t));
+        n === e && (s(null, ee.builtIn("RECIPIENT_DISCONNECTED")), this.pendingResponses.delete(t));
     }
     /** @internal */
     setEnabledPublishCodecs(e) {
@@ -21247,17 +21438,17 @@ a=extmap-allow-mixed`) !== -1) {
       this.firstActiveAgent = e, e && !this.firstActiveAgent && (this.firstActiveAgent = e), e ? (n = (t = this.activeAgentFuture) === null || t === void 0 ? void 0 : t.resolve) === null || n === void 0 || n.call(t, e) : (r = (s = this.activeAgentFuture) === null || s === void 0 ? void 0 : s.reject) === null || r === void 0 || r.call(s, new Error("Agent disconnected")), this.activeAgentFuture = void 0;
     }
     waitUntilActiveAgentPresent() {
-      return this.firstActiveAgent ? Promise.resolve(this.firstActiveAgent) : (this.activeAgentFuture || (this.activeAgentFuture = new Se()), this.activeAgentFuture.promise);
+      return this.firstActiveAgent ? Promise.resolve(this.firstActiveAgent) : (this.activeAgentFuture || (this.activeAgentFuture = new be()), this.activeAgentFuture.promise);
     }
     getPublicationForTrack(e) {
       let t;
       return this.trackPublications.forEach((n) => {
         const s = n.track;
-        s && (e instanceof MediaStreamTrack ? (et(s) || at(s)) && s.mediaStreamTrack === e && (t = n) : e === s && (t = n));
+        s && (e instanceof MediaStreamTrack ? (tt(s) || $e(s)) && s.mediaStreamTrack === e && (t = n) : e === s && (t = n));
       }), t;
     }
     waitForPendingPublicationOfSource(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         const n = Date.now();
         for (; Date.now() < n + 1e4; ) {
           const s = Array.from(this.pendingPublishPromises.entries()).find((r) => {
@@ -21276,13 +21467,13 @@ a=extmap-allow-mixed`) !== -1) {
      * to send data frames on the track.
      */
     publishDataTrack(e) {
-      return m(this, void 0, void 0, function* () {
-        const t = new Ti(e, this.roomOutgoingDataTrackManager);
+      return f(this, void 0, void 0, function* () {
+        const t = new Si(e, this.roomOutgoingDataTrackManager);
         return yield t.publish(), t;
       });
     }
   }
-  class Ra extends DOMException {
+  class Ia extends DOMException {
     constructor(e, t) {
       super(e, "AbortError"), this.reason = t;
     }
@@ -21306,13 +21497,13 @@ a=extmap-allow-mixed`) !== -1) {
       return "DeferrableMap";
     }
     getDeferred(e, t) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         const n = this.get(e);
         if (typeof n < "u")
           return n;
         if (t != null && t.aborted)
-          throw new Ra("The operation was aborted.", t.reason);
-        const s = new Se(void 0, () => {
+          throw new Ia("The operation was aborted.", t.reason);
+        const s = new be(void 0, () => {
           const a = this.pending.get(e);
           if (!a)
             return;
@@ -21322,7 +21513,7 @@ a=extmap-allow-mixed`) !== -1) {
         if (r ? r.push(s) : this.pending.set(e, [s]), t) {
           const a = () => {
             var o;
-            s.isResolved || (o = s.reject) === null || o === void 0 || o.call(s, new Ra("The operation was aborted.", t.reason));
+            s.isResolved || (o = s.reject) === null || o === void 0 || o.call(s, new Ia("The operation was aborted.", t.reason));
           };
           t.addEventListener("abort", a, {
             once: true
@@ -21334,7 +21525,7 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
   }
-  class Ef extends nt {
+  class Ef extends it {
     constructor(e, t, n, s) {
       super(e, t.sid, t.name, s), this.track = void 0, this.allowed = true, this.requestedDisabled = void 0, this.visible = true, this.handleEnded = (r) => {
         this.setTrack(void 0), this.emit(R.Ended, r);
@@ -21351,10 +21542,10 @@ a=extmap-allow-mixed`) !== -1) {
     setSubscribed(e) {
       const t = this.subscriptionStatus, n = this.permissionStatus;
       this.subscribed = e, e && (this.allowed = true);
-      const s = new ci({
+      const s = new di({
         trackSids: [this.trackSid],
         subscribe: this.subscribed,
-        participantTracks: [new no({
+        participantTracks: [new io({
           // sending an empty participant id since TrackPublication doesn't keep it
           // this is filled in by the participant that receives this message
           participantSid: "",
@@ -21364,10 +21555,10 @@ a=extmap-allow-mixed`) !== -1) {
       this.emit(R.UpdateSubscription, s), this.emitSubscriptionUpdateIfChanged(t), this.emitPermissionUpdateIfChanged(n);
     }
     get subscriptionStatus() {
-      return this.subscribed === false ? nt.SubscriptionStatus.Unsubscribed : super.isSubscribed ? nt.SubscriptionStatus.Subscribed : nt.SubscriptionStatus.Desired;
+      return this.subscribed === false ? it.SubscriptionStatus.Unsubscribed : super.isSubscribed ? it.SubscriptionStatus.Subscribed : it.SubscriptionStatus.Desired;
     }
     get permissionStatus() {
-      return this.allowed ? nt.PermissionStatus.Allowed : nt.PermissionStatus.NotAllowed;
+      return this.allowed ? it.PermissionStatus.Allowed : it.PermissionStatus.NotAllowed;
     }
     /**
      * Returns true if track is subscribed, and ready for playback
@@ -21413,10 +21604,10 @@ a=extmap-allow-mixed`) !== -1) {
      */
     setVideoDimensions(e) {
       var t, n;
-      this.isManualOperationAllowed() && (((t = this.requestedVideoDimensions) === null || t === void 0 ? void 0 : t.width) === e.width && ((n = this.requestedVideoDimensions) === null || n === void 0 ? void 0 : n.height) === e.height || (qi(this.track) && (this.requestedVideoDimensions = e), this.requestedMaxQuality = void 0, this.emitTrackUpdate()));
+      this.isManualOperationAllowed() && (((t = this.requestedVideoDimensions) === null || t === void 0 ? void 0 : t.width) === e.width && ((n = this.requestedVideoDimensions) === null || n === void 0 ? void 0 : n.height) === e.height || (Vi(this.track) && (this.requestedVideoDimensions = e), this.requestedMaxQuality = void 0, this.emitTrackUpdate()));
     }
     setVideoFPS(e) {
-      this.isManualOperationAllowed() && qi(this.track) && this.fps !== e && (this.fps = e, this.emitTrackUpdate());
+      this.isManualOperationAllowed() && Vi(this.track) && this.fps !== e && (this.fps = e, this.emitTrackUpdate());
     }
     get videoQuality() {
       var e;
@@ -21453,23 +21644,23 @@ a=extmap-allow-mixed`) !== -1) {
       return this.isDesired ? true : (this.log.warn("cannot update track settings when not subscribed", this.logContext), false);
     }
     get isAdaptiveStream() {
-      return qi(this.track) && this.track.isAdaptiveStream;
+      return Vi(this.track) && this.track.isAdaptiveStream;
     }
     /* @internal */
     emitTrackUpdate() {
-      const e = new mo({
+      const e = new po({
         trackSids: [this.trackSid],
         disabled: !this.isEnabled,
         fps: this.fps
       });
-      if (this.kind === C.Kind.Video) {
+      if (this.kind === E.Kind.Video) {
         let t = this.requestedVideoDimensions;
         if (this.videoDimensionsAdaptiveStream !== void 0)
           if (t)
-            qr(this.videoDimensionsAdaptiveStream, t) && (this.log.debug("using adaptive stream dimensions instead of requested", Object.assign(Object.assign({}, this.logContext), this.videoDimensionsAdaptiveStream)), t = this.videoDimensionsAdaptiveStream);
+            Vr(this.videoDimensionsAdaptiveStream, t) && (this.log.debug("using adaptive stream dimensions instead of requested", Object.assign(Object.assign({}, this.logContext), this.videoDimensionsAdaptiveStream)), t = this.videoDimensionsAdaptiveStream);
           else if (this.requestedMaxQuality !== void 0 && this.trackInfo) {
-            const n = Cu(this.trackInfo, this.requestedMaxQuality);
-            n && qr(this.videoDimensionsAdaptiveStream, n) && (this.log.debug("using adaptive stream dimensions instead of max quality layer", Object.assign(Object.assign({}, this.logContext), this.videoDimensionsAdaptiveStream)), t = this.videoDimensionsAdaptiveStream);
+            const n = Eu(this.trackInfo, this.requestedMaxQuality);
+            n && Vr(this.videoDimensionsAdaptiveStream, n) && (this.log.debug("using adaptive stream dimensions instead of max quality layer", Object.assign(Object.assign({}, this.logContext), this.videoDimensionsAdaptiveStream)), t = this.videoDimensionsAdaptiveStream);
           } else
             this.log.debug("using adaptive stream dimensions", Object.assign(Object.assign({}, this.logContext), this.videoDimensionsAdaptiveStream)), t = this.videoDimensionsAdaptiveStream;
         t ? (e.width = Math.ceil(t.width), e.height = Math.ceil(t.height)) : this.requestedMaxQuality !== void 0 ? (this.log.debug("using requested max quality", Object.assign(Object.assign({}, this.logContext), {
@@ -21481,12 +21672,12 @@ a=extmap-allow-mixed`) !== -1) {
       this.emit(R.UpdateSettings, e);
     }
   }
-  class ni extends Uc {
+  class ii extends Bc {
     /** @internal */
     static fromParticipantInfo(e, t, n, s) {
-      return new ni(e, t.sid, t.identity, t.name, t.metadata, t.attributes, n, t.kind, t.dataTracks.map((r) => {
+      return new ii(e, t.sid, t.identity, t.name, t.metadata, t.attributes, n, t.kind, t.dataTracks.map((r) => {
         const a = ei.from(r);
-        return new Nc(a, s, {
+        return new Uc(a, s, {
           publisherIdentity: t.identity
         });
       }));
@@ -21540,7 +21731,7 @@ a=extmap-allow-mixed`) !== -1) {
      * if no track exists the volume will be applied when the microphone track is added
      */
     setVolume(e) {
-      let t = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : C.Source.Microphone;
+      let t = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : E.Source.Microphone;
       this.volumeMap.set(t, e);
       const n = this.getTrackPublication(t);
       n && n.track && n.track.setVolume(e);
@@ -21549,7 +21740,7 @@ a=extmap-allow-mixed`) !== -1) {
      * gets the volume on the participant's microphone track
      */
     getVolume() {
-      let e = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : C.Source.Microphone;
+      let e = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : E.Source.Microphone;
       const t = this.getTrackPublication(e);
       return t && t.track ? t.track.getVolume() : this.volumeMap.get(e);
     }
@@ -21576,7 +21767,7 @@ a=extmap-allow-mixed`) !== -1) {
       }
       const d = e.kind === "video";
       let c;
-      return d ? c = new gf(e, t, s, r) : c = new pf(e, t, s, this.audioContext, this.audioOutput), c.source = o.source, c.isMuted = o.isMuted, c.setMediaStream(n), c.start(), o.setTrack(c), this.volumeMap.has(o.source) && ys(c) && ze(c) && c.setVolume(this.volumeMap.get(o.source)), o;
+      return d ? c = new gf(e, t, s, r) : c = new pf(e, t, s, this.audioContext, this.audioOutput), c.source = o.source, c.isMuted = o.isMuted, c.setMediaStream(n), c.start(), o.setTrack(c), this.volumeMap.has(o.source) && ks(c) && ze(c) && c.setVolume(this.volumeMap.get(o.source)), o;
     }
     /** @internal */
     get hasMetadata() {
@@ -21599,7 +21790,7 @@ a=extmap-allow-mixed`) !== -1) {
         if (o)
           o.updateInfo(s);
         else {
-          const d = C.kindFromProto(s.type);
+          const d = E.kindFromProto(s.type);
           if (!d)
             return;
           o = new Ef(d, s, (r = this.signalClient.connectOptions) === null || r === void 0 ? void 0 : r.autoSubscribe, {
@@ -21607,7 +21798,7 @@ a=extmap-allow-mixed`) !== -1) {
             loggerName: (a = this.loggerOptions) === null || a === void 0 ? void 0 : a.loggerName
           }), o.updateInfo(s), n.set(s.sid, o);
           const c = Array.from(this.trackPublications.values()).find((l) => l.source === (o == null ? void 0 : o.source));
-          c && o.source !== C.Source.Unknown && this.log.debug("received a second track publication for ".concat(this.identity, " with the same source: ").concat(o.source), Object.assign(Object.assign({}, this.logContext), {
+          c && o.source !== E.Source.Unknown && this.log.debug("received a second track publication for ".concat(this.identity, " with the same source: ").concat(o.source), Object.assign(Object.assign({}, this.logContext), {
             oldTrack: j(c),
             newTrack: j(o)
           })), this.addTrackPublication(o);
@@ -21628,10 +21819,10 @@ a=extmap-allow-mixed`) !== -1) {
         track: s
       } = n;
       switch (s && (s.stop(), n.setTrack(void 0)), this.trackPublications.delete(e), n.kind) {
-        case C.Kind.Audio:
+        case E.Kind.Audio:
           this.audioTrackPublications.delete(e);
           break;
-        case C.Kind.Video:
+        case E.Kind.Video:
           this.videoTrackPublications.delete(e);
           break;
       }
@@ -21641,12 +21832,12 @@ a=extmap-allow-mixed`) !== -1) {
      * @internal
      */
     setAudioOutput(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         this.audioOutput = e;
         const t = [];
         this.audioTrackPublications.forEach((n) => {
           var s;
-          ze(n.track) && ys(n.track) && t.push(n.track.setSinkId((s = e.deviceId) !== null && s !== void 0 ? s : "default"));
+          ze(n.track) && ks(n.track) && t.push(n.track.setSinkId((s = e.deviceId) !== null && s !== void 0 ? s : "default"));
         }), yield Promise.all(t);
       });
     }
@@ -21684,16 +21875,16 @@ a=extmap-allow-mixed`) !== -1) {
      */
     constructor(e) {
       var t, n, s, r, a, o, d;
-      if (super(), t = this, this.state = W.Disconnected, this.activeSpeakers = [], this.isE2EEEnabled = false, this.audioEnabled = true, this.e2eeStateMutex = new ce(), this.isVideoPlaybackBlocked = false, this.log = U, this.bufferedEvents = [], this.isResuming = false, this.rpcHandlers = /* @__PURE__ */ new Map(), this.connect = (c, l, u) => m(this, void 0, void 0, function* () {
+      if (super(), t = this, this.state = W.Disconnected, this.activeSpeakers = [], this.isE2EEEnabled = false, this.audioEnabled = true, this.e2eeStateMutex = new ce(), this.isVideoPlaybackBlocked = false, this.log = U, this.bufferedEvents = [], this.isResuming = false, this.rpcHandlers = /* @__PURE__ */ new Map(), this.connect = (c, l, u) => f(this, void 0, void 0, function* () {
         var h;
-        if (!Iu())
+        if (!Ou())
           throw Ye() ? Error("WebRTC isn't detected, have you called registerGlobals?") : Error("LiveKit doesn't seem to be supported on this browser. Try to update your browser and make sure no browser extensions are disabling webRTC.");
-        const f = yield this.disconnectLock.lock();
+        const m = yield this.disconnectLock.lock();
         if (this.state === W.Connected)
-          return this.log.info("already connected to room ".concat(this.name), this.logContext), f(), Promise.resolve();
+          return this.log.info("already connected to room ".concat(this.name), this.logContext), m(), Promise.resolve();
         if (this.connectFuture)
-          return f(), this.connectFuture.promise;
-        this.setAndEmitConnectionState(W.Connecting), ((h = this.regionUrlProvider) === null || h === void 0 ? void 0 : h.getServerUrl().toString()) !== gc(c) && (this.regionUrl = void 0, this.regionUrlProvider = void 0), Jt(new URL(c)) && (this.regionUrlProvider === void 0 ? this.regionUrlProvider = new V(c, l) : this.regionUrlProvider.updateToken(l), this.regionUrlProvider.fetchRegionSettings().then((T) => {
+          return m(), this.connectFuture.promise;
+        this.setAndEmitConnectionState(W.Connecting), ((h = this.regionUrlProvider) === null || h === void 0 ? void 0 : h.getServerUrl().toString()) !== bc(c) && (this.regionUrl = void 0, this.regionUrlProvider = void 0), Jt(new URL(c)) && (this.regionUrlProvider === void 0 ? this.regionUrlProvider = new V(c, l) : this.regionUrlProvider.updateToken(l), this.regionUrlProvider.fetchRegionSettings().then((T) => {
           var k;
           (k = this.regionUrlProvider) === null || k === void 0 || k.setServerReportedRegions(T);
         }).catch((T) => {
@@ -21701,17 +21892,17 @@ a=extmap-allow-mixed`) !== -1) {
             error: T
           }));
         }));
-        const v = (T, k, w) => m(this, void 0, void 0, function* () {
+        const v = (T, k, S) => f(this, void 0, void 0, function* () {
           var O, b;
           this.abortController && this.abortController.abort();
           const y = new AbortController();
-          this.abortController = y, f == null || f();
+          this.abortController = y, m == null || m();
           try {
             if (yield Vt.getInstance().getBackOffPromise(c), y.signal.aborted)
               throw L.cancelled("Connection attempt aborted");
-            yield this.attemptConnection(w ?? c, l, u, y), this.abortController = void 0, T();
-          } catch (S) {
-            if (this.regionUrlProvider && S instanceof L && S.reason !== G.Cancelled && S.reason !== G.NotAllowed) {
+            yield this.attemptConnection(S ?? c, l, u, y), this.abortController = void 0, T();
+          } catch (C) {
+            if (this.regionUrlProvider && C instanceof L && C.reason !== G.Cancelled && C.reason !== G.NotAllowed) {
               let M = null;
               try {
                 this.log.debug("Fetching next region"), M = yield this.regionUrlProvider.getNextBestRegionUrl((O = this.abortController) === null || O === void 0 ? void 0 : O.signal);
@@ -21722,32 +21913,32 @@ a=extmap-allow-mixed`) !== -1) {
                 }
               }
               // making sure we only register failed attempts on things we actually care about
-              [G.InternalError, G.ServerUnreachable, G.Timeout].includes(S.reason) && (this.log.debug("Adding failed connection attempt to back off"), Vt.getInstance().addFailedConnectionAttempt(c)), M && !(!((b = this.abortController) === null || b === void 0) && b.signal.aborted) ? (this.log.info("Initial connection failed with ConnectionError: ".concat(S.message, ". Retrying with another region: ").concat(M), this.logContext), this.recreateEngine(true), yield v(T, k, M)) : (this.handleDisconnect(this.options.stopLocalTrackOnUnpublish, Jr(S)), k(S));
+              [G.InternalError, G.ServerUnreachable, G.Timeout].includes(C.reason) && (this.log.debug("Adding failed connection attempt to back off"), Vt.getInstance().addFailedConnectionAttempt(c)), M && !(!((b = this.abortController) === null || b === void 0) && b.signal.aborted) ? (this.log.info("Initial connection failed with ConnectionError: ".concat(C.message, ". Retrying with another region: ").concat(M), this.logContext), this.recreateEngine(true), yield v(T, k, M)) : (this.handleDisconnect(this.options.stopLocalTrackOnUnpublish, zr(C)), k(C));
             } else {
               let M = qe.UNKNOWN_REASON;
-              S instanceof L && (M = Jr(S)), this.handleDisconnect(this.options.stopLocalTrackOnUnpublish, M), k(S);
+              C instanceof L && (M = zr(C)), this.handleDisconnect(this.options.stopLocalTrackOnUnpublish, M), k(C);
             }
           }
         }), g = this.regionUrl;
-        return this.regionUrl = void 0, this.connectFuture = new Se((T, k) => {
+        return this.regionUrl = void 0, this.connectFuture = new be((T, k) => {
           v(T, k, g);
         }, () => {
           this.clearConnectionFutures();
         }), this.connectFuture.promise;
-      }), this.connectSignal = (c, l, u, h, f, v) => m(this, void 0, void 0, function* () {
+      }), this.connectSignal = (c, l, u, h, m, v) => f(this, void 0, void 0, function* () {
         const {
           joinResponse: g,
           serverInfo: T
         } = yield u.join(c, l, {
           autoSubscribe: h.autoSubscribe,
-          adaptiveStream: typeof f.adaptiveStream == "object" ? true : f.adaptiveStream,
+          adaptiveStream: typeof m.adaptiveStream == "object" ? true : m.adaptiveStream,
           maxRetries: h.maxRetries,
           e2eeEnabled: !!this.e2eeManager,
           websocketTimeout: h.websocketTimeout
-        }, v.signal, !f.singlePeerConnection);
+        }, v.signal, !m.singlePeerConnection);
         if (this.serverInfo = T, !T.version)
-          throw new uu("unknown server version");
-        return T.version === "0.15.1" && this.options.dynacast && (this.log.debug("disabling dynacast due to server version", this.logContext), f.dynacast = false), g;
+          throw new fu("unknown server version");
+        return T.version === "0.15.1" && this.options.dynacast && (this.log.debug("disabling dynacast due to server version", this.logContext), m.dynacast = false), g;
       }), this.applyJoinResponse = (c) => {
         const l = c.participant;
         if (this.localParticipant.sid = l.sid, this.localParticipant.identity = l.identity, this.localParticipant.setEnabledPublishCodecs(c.enabledPublishCodecs), this.e2eeManager)
@@ -21759,12 +21950,12 @@ a=extmap-allow-mixed`) !== -1) {
             }));
           }
         this.handleParticipantUpdates([l, ...c.otherParticipants]), c.room && this.handleRoomUpdate(c.room);
-      }, this.attemptConnection = (c, l, u, h) => m(this, void 0, void 0, function* () {
-        var f, v;
-        this.state === W.Reconnecting || this.isResuming || !((f = this.engine) === null || f === void 0) && f.pendingReconnect ? (this.log.info("Reconnection attempt replaced by new connection attempt", this.logContext), this.recreateEngine(true)) : this.maybeCreateEngine(), !((v = this.regionUrlProvider) === null || v === void 0) && v.isCloud() && this.engine.setRegionUrlProvider(this.regionUrlProvider), this.acquireAudioContext(), this.connOptions = Object.assign(Object.assign({}, ir), u), this.connOptions.rtcConfig && (this.engine.rtcConfig = this.connOptions.rtcConfig), this.connOptions.peerConnectionTimeout && (this.engine.peerConnectionTimeout = this.connOptions.peerConnectionTimeout);
+      }, this.attemptConnection = (c, l, u, h) => f(this, void 0, void 0, function* () {
+        var m, v;
+        this.state === W.Reconnecting || this.isResuming || !((m = this.engine) === null || m === void 0) && m.pendingReconnect ? (this.log.info("Reconnection attempt replaced by new connection attempt", this.logContext), this.recreateEngine(true)) : this.maybeCreateEngine(), !((v = this.regionUrlProvider) === null || v === void 0) && v.isCloud() && this.engine.setRegionStrategy(this.createRegionStrategy()), this.acquireAudioContext(), this.connOptions = Object.assign(Object.assign({}, sr), u), this.connOptions.rtcConfig && (this.engine.rtcConfig = this.connOptions.rtcConfig), this.connOptions.peerConnectionTimeout && (this.engine.peerConnectionTimeout = this.connOptions.peerConnectionTimeout);
         try {
           const g = yield this.connectSignal(c, l, this.engine, this.connOptions, this.options, h);
-          this.applyJoinResponse(g), this.setupLocalParticipantEvents(), this.emit(P.SignalConnected);
+          this.applyJoinResponse(g), this.setupLocalParticipantEvents(), this.emit(_.SignalConnected);
         } catch (g) {
           yield this.engine.close(), this.recreateEngine();
           const T = h.signal.aborted ? L.cancelled("Signal connection aborted") : L.serverUnreachable("could not establish signal connection");
@@ -21779,13 +21970,13 @@ a=extmap-allow-mixed`) !== -1) {
         } catch (g) {
           throw yield this.engine.close(), this.recreateEngine(), g;
         }
-        Te() && this.options.disconnectOnPageLeave && (window.addEventListener("pagehide", this.onPageLeave), window.addEventListener("beforeunload", this.onPageLeave)), Te() && window.addEventListener("freeze", this.onPageLeave), this.setAndEmitConnectionState(W.Connected), this.emit(P.Connected), Vt.getInstance().resetFailedConnectionAttempts(c), this.registerConnectionReconcile(), this.regionUrlProvider && this.regionUrlProvider.notifyConnected();
+        Se() && this.options.disconnectOnPageLeave && (window.addEventListener("pagehide", this.onPageLeave), window.addEventListener("beforeunload", this.onPageLeave)), Se() && window.addEventListener("freeze", this.onPageLeave), this.setAndEmitConnectionState(W.Connected), this.emit(_.Connected), Vt.getInstance().resetFailedConnectionAttempts(c), this.registerConnectionReconcile(), this.regionUrlProvider && this.regionUrlProvider.notifyConnected();
       }), this.disconnect = function() {
         for (var c = arguments.length, l = new Array(c), u = 0; u < c; u++)
           l[u] = arguments[u];
-        return m(t, [...l], void 0, function() {
+        return f(t, [...l], void 0, function() {
           var h = this;
-          let f = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : true;
+          let m = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : true;
           return (function* () {
             var v, g, T;
             const k = yield h.disconnectLock.lock();
@@ -21795,30 +21986,30 @@ a=extmap-allow-mixed`) !== -1) {
                 return;
               }
               if (h.log.info("disconnect from room", Object.assign({}, h.logContext)), h.state === W.Connecting || h.state === W.Reconnecting || h.isResuming) {
-                const w = "Abort connection attempt due to user initiated disconnect";
-                h.log.warn(w, h.logContext), (v = h.abortController) === null || v === void 0 || v.abort(w), (T = (g = h.connectFuture) === null || g === void 0 ? void 0 : g.reject) === null || T === void 0 || T.call(g, L.cancelled("Client initiated disconnect")), h.connectFuture = void 0;
+                const S = "Abort connection attempt due to user initiated disconnect";
+                h.log.warn(S, h.logContext), (v = h.abortController) === null || v === void 0 || v.abort(S), (T = (g = h.connectFuture) === null || g === void 0 ? void 0 : g.reject) === null || T === void 0 || T.call(g, L.cancelled("Client initiated disconnect")), h.connectFuture = void 0;
               }
-              h.engine && (h.engine.client.isDisconnected || (yield h.engine.client.sendLeave()), yield h.engine.close()), h.handleDisconnect(f, qe.CLIENT_INITIATED), h.engine = void 0;
+              h.engine && (h.engine.client.isDisconnected || (yield h.engine.client.sendLeave()), yield h.engine.close()), h.handleDisconnect(m, qe.CLIENT_INITIATED), h.engine = void 0;
             } finally {
               k();
             }
           })();
         });
-      }, this.onPageLeave = () => m(this, void 0, void 0, function* () {
+      }, this.onPageLeave = () => f(this, void 0, void 0, function* () {
         this.log.info("Page leave detected, disconnecting", this.logContext), yield this.disconnect();
-      }), this.startAudio = () => m(this, void 0, void 0, function* () {
+      }), this.startAudio = () => f(this, void 0, void 0, function* () {
         const c = [], l = Ce();
         if (l && l.os === "iOS") {
           const u = "livekit-dummy-audio-el";
           let h = document.getElementById(u);
           if (!h) {
             h = document.createElement("audio"), h.id = u, h.autoplay = true, h.hidden = true;
-            const f = ji();
-            f.enabled = true;
-            const v = new MediaStream([f]);
+            const m = qi();
+            m.enabled = true;
+            const v = new MediaStream([m]);
             h.srcObject = v, document.addEventListener("visibilitychange", () => {
               h && (h.srcObject = document.hidden ? null : v, document.hidden || (this.log.debug("page visible again, triggering startAudio to resume playback and update playback status", this.logContext), this.startAudio()));
-            }), document.body.append(h), this.once(P.Disconnected, () => {
+            }), document.body.append(h), this.once(_.Disconnected, () => {
               h == null || h.remove(), h = null;
             });
           }
@@ -21826,8 +22017,8 @@ a=extmap-allow-mixed`) !== -1) {
         }
         this.remoteParticipants.forEach((u) => {
           u.audioTrackPublications.forEach((h) => {
-            h.track && h.track.attachedElements.forEach((f) => {
-              c.push(f);
+            h.track && h.track.attachedElements.forEach((m) => {
+              c.push(m);
             });
           });
         });
@@ -21836,13 +22027,13 @@ a=extmap-allow-mixed`) !== -1) {
         } catch (u) {
           throw this.handleAudioPlaybackFailed(u), u;
         }
-      }), this.startVideo = () => m(this, void 0, void 0, function* () {
+      }), this.startVideo = () => f(this, void 0, void 0, function* () {
         const c = [];
         for (const l of this.remoteParticipants.values())
           l.videoTrackPublications.forEach((u) => {
             var h;
-            (h = u.track) === null || h === void 0 || h.attachedElements.forEach((f) => {
-              c.includes(f) || c.push(f);
+            (h = u.track) === null || h === void 0 || h.attachedElements.forEach((m) => {
+              c.includes(m) || c.push(m);
             });
           });
         yield Promise.all(c.map((l) => l.play())).then(() => {
@@ -21854,10 +22045,10 @@ a=extmap-allow-mixed`) !== -1) {
         this.clearConnectionReconcile(), this.isResuming = false;
         for (const c of this.remoteParticipants.values())
           this.handleParticipantDisconnected(c.identity, c);
-        this.setAndEmitConnectionState(W.Reconnecting) && this.emit(P.Reconnecting);
+        this.setAndEmitConnectionState(W.Reconnecting) && this.emit(_.Reconnecting);
       }, this.handleRestarted = () => {
         this.outgoingDataTrackManager.sfuWillRepublishTracks(), this.incomingDataTrackManager.resendSubscriptionUpdates();
-      }, this.handleSignalRestarted = (c) => m(this, void 0, void 0, function* () {
+      }, this.handleSignalRestarted = (c) => f(this, void 0, void 0, function* () {
         this.log.debug("signal reconnected to server, region ".concat(c.serverRegion), Object.assign(Object.assign({}, this.logContext), {
           region: c.serverRegion
         })), this.bufferedEvents = [], this.applyJoinResponse(c);
@@ -21875,7 +22066,7 @@ a=extmap-allow-mixed`) !== -1) {
         } catch {
           return;
         }
-        this.setAndEmitConnectionState(W.Connected), this.emit(P.Reconnected), this.registerConnectionReconcile(), this.emitBufferedEvents();
+        this.setAndEmitConnectionState(W.Connected), this.emit(_.Reconnected), this.registerConnectionReconcile(), this.emitBufferedEvents();
       }), this.handleParticipantUpdates = (c) => {
         var l;
         for (const h of c) {
@@ -21884,10 +22075,10 @@ a=extmap-allow-mixed`) !== -1) {
             continue;
           }
           h.identity === "" && (h.identity = (l = this.sidToIdentity.get(h.sid)) !== null && l !== void 0 ? l : "");
-          let f = this.remoteParticipants.get(h.identity);
-          h.state === Ft.DISCONNECTED ? this.handleParticipantDisconnected(h.identity, f) : f = this.getOrCreateParticipant(h.identity, h);
+          let m = this.remoteParticipants.get(h.identity);
+          h.state === Ft.DISCONNECTED ? this.handleParticipantDisconnected(h.identity, m) : m = this.getOrCreateParticipant(h.identity, h);
         }
-        const u = new Map(c.filter((h) => h.identity !== this.localParticipant.identity).map((h) => [h.identity, h.dataTracks.map((f) => ei.from(f))]));
+        const u = new Map(c.filter((h) => h.identity !== this.localParticipant.identity).map((h) => [h.identity, h.dataTracks.map((m) => ei.from(m))]));
         this.incomingDataTrackManager.receiveSfuPublicationUpdates(u);
       }, this.handleActiveSpeakersUpdate = (c) => {
         const l = [], u = {};
@@ -21895,23 +22086,23 @@ a=extmap-allow-mixed`) !== -1) {
           if (u[h.sid] = true, h.sid === this.localParticipant.sid)
             this.localParticipant.audioLevel = h.level, this.localParticipant.setIsSpeaking(true), l.push(this.localParticipant);
           else {
-            const f = this.getRemoteParticipantBySid(h.sid);
-            f && (f.audioLevel = h.level, f.setIsSpeaking(true), l.push(f));
+            const m = this.getRemoteParticipantBySid(h.sid);
+            m && (m.audioLevel = h.level, m.setIsSpeaking(true), l.push(m));
           }
         }), u[this.localParticipant.sid] || (this.localParticipant.audioLevel = 0, this.localParticipant.setIsSpeaking(false)), this.remoteParticipants.forEach((h) => {
           u[h.sid] || (h.audioLevel = 0, h.setIsSpeaking(false));
-        }), this.activeSpeakers = l, this.emitWhenConnected(P.ActiveSpeakersChanged, l);
+        }), this.activeSpeakers = l, this.emitWhenConnected(_.ActiveSpeakersChanged, l);
       }, this.handleSpeakersChanged = (c) => {
         const l = /* @__PURE__ */ new Map();
         this.activeSpeakers.forEach((h) => {
-          const f = this.remoteParticipants.get(h.identity);
-          f && f.sid !== h.sid || l.set(h.sid, h);
+          const m = this.remoteParticipants.get(h.identity);
+          m && m.sid !== h.sid || l.set(h.sid, h);
         }), c.forEach((h) => {
-          let f = this.getRemoteParticipantBySid(h.sid);
-          h.sid === this.localParticipant.sid && (f = this.localParticipant), f && (f.audioLevel = h.level, f.setIsSpeaking(h.active), h.active ? l.set(h.sid, f) : l.delete(h.sid));
+          let m = this.getRemoteParticipantBySid(h.sid);
+          h.sid === this.localParticipant.sid && (m = this.localParticipant), m && (m.audioLevel = h.level, m.setIsSpeaking(h.active), h.active ? l.set(h.sid, m) : l.delete(h.sid));
         });
         const u = Array.from(l.values());
-        u.sort((h, f) => f.audioLevel - h.audioLevel), this.activeSpeakers = u, this.emitWhenConnected(P.ActiveSpeakersChanged, u);
+        u.sort((h, m) => m.audioLevel - h.audioLevel), this.activeSpeakers = u, this.emitWhenConnected(_.ActiveSpeakersChanged, u);
       }, this.handleStreamStateUpdate = (c) => {
         c.streamStates.forEach((l) => {
           const u = this.getRemoteParticipantBySid(l.participantSid);
@@ -21920,8 +22111,8 @@ a=extmap-allow-mixed`) !== -1) {
           const h = u.getTrackPublicationBySid(l.trackSid);
           if (!h || !h.track)
             return;
-          const f = C.streamStateFromProto(l.state);
-          h.track.setStreamState(f), f !== h.track.streamState && (u.emit(I.TrackStreamStateChanged, h, h.track.streamState), this.emitWhenConnected(P.TrackStreamStateChanged, h, h.track.streamState, u));
+          const m = E.streamStateFromProto(l.state);
+          h.track.setStreamState(m), m !== h.track.streamState && (u.emit(I.TrackStreamStateChanged, h, h.track.streamState), this.emitWhenConnected(_.TrackStreamStateChanged, h, h.track.streamState, u));
         });
       }, this.handleSubscriptionPermissionUpdate = (c) => {
         const l = this.getRemoteParticipantBySid(c.participantSid);
@@ -21954,35 +22145,35 @@ a=extmap-allow-mixed`) !== -1) {
           this.handleIncomingRpcRequest(c.participantIdentity, h.id, h.method, h.payload, h.responseTimeoutMs, h.version);
         }
       }, this.handleUserPacket = (c, l, u, h) => {
-        this.emit(P.DataReceived, l.payload, c, u, l.topic, h), c == null || c.emit(I.DataReceived, l.payload, u, h);
+        this.emit(_.DataReceived, l.payload, c, u, l.topic, h), c == null || c.emit(I.DataReceived, l.payload, u, h);
       }, this.handleSipDtmf = (c, l) => {
-        this.emit(P.SipDTMFReceived, l, c), c == null || c.emit(I.SipDTMFReceived, l);
+        this.emit(_.SipDTMFReceived, l, c), c == null || c.emit(I.SipDTMFReceived, l);
       }, this.handleTranscription = (c, l) => {
-        const u = l.transcribedParticipantIdentity === this.localParticipant.identity ? this.localParticipant : this.getParticipantByIdentity(l.transcribedParticipantIdentity), h = u == null ? void 0 : u.trackPublications.get(l.trackId), f = Uu(l, this.transcriptionReceivedTimes);
-        h == null || h.emit(R.TranscriptionReceived, f), u == null || u.emit(I.TranscriptionReceived, f, h), this.emit(P.TranscriptionReceived, f, u, h);
+        const u = l.transcribedParticipantIdentity === this.localParticipant.identity ? this.localParticipant : this.getParticipantByIdentity(l.transcribedParticipantIdentity), h = u == null ? void 0 : u.trackPublications.get(l.trackId), m = Fu(l, this.transcriptionReceivedTimes);
+        h == null || h.emit(R.TranscriptionReceived, m), u == null || u.emit(I.TranscriptionReceived, m, h), this.emit(_.TranscriptionReceived, m, u, h);
       }, this.handleChatMessage = (c, l) => {
-        const u = Fu(l);
-        this.emit(P.ChatMessage, u, c);
+        const u = Bu(l);
+        this.emit(_.ChatMessage, u, c);
       }, this.handleMetrics = (c, l) => {
-        this.emit(P.MetricsReceived, c, l);
+        this.emit(_.MetricsReceived, c, l);
       }, this.handleDataStream = (c, l) => {
         this.incomingDataStreamManager.handleDataStreamPacket(c, l);
       }, this.bufferedSegments = /* @__PURE__ */ new Map(), this.handleAudioPlaybackStarted = () => {
-        this.canPlaybackAudio || (this.audioEnabled = true, this.emit(P.AudioPlaybackStatusChanged, true));
+        this.canPlaybackAudio || (this.audioEnabled = true, this.emit(_.AudioPlaybackStatusChanged, true));
       }, this.handleAudioPlaybackFailed = (c) => {
         this.log.warn("could not playback audio", Object.assign(Object.assign({}, this.logContext), {
           error: c
-        })), this.canPlaybackAudio && (this.audioEnabled = false, this.emit(P.AudioPlaybackStatusChanged, false));
+        })), this.canPlaybackAudio && (this.audioEnabled = false, this.emit(_.AudioPlaybackStatusChanged, false));
       }, this.handleVideoPlaybackStarted = () => {
-        this.isVideoPlaybackBlocked && (this.isVideoPlaybackBlocked = false, this.emit(P.VideoPlaybackStatusChanged, true));
+        this.isVideoPlaybackBlocked && (this.isVideoPlaybackBlocked = false, this.emit(_.VideoPlaybackStatusChanged, true));
       }, this.handleVideoPlaybackFailed = () => {
-        this.isVideoPlaybackBlocked || (this.isVideoPlaybackBlocked = true, this.emit(P.VideoPlaybackStatusChanged, false));
-      }, this.handleDeviceChange = () => m(this, void 0, void 0, function* () {
+        this.isVideoPlaybackBlocked || (this.isVideoPlaybackBlocked = true, this.emit(_.VideoPlaybackStatusChanged, false));
+      }, this.handleDeviceChange = () => f(this, void 0, void 0, function* () {
         var c;
-        ((c = Ce()) === null || c === void 0 ? void 0 : c.os) !== "iOS" && (yield this.selectDefaultDevices()), this.emit(P.MediaDevicesChanged);
+        ((c = Ce()) === null || c === void 0 ? void 0 : c.os) !== "iOS" && (yield this.selectDefaultDevices()), this.emit(_.MediaDevicesChanged);
       }), this.handleRoomUpdate = (c) => {
         const l = this.roomInfo;
-        this.roomInfo = c, l && l.metadata !== c.metadata && this.emitWhenConnected(P.RoomMetadataChanged, c.metadata), (l == null ? void 0 : l.activeRecording) !== c.activeRecording && this.emitWhenConnected(P.RecordingStatusChanged, c.activeRecording);
+        this.roomInfo = c, l && l.metadata !== c.metadata && this.emitWhenConnected(_.RoomMetadataChanged, c.metadata), (l == null ? void 0 : l.activeRecording) !== c.activeRecording && this.emitWhenConnected(_.RecordingStatusChanged, c.activeRecording);
       }, this.handleConnectionQualityUpdate = (c) => {
         c.updates.forEach((l) => {
           if (l.participantSid === this.localParticipant.sid) {
@@ -21993,63 +22184,63 @@ a=extmap-allow-mixed`) !== -1) {
           u && u.setConnectionQuality(l.quality);
         });
       }, this.onLocalParticipantMetadataChanged = (c) => {
-        this.emit(P.ParticipantMetadataChanged, c, this.localParticipant);
+        this.emit(_.ParticipantMetadataChanged, c, this.localParticipant);
       }, this.onLocalParticipantNameChanged = (c) => {
-        this.emit(P.ParticipantNameChanged, c, this.localParticipant);
+        this.emit(_.ParticipantNameChanged, c, this.localParticipant);
       }, this.onLocalAttributesChanged = (c) => {
-        this.emit(P.ParticipantAttributesChanged, c, this.localParticipant);
+        this.emit(_.ParticipantAttributesChanged, c, this.localParticipant);
       }, this.onLocalTrackMuted = (c) => {
-        this.emit(P.TrackMuted, c, this.localParticipant);
+        this.emit(_.TrackMuted, c, this.localParticipant);
       }, this.onLocalTrackUnmuted = (c) => {
-        this.emit(P.TrackUnmuted, c, this.localParticipant);
+        this.emit(_.TrackUnmuted, c, this.localParticipant);
       }, this.onTrackProcessorUpdate = (c) => {
         var l;
         (l = c == null ? void 0 : c.onPublish) === null || l === void 0 || l.call(c, this);
-      }, this.onLocalTrackPublished = (c) => m(this, void 0, void 0, function* () {
-        var l, u, h, f, v, g;
-        (l = c.track) === null || l === void 0 || l.on(R.TrackProcessorUpdate, this.onTrackProcessorUpdate), (u = c.track) === null || u === void 0 || u.on(R.Restarted, this.onLocalTrackRestarted), (v = (f = (h = c.track) === null || h === void 0 ? void 0 : h.getProcessor()) === null || f === void 0 ? void 0 : f.onPublish) === null || v === void 0 || v.call(f, this), this.emit(P.LocalTrackPublished, c, this.localParticipant), et(c.track) && (yield c.track.checkForSilence()) && this.emit(P.LocalAudioSilenceDetected, c);
-        const T = yield (g = c.track) === null || g === void 0 ? void 0 : g.getDeviceId(false), k = gs(c.source);
-        k && T && T !== this.localParticipant.activeDeviceMap.get(k) && (this.localParticipant.activeDeviceMap.set(k, T), this.emit(P.ActiveDeviceChanged, k, T));
+      }, this.onLocalTrackPublished = (c) => f(this, void 0, void 0, function* () {
+        var l, u, h, m, v, g;
+        (l = c.track) === null || l === void 0 || l.on(R.TrackProcessorUpdate, this.onTrackProcessorUpdate), (u = c.track) === null || u === void 0 || u.on(R.Restarted, this.onLocalTrackRestarted), (v = (m = (h = c.track) === null || h === void 0 ? void 0 : h.getProcessor()) === null || m === void 0 ? void 0 : m.onPublish) === null || v === void 0 || v.call(m, this), this.emit(_.LocalTrackPublished, c, this.localParticipant), tt(c.track) && (yield c.track.checkForSilence()) && this.emit(_.LocalAudioSilenceDetected, c);
+        const T = yield (g = c.track) === null || g === void 0 ? void 0 : g.getDeviceId(false), k = vs(c.source);
+        k && T && T !== this.localParticipant.activeDeviceMap.get(k) && (this.localParticipant.activeDeviceMap.set(k, T), this.emit(_.ActiveDeviceChanged, k, T));
       }), this.onLocalTrackUnpublished = (c) => {
         var l, u;
-        (l = c.track) === null || l === void 0 || l.off(R.TrackProcessorUpdate, this.onTrackProcessorUpdate), (u = c.track) === null || u === void 0 || u.off(R.Restarted, this.onLocalTrackRestarted), this.emit(P.LocalTrackUnpublished, c, this.localParticipant);
-      }, this.onLocalTrackRestarted = (c) => m(this, void 0, void 0, function* () {
-        const l = yield c.getDeviceId(false), u = gs(c.source);
-        u && l && l !== this.localParticipant.activeDeviceMap.get(u) && (this.log.debug("local track restarted, setting ".concat(u, " ").concat(l, " active"), this.logContext), this.localParticipant.activeDeviceMap.set(u, l), this.emit(P.ActiveDeviceChanged, u, l));
+        (l = c.track) === null || l === void 0 || l.off(R.TrackProcessorUpdate, this.onTrackProcessorUpdate), (u = c.track) === null || u === void 0 || u.off(R.Restarted, this.onLocalTrackRestarted), this.emit(_.LocalTrackUnpublished, c, this.localParticipant);
+      }, this.onLocalTrackRestarted = (c) => f(this, void 0, void 0, function* () {
+        const l = yield c.getDeviceId(false), u = vs(c.source);
+        u && l && l !== this.localParticipant.activeDeviceMap.get(u) && (this.log.debug("local track restarted, setting ".concat(u, " ").concat(l, " active"), this.logContext), this.localParticipant.activeDeviceMap.set(u, l), this.emit(_.ActiveDeviceChanged, u, l));
       }), this.onLocalConnectionQualityChanged = (c) => {
-        this.emit(P.ConnectionQualityChanged, c, this.localParticipant);
+        this.emit(_.ConnectionQualityChanged, c, this.localParticipant);
       }, this.onMediaDevicesError = (c, l) => {
-        this.emit(P.MediaDevicesError, c, l);
+        this.emit(_.MediaDevicesError, c, l);
       }, this.onLocalParticipantPermissionsChanged = (c) => {
-        this.emit(P.ParticipantPermissionsChanged, c, this.localParticipant);
+        this.emit(_.ParticipantPermissionsChanged, c, this.localParticipant);
       }, this.onLocalChatMessageSent = (c) => {
-        this.emit(P.ChatMessage, c, this.localParticipant);
-      }, this.setMaxListeners(100), this.remoteParticipants = /* @__PURE__ */ new Map(), this.sidToIdentity = /* @__PURE__ */ new Map(), this.options = Object.assign(Object.assign({}, Ch), e), this.log = Ee((n = this.options.loggerName) !== null && n !== void 0 ? n : fe.Room), this.transcriptionReceivedTimes = /* @__PURE__ */ new Map(), this.options.audioCaptureDefaults = Object.assign(Object.assign({}, kc), e == null ? void 0 : e.audioCaptureDefaults), this.options.videoCaptureDefaults = Object.assign(Object.assign({}, Tc), e == null ? void 0 : e.videoCaptureDefaults), this.options.publishDefaults = Object.assign(Object.assign({}, Sh), e == null ? void 0 : e.publishDefaults), this.maybeCreateEngine(), this.incomingDataStreamManager = new Zh(), this.outgoingDataStreamManager = new nf(this.engine, this.log), this.incomingDataTrackManager = new ff({
+        this.emit(_.ChatMessage, c, this.localParticipant);
+      }, this.setMaxListeners(100), this.remoteParticipants = /* @__PURE__ */ new Map(), this.sidToIdentity = /* @__PURE__ */ new Map(), this.options = Object.assign(Object.assign({}, Eh), e), this.log = Ee((n = this.options.loggerName) !== null && n !== void 0 ? n : fe.Room), this.transcriptionReceivedTimes = /* @__PURE__ */ new Map(), this.options.audioCaptureDefaults = Object.assign(Object.assign({}, Sc), e == null ? void 0 : e.audioCaptureDefaults), this.options.videoCaptureDefaults = Object.assign(Object.assign({}, Cc), e == null ? void 0 : e.videoCaptureDefaults), this.options.publishDefaults = Object.assign(Object.assign({}, Ch), e == null ? void 0 : e.publishDefaults), this.maybeCreateEngine(), this.incomingDataStreamManager = new Zh(), this.outgoingDataStreamManager = new nf(this.engine, this.log), this.incomingDataTrackManager = new ff({
         e2eeManager: this.e2eeManager
       }), this.incomingDataTrackManager.on("sfuUpdateSubscription", (c) => {
         this.engine.client.sendUpdateDataSubscription(c.sid, c.subscribe);
       }).on("trackPublished", (c) => {
         var l;
-        c.track.publisherIdentity !== this.localParticipant.identity && (this.emit(P.DataTrackPublished, c.track), (l = this.remoteParticipants.get(c.track.publisherIdentity)) === null || l === void 0 || l.addRemoteDataTrack(c.track));
+        c.track.publisherIdentity !== this.localParticipant.identity && (this.emit(_.DataTrackPublished, c.track), (l = this.remoteParticipants.get(c.track.publisherIdentity)) === null || l === void 0 || l.addRemoteDataTrack(c.track));
       }).on("trackUnpublished", (c) => {
         var l;
-        c.publisherIdentity !== this.localParticipant.identity && (this.emit(P.DataTrackUnpublished, c.sid), (l = this.remoteParticipants.get(c.publisherIdentity)) === null || l === void 0 || l.removeRemoteDataTrack(c.sid));
-      }), this.outgoingDataTrackManager = new cr({
+        c.publisherIdentity !== this.localParticipant.identity && (this.emit(_.DataTrackUnpublished, c.sid), (l = this.remoteParticipants.get(c.publisherIdentity)) === null || l === void 0 || l.removeRemoteDataTrack(c.sid));
+      }), this.outgoingDataTrackManager = new dr({
         e2eeManager: this.e2eeManager
       }), this.outgoingDataTrackManager.on("sfuPublishRequest", (c) => {
         this.engine.client.sendPublishDataTrackRequest(c.handle, c.name, c.usesE2ee);
       }).on("sfuUnpublishRequest", (c) => {
         this.engine.client.sendUnPublishDataTrackRequest(c.handle);
       }).on("trackPublished", (c) => {
-        this.emit(P.LocalDataTrackPublished, c.track);
+        this.emit(_.LocalDataTrackPublished, c.track);
       }).on("trackUnpublished", (c) => {
-        this.emit(P.LocalDataTrackUnpublished, c.sid);
+        this.emit(_.LocalDataTrackUnpublished, c.sid);
       }).on("packetAvailable", (c) => {
         let {
           bytes: l
         } = c;
         this.engine.sendLossyBytes(l, B.DATA_TRACK_LOSSY, "wait");
-      }), this.disconnectLock = new ce(), this.localParticipant = new Sf("", "", this.engine, this.options, this.rpcHandlers, this.outgoingDataStreamManager, this.outgoingDataTrackManager), (this.options.e2ee || this.options.encryption) && this.setupE2EE(), this.engine.e2eeManager = this.e2eeManager, this.incomingDataTrackManager.updateE2eeManager((s = this.e2eeManager) !== null && s !== void 0 ? s : null), this.outgoingDataTrackManager.updateE2eeManager((r = this.e2eeManager) !== null && r !== void 0 ? r : null), this.options.videoCaptureDefaults.deviceId && this.localParticipant.activeDeviceMap.set("videoinput", Pt(this.options.videoCaptureDefaults.deviceId)), this.options.audioCaptureDefaults.deviceId && this.localParticipant.activeDeviceMap.set("audioinput", Pt(this.options.audioCaptureDefaults.deviceId)), !((a = this.options.audioOutput) === null || a === void 0) && a.deviceId && this.switchActiveDevice("audiooutput", Pt(this.options.audioOutput.deviceId)).catch((c) => this.log.warn("Could not set audio output: ".concat(c.message), this.logContext)), Te()) {
+      }), this.disconnectLock = new ce(), this.localParticipant = new Sf("", "", this.engine, this.options, this.rpcHandlers, this.outgoingDataStreamManager, this.outgoingDataTrackManager), (this.options.e2ee || this.options.encryption) && this.setupE2EE(), this.engine.e2eeManager = this.e2eeManager, this.incomingDataTrackManager.updateE2eeManager((s = this.e2eeManager) !== null && s !== void 0 ? s : null), this.outgoingDataTrackManager.updateE2eeManager((r = this.e2eeManager) !== null && r !== void 0 ? r : null), this.options.videoCaptureDefaults.deviceId && this.localParticipant.activeDeviceMap.set("videoinput", Pt(this.options.videoCaptureDefaults.deviceId)), this.options.audioCaptureDefaults.deviceId && this.localParticipant.activeDeviceMap.set("audioinput", Pt(this.options.audioCaptureDefaults.deviceId)), !((a = this.options.audioOutput) === null || a === void 0) && a.deviceId && this.switchActiveDevice("audiooutput", Pt(this.options.audioOutput.deviceId)).catch((c) => this.log.warn("Could not set audio output: ".concat(c.message), this.logContext)), Se()) {
         const c = new AbortController();
         (d = (o = navigator.mediaDevices) === null || o === void 0 ? void 0 : o.addEventListener) === null || d === void 0 || d.call(o, "devicechange", this.handleDeviceChange, {
           signal: c.signal
@@ -22113,7 +22304,7 @@ a=extmap-allow-mixed`) !== -1) {
      * @experimental
      */
     setE2EEEnabled(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         const t = yield this.e2eeStateMutex.lock();
         try {
           if (this.e2eeManager)
@@ -22128,11 +22319,11 @@ a=extmap-allow-mixed`) !== -1) {
     setupE2EE() {
       var e, t;
       const n = !!this.options.encryption, s = this.options.encryption || this.options.e2ee;
-      s && ("e2eeManager" in s ? (this.e2eeManager = s.e2eeManager, this.e2eeManager.isDataChannelEncryptionEnabled = n) : this.e2eeManager = new ih(s, n), this.e2eeManager.on(dt.ParticipantEncryptionStatusChanged, (r, a) => {
-        ju(a) && (this.isE2EEEnabled = r), this.emit(P.ParticipantEncryptionStatusChanged, r, a);
+      s && ("e2eeManager" in s ? (this.e2eeManager = s.e2eeManager, this.e2eeManager.isDataChannelEncryptionEnabled = n) : this.e2eeManager = new sh(s, n), this.e2eeManager.on(dt.ParticipantEncryptionStatusChanged, (r, a) => {
+        qu(a) && (this.isE2EEEnabled = r), this.emit(_.ParticipantEncryptionStatusChanged, r, a);
       }), this.e2eeManager.on(dt.EncryptionError, (r, a) => {
         const o = a ? this.getParticipantByIdentity(a) : void 0;
-        this.emit(P.EncryptionError, r, o);
+        this.emit(_.EncryptionError, r, o);
       }), (e = this.e2eeManager) === null || e === void 0 || e.setup(this), (t = this.e2eeManager) === null || t === void 0 || t.setupEngine(this.engine));
     }
     get logContext() {
@@ -22158,10 +22349,10 @@ a=extmap-allow-mixed`) !== -1) {
     getSid() {
       return this.state === W.Disconnected ? ue.resolve("") : this.roomInfo && this.roomInfo.sid !== "" ? ue.resolve(this.roomInfo.sid) : new ue((e, t) => {
         const n = (s) => {
-          s.sid !== "" && (this.engine.off(_.RoomUpdate, n), e(s.sid));
+          s.sid !== "" && (this.engine.off(P.RoomUpdate, n), e(s.sid));
         };
-        this.engine.on(_.RoomUpdate, n), this.once(P.Disconnected, () => {
-          this.engine.off(_.RoomUpdate, n), t(new Q("Room disconnected before room server id was available"));
+        this.engine.on(P.RoomUpdate, n), this.once(_.Disconnected, () => {
+          this.engine.off(P.RoomUpdate, n), t(new X("Room disconnected before room server id was available"));
         });
       });
     }
@@ -22184,27 +22375,27 @@ a=extmap-allow-mixed`) !== -1) {
       return (t = (e = this.roomInfo) === null || e === void 0 ? void 0 : e.numPublishers) !== null && t !== void 0 ? t : 0;
     }
     maybeCreateEngine() {
-      this.engine && (this.engine.isNewlyCreated || !this.engine.isClosed) || (this.engine = new Qh(this.options), this.engine.e2eeManager = this.e2eeManager, this.engine.on(_.ParticipantUpdate, this.handleParticipantUpdates).on(_.RoomUpdate, this.handleRoomUpdate).on(_.SpeakersChanged, this.handleSpeakersChanged).on(_.StreamStateChanged, this.handleStreamStateUpdate).on(_.ConnectionQualityUpdate, this.handleConnectionQualityUpdate).on(_.SubscriptionError, this.handleSubscriptionError).on(_.SubscriptionPermissionUpdate, this.handleSubscriptionPermissionUpdate).on(_.MediaTrackAdded, (e, t, n) => {
+      this.engine && (this.engine.isNewlyCreated || !this.engine.isClosed) || (this.engine = new zh(this.options), this.engine.e2eeManager = this.e2eeManager, this.engine.on(P.ParticipantUpdate, this.handleParticipantUpdates).on(P.RoomUpdate, this.handleRoomUpdate).on(P.SpeakersChanged, this.handleSpeakersChanged).on(P.StreamStateChanged, this.handleStreamStateUpdate).on(P.ConnectionQualityUpdate, this.handleConnectionQualityUpdate).on(P.SubscriptionError, this.handleSubscriptionError).on(P.SubscriptionPermissionUpdate, this.handleSubscriptionPermissionUpdate).on(P.MediaTrackAdded, (e, t, n) => {
         this.onTrackAdded(e, t, n);
-      }).on(_.Disconnected, (e) => {
+      }).on(P.Disconnected, (e) => {
         this.handleDisconnect(this.options.stopLocalTrackOnUnpublish, e);
-      }).on(_.ActiveSpeakersUpdate, this.handleActiveSpeakersUpdate).on(_.DataPacketReceived, this.handleDataPacket).on(_.Resuming, () => {
-        this.clearConnectionReconcile(), this.isResuming = true, this.log.info("Resuming signal connection", this.logContext), this.setAndEmitConnectionState(W.SignalReconnecting) && this.emit(P.SignalReconnecting);
-      }).on(_.Resumed, () => {
-        this.registerConnectionReconcile(), this.isResuming = false, this.log.info("Resumed signal connection", this.logContext), this.updateSubscriptions(), this.emitBufferedEvents(), this.setAndEmitConnectionState(W.Connected) && this.emit(P.Reconnected);
-      }).on(_.SignalResumed, () => {
+      }).on(P.ActiveSpeakersUpdate, this.handleActiveSpeakersUpdate).on(P.DataPacketReceived, this.handleDataPacket).on(P.Resuming, () => {
+        this.clearConnectionReconcile(), this.isResuming = true, this.log.info("Resuming signal connection", this.logContext), this.setAndEmitConnectionState(W.SignalReconnecting) && this.emit(_.SignalReconnecting);
+      }).on(P.Resumed, () => {
+        this.registerConnectionReconcile(), this.isResuming = false, this.log.info("Resumed signal connection", this.logContext), this.updateSubscriptions(), this.emitBufferedEvents(), this.setAndEmitConnectionState(W.Connected) && this.emit(_.Reconnected);
+      }).on(P.SignalResumed, () => {
         this.bufferedEvents = [], (this.state === W.Reconnecting || this.isResuming) && this.sendSyncState();
-      }).on(_.Restarting, this.handleRestarting).on(_.Restarted, this.handleRestarted).on(_.SignalRestarted, this.handleSignalRestarted).on(_.Offline, () => {
-        this.setAndEmitConnectionState(W.Reconnecting) && this.emit(P.Reconnecting);
-      }).on(_.DCBufferStatusChanged, (e, t) => {
-        this.emit(P.DCBufferStatusChanged, e, t);
-      }).on(_.LocalTrackSubscribed, (e) => {
+      }).on(P.Restarting, this.handleRestarting).on(P.Restarted, this.handleRestarted).on(P.SignalRestarted, this.handleSignalRestarted).on(P.Offline, () => {
+        this.setAndEmitConnectionState(W.Reconnecting) && this.emit(_.Reconnecting);
+      }).on(P.DCBufferStatusChanged, (e, t) => {
+        this.emit(_.DCBufferStatusChanged, e, t);
+      }).on(P.LocalTrackSubscribed, (e) => {
         this.handleLocalTrackSubscribed(e);
-      }).on(_.RoomMoved, (e) => {
+      }).on(P.RoomMoved, (e) => {
         this.log.debug("room moved", e), e.room && this.handleRoomUpdate(e.room), this.remoteParticipants.forEach((t, n) => {
           this.handleParticipantDisconnected(n, t);
-        }), this.emit(P.Moved, e.room.name), e.participant ? this.handleParticipantUpdates([e.participant, ...e.otherParticipants]) : this.handleParticipantUpdates(e.otherParticipants);
-      }).on(_.PublishDataTrackResponse, (e) => {
+        }), this.emit(_.Moved, e.room.name), e.participant ? this.handleParticipantUpdates([e.participant, ...e.otherParticipants]) : this.handleParticipantUpdates(e.otherParticipants);
+      }).on(P.PublishDataTrackResponse, (e) => {
         if (!e.info) {
           this.log.warn("received PublishDataTrackResponse, but event.info was ".concat(e.info, ", so skipping."), this.logContext);
           return;
@@ -22218,28 +22409,49 @@ a=extmap-allow-mixed`) !== -1) {
             usesE2ee: e.info.encryption !== J.NONE
           }
         });
-      }).on(_.UnPublishDataTrackResponse, (e) => {
+      }).on(P.UnPublishDataTrackResponse, (e) => {
         if (!e.info) {
           this.log.warn("received UnPublishDataTrackResponse, but event.info was ".concat(e.info, ", so skipping."), this.logContext);
           return;
         }
         this.outgoingDataTrackManager.receivedSfuUnpublishResponse(e.info.pubHandle);
-      }).on(_.DataTrackSubscriberHandles, (e) => {
+      }).on(P.DataTrackSubscriberHandles, (e) => {
         const t = new Map(Object.entries(e.subHandles).map((n) => {
           let [s, r] = n;
           return [parseInt(s, 10), r.trackSid];
         }));
         this.incomingDataTrackManager.receivedSfuSubscriberHandles(t);
-      }).on(_.DataTrackPacketReceived, (e) => {
+      }).on(P.DataTrackPacketReceived, (e) => {
         try {
           this.incomingDataTrackManager.packetReceived(e);
         } catch (t) {
           throw t;
         }
-      }).on(_.Joined, (e) => {
+      }).on(P.Joined, (e) => {
         const t = new Map(e.otherParticipants.map((n) => [n.identity, n.dataTracks.map((s) => ei.from(s))]));
         this.incomingDataTrackManager.receiveSfuPublicationUpdates(t);
+      }).on(P.TokenRefreshed, (e) => {
+        var t;
+        (t = this.regionUrlProvider) === null || t === void 0 || t.updateToken(e);
+      }).on(P.ServerRegionsReported, (e) => {
+        var t;
+        (t = this.regionUrlProvider) === null || t === void 0 || t.setServerReportedRegions({
+          regionSettings: e,
+          updatedAtInMs: Date.now(),
+          maxAgeInMs: Ps
+        });
       }), this.localParticipant && this.localParticipant.setupEngine(this.engine), this.e2eeManager && this.e2eeManager.setupEngine(this.engine), this.outgoingDataStreamManager && this.outgoingDataStreamManager.setupEngine(this.engine));
+    }
+    createRegionStrategy() {
+      return {
+        getNextUrl: (e) => f(this, void 0, void 0, function* () {
+          return this.regionUrlProvider ? this.regionUrlProvider.getNextBestRegionUrl(e) : null;
+        }),
+        resetAttempts: () => {
+          var e;
+          return (e = this.regionUrlProvider) === null || e === void 0 ? void 0 : e.resetAttempts();
+        }
+      };
     }
     /**
      * getLocalDevices abstracts navigator.mediaDevices.enumerateDevices.
@@ -22262,7 +22474,7 @@ a=extmap-allow-mixed`) !== -1) {
      * the current client to connect to if a token is provided.
      */
     prepareConnection(e, t) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         if (this.state === W.Disconnected) {
           this.log.debug("prepareConnection to ".concat(e), this.logContext);
           try {
@@ -22299,8 +22511,8 @@ a=extmap-allow-mixed`) !== -1) {
      * @internal for testing
      */
     simulateScenario(e, t) {
-      return m(this, void 0, void 0, function* () {
-        let n = () => m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
+        let n = () => f(this, void 0, void 0, function* () {
         }), s;
         switch (e) {
           case "signal-reconnect":
@@ -22345,7 +22557,7 @@ a=extmap-allow-mixed`) !== -1) {
             this.engine.failNext(), yield this.engine.client.handleOnClose("simulate resume-disconnect");
             break;
           case "disconnect-signal-on-resume":
-            n = () => m(this, void 0, void 0, function* () {
+            n = () => f(this, void 0, void 0, function* () {
               yield this.engine.client.handleOnClose("simulate resume-disconnect");
             }), s = new Ke({
               scenario: {
@@ -22355,7 +22567,7 @@ a=extmap-allow-mixed`) !== -1) {
             });
             break;
           case "disconnect-signal-on-resume-no-messages":
-            n = () => m(this, void 0, void 0, function* () {
+            n = () => f(this, void 0, void 0, function* () {
               yield this.engine.client.handleOnClose("simulate resume-disconnect");
             }), s = new Ke({
               scenario: {
@@ -22374,9 +22586,9 @@ a=extmap-allow-mixed`) !== -1) {
                 case: "switchCandidateProtocol",
                 value: e === "force-tls" ? 2 : 1
               }
-            }), n = () => m(this, void 0, void 0, function* () {
+            }), n = () => f(this, void 0, void 0, function* () {
               const r = this.engine.client.onLeave;
-              r && r(new di({
+              r && r(new li({
                 reason: qe.CLIENT_INITIATED,
                 action: Bt.RECONNECT
               }));
@@ -22388,7 +22600,7 @@ a=extmap-allow-mixed`) !== -1) {
             s = new Ke({
               scenario: {
                 case: "subscriberBandwidth",
-                value: bt(t)
+                value: yt(t)
               }
             });
             break;
@@ -22429,11 +22641,11 @@ a=extmap-allow-mixed`) !== -1) {
      * @param deviceId
      */
     switchActiveDevice(e, t) {
-      return m(this, arguments, void 0, function(n, s) {
+      return f(this, arguments, void 0, function(n, s) {
         var r = this;
         let a = arguments.length > 2 && arguments[2] !== void 0 ? arguments[2] : true;
         return (function* () {
-          var o, d, c, l, u, h, f;
+          var o, d, c, l, u, h, m;
           let v = true, g = false;
           const T = a ? {
             exact: s
@@ -22442,53 +22654,53 @@ a=extmap-allow-mixed`) !== -1) {
             g = r.localParticipant.audioTrackPublications.size === 0;
             const k = (o = r.getActiveDevice(n)) !== null && o !== void 0 ? o : r.options.audioCaptureDefaults.deviceId;
             r.options.audioCaptureDefaults.deviceId = T;
-            const w = Array.from(r.localParticipant.audioTrackPublications.values()).filter((b) => b.source === C.Source.Microphone);
+            const S = Array.from(r.localParticipant.audioTrackPublications.values()).filter((b) => b.source === E.Source.Microphone);
             try {
-              v = (yield Promise.all(w.map((b) => {
+              v = (yield Promise.all(S.map((b) => {
                 var y;
                 return (y = b.audioTrack) === null || y === void 0 ? void 0 : y.setDeviceId(T);
               }))).every((b) => b === !0);
             } catch (b) {
               throw r.options.audioCaptureDefaults.deviceId = k, b;
             }
-            const O = w.some((b) => {
-              var y, S;
-              return (S = (y = b.track) === null || y === void 0 ? void 0 : y.isMuted) !== null && S !== void 0 ? S : false;
+            const O = S.some((b) => {
+              var y, C;
+              return (C = (y = b.track) === null || y === void 0 ? void 0 : y.isMuted) !== null && C !== void 0 ? C : false;
             });
             v && O && (g = true);
           } else if (n === "videoinput") {
             g = r.localParticipant.videoTrackPublications.size === 0;
             const k = (d = r.getActiveDevice(n)) !== null && d !== void 0 ? d : r.options.videoCaptureDefaults.deviceId;
             r.options.videoCaptureDefaults.deviceId = T;
-            const w = Array.from(r.localParticipant.videoTrackPublications.values()).filter((b) => b.source === C.Source.Camera);
+            const S = Array.from(r.localParticipant.videoTrackPublications.values()).filter((b) => b.source === E.Source.Camera);
             try {
-              v = (yield Promise.all(w.map((b) => {
+              v = (yield Promise.all(S.map((b) => {
                 var y;
                 return (y = b.videoTrack) === null || y === void 0 ? void 0 : y.setDeviceId(T);
               }))).every((b) => b === !0);
             } catch (b) {
               throw r.options.videoCaptureDefaults.deviceId = k, b;
             }
-            const O = w.some((b) => {
-              var y, S;
-              return (S = (y = b.track) === null || y === void 0 ? void 0 : y.isMuted) !== null && S !== void 0 ? S : false;
+            const O = S.some((b) => {
+              var y, C;
+              return (C = (y = b.track) === null || y === void 0 ? void 0 : y.isMuted) !== null && C !== void 0 ? C : false;
             });
             v && O && (g = true);
           } else if (n === "audiooutput") {
             if (g = true, !Zn() && !r.options.webAudioMix || r.options.webAudioMix && r.audioContext && !("setSinkId" in r.audioContext))
               throw new Error("cannot switch audio output, the current browser does not support it");
-            r.options.webAudioMix && (s = (c = yield oe.getInstance().normalizeDeviceId("audiooutput", s)) !== null && c !== void 0 ? c : ""), (l = (f = r.options).audioOutput) !== null && l !== void 0 || (f.audioOutput = {});
+            r.options.webAudioMix && (s = (c = yield oe.getInstance().normalizeDeviceId("audiooutput", s)) !== null && c !== void 0 ? c : ""), (l = (m = r.options).audioOutput) !== null && l !== void 0 || (m.audioOutput = {});
             const k = (u = r.getActiveDevice(n)) !== null && u !== void 0 ? u : r.options.audioOutput.deviceId;
             r.options.audioOutput.deviceId = s;
             try {
-              r.options.webAudioMix && ((h = r.audioContext) === null || h === void 0 || h.setSinkId(s)), yield Promise.all(Array.from(r.remoteParticipants.values()).map((w) => w.setAudioOutput({
+              r.options.webAudioMix && ((h = r.audioContext) === null || h === void 0 || h.setSinkId(s)), yield Promise.all(Array.from(r.remoteParticipants.values()).map((S) => S.setAudioOutput({
                 deviceId: s
               })));
-            } catch (w) {
-              throw r.options.audioOutput.deviceId = k, w;
+            } catch (S) {
+              throw r.options.audioOutput.deviceId = k, S;
             }
           }
-          return g && (r.localParticipant.activeDeviceMap.set(n, s), r.emit(P.ActiveDeviceChanged, n, s)), v;
+          return g && (r.localParticipant.activeDeviceMap.set(n, s), r.emit(_.ActiveDeviceChanged, n, s)), v;
         })();
       });
     }
@@ -22505,12 +22717,12 @@ a=extmap-allow-mixed`) !== -1) {
           this.log.debug("deferring on track for later", {
             mediaTrackId: e.id,
             mediaStreamId: t.id,
-            tracksInStream: t.getTracks().map((f) => f.id)
+            tracksInStream: t.getTracks().map((m) => m.id)
           }), this.onTrackAdded(e, t, n), h();
         }, h = () => {
-          this.off(P.Reconnected, u), this.off(P.Connected, u), this.off(P.Disconnected, h);
+          this.off(_.Reconnected, u), this.off(_.Connected, u), this.off(_.Disconnected, h);
         };
-        this.once(P.Reconnected, u), this.once(P.Connected, u), this.once(P.Disconnected, h);
+        this.once(_.Reconnected, u), this.once(_.Connected, u), this.once(_.Disconnected, h);
         return;
       }
       if (this.state === W.Disconnected) {
@@ -22521,7 +22733,7 @@ a=extmap-allow-mixed`) !== -1) {
         this.log.info("skipping incoming track as it already ended", this.logContext);
         return;
       }
-      const s = Pu(t.id), r = s[0];
+      const s = _u(t.id), r = s[0];
       let a = s[1], o = e.id;
       if (a && a.startsWith("TR") && (o = a), r === this.localParticipant.sid) {
         this.log.warn("tried to create RemoteParticipant for local participant", this.logContext);
@@ -22548,7 +22760,7 @@ a=extmap-allow-mixed`) !== -1) {
       let c;
       this.options.adaptiveStream && (typeof this.options.adaptiveStream == "object" ? c = this.options.adaptiveStream : c = {});
       const l = d.addSubscribedMediaTrack(e, o, t, n, c);
-      l != null && l.isEncrypted && !this.e2eeManager && this.emit(P.EncryptionError, new Error("Encrypted ".concat(l.source, " track received from participant ").concat(d.sid, ", but room does not have encryption enabled!")));
+      l != null && l.isEncrypted && !this.e2eeManager && this.emit(_.EncryptionError, new Error("Encrypted ".concat(l.source, " track received from participant ").concat(d.sid, ", but room does not have encryption enabled!")));
     }
     handleLocalTrackSubscribed(e) {
       const t = () => this.localParticipant.getTrackPublications().find((d) => {
@@ -22569,9 +22781,9 @@ a=extmap-allow-mixed`) !== -1) {
       const a = (d) => {
         d.trackSid === e && (o(), this.emitLocalTrackSubscribed(d));
       }, o = () => {
-        clearTimeout(r), this.localParticipant.off(I.LocalTrackPublished, a), this.off(P.Disconnected, o);
+        clearTimeout(r), this.localParticipant.off(I.LocalTrackPublished, a), this.off(_.Disconnected, o);
       };
-      this.localParticipant.on(I.LocalTrackPublished, a), this.once(P.Disconnected, o), r = setTimeout(() => {
+      this.localParticipant.on(I.LocalTrackPublished, a), this.once(_.Disconnected, o), r = setTimeout(() => {
         o();
         const d = t();
         d ? this.emitLocalTrackSubscribed(d) : this.log.warn("could not find local track publication for LocalTrackSubscribed event after timeout", Object.assign(Object.assign({}, this.logContext), {
@@ -22580,7 +22792,7 @@ a=extmap-allow-mixed`) !== -1) {
       }, s);
     }
     emitLocalTrackSubscribed(e) {
-      this.localParticipant.emit(I.LocalTrackSubscribed, e), this.emitWhenConnected(P.LocalTrackSubscribed, e, this.localParticipant);
+      this.localParticipant.emit(I.LocalTrackSubscribed, e), this.emitWhenConnected(_.LocalTrackSubscribed, e, this.localParticipant);
     }
     handleDisconnect() {
       let e = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : true, t = arguments.length > 1 ? arguments[1] : void 0;
@@ -22595,9 +22807,9 @@ a=extmap-allow-mixed`) !== -1) {
           }), this.localParticipant.trackPublications.forEach((r) => {
             var a, o, d;
             r.track && this.localParticipant.unpublishTrack(r.track, e), e ? ((a = r.track) === null || a === void 0 || a.detach(), (o = r.track) === null || o === void 0 || o.stop()) : (d = r.track) === null || d === void 0 || d.stopMonitor();
-          }), this.localParticipant.off(I.ParticipantMetadataChanged, this.onLocalParticipantMetadataChanged).off(I.ParticipantNameChanged, this.onLocalParticipantNameChanged).off(I.AttributesChanged, this.onLocalAttributesChanged).off(I.TrackMuted, this.onLocalTrackMuted).off(I.TrackUnmuted, this.onLocalTrackUnmuted).off(I.LocalTrackPublished, this.onLocalTrackPublished).off(I.LocalTrackUnpublished, this.onLocalTrackUnpublished).off(I.ConnectionQualityChanged, this.onLocalConnectionQualityChanged).off(I.MediaDevicesError, this.onMediaDevicesError).off(I.AudioStreamAcquired, this.startAudio).off(I.ChatMessage, this.onLocalChatMessageSent).off(I.ParticipantPermissionsChanged, this.onLocalParticipantPermissionsChanged), this.localParticipant.trackPublications.clear(), this.localParticipant.videoTrackPublications.clear(), this.localParticipant.audioTrackPublications.clear(), this.remoteParticipants.clear(), this.sidToIdentity.clear(), this.activeSpeakers = [], this.audioContext && typeof this.options.webAudioMix == "boolean" && (this.audioContext.close(), this.audioContext = void 0), Te() && (window.removeEventListener("beforeunload", this.onPageLeave), window.removeEventListener("pagehide", this.onPageLeave), window.removeEventListener("freeze", this.onPageLeave), (s = (n = navigator.mediaDevices) === null || n === void 0 ? void 0 : n.removeEventListener) === null || s === void 0 || s.call(n, "devicechange", this.handleDeviceChange));
+          }), this.localParticipant.off(I.ParticipantMetadataChanged, this.onLocalParticipantMetadataChanged).off(I.ParticipantNameChanged, this.onLocalParticipantNameChanged).off(I.AttributesChanged, this.onLocalAttributesChanged).off(I.TrackMuted, this.onLocalTrackMuted).off(I.TrackUnmuted, this.onLocalTrackUnmuted).off(I.LocalTrackPublished, this.onLocalTrackPublished).off(I.LocalTrackUnpublished, this.onLocalTrackUnpublished).off(I.ConnectionQualityChanged, this.onLocalConnectionQualityChanged).off(I.MediaDevicesError, this.onMediaDevicesError).off(I.AudioStreamAcquired, this.startAudio).off(I.ChatMessage, this.onLocalChatMessageSent).off(I.ParticipantPermissionsChanged, this.onLocalParticipantPermissionsChanged), this.localParticipant.trackPublications.clear(), this.localParticipant.videoTrackPublications.clear(), this.localParticipant.audioTrackPublications.clear(), this.remoteParticipants.clear(), this.sidToIdentity.clear(), this.activeSpeakers = [], this.audioContext && typeof this.options.webAudioMix == "boolean" && (this.audioContext.close(), this.audioContext = void 0), Se() && (window.removeEventListener("beforeunload", this.onPageLeave), window.removeEventListener("pagehide", this.onPageLeave), window.removeEventListener("freeze", this.onPageLeave), (s = (n = navigator.mediaDevices) === null || n === void 0 ? void 0 : n.removeEventListener) === null || s === void 0 || s.call(n, "devicechange", this.handleDeviceChange));
         } finally {
-          this.setAndEmitConnectionState(W.Disconnected), this.emit(P.Disconnected, t);
+          this.setAndEmitConnectionState(W.Disconnected), this.emit(_.Disconnected, t);
         }
       }
     }
@@ -22605,17 +22817,17 @@ a=extmap-allow-mixed`) !== -1) {
       var n;
       this.remoteParticipants.delete(e), t && (this.incomingDataStreamManager.validateParticipantHasNoActiveDataStreams(e), this.incomingDataTrackManager.handleRemoteParticipantDisconnected(e), t.trackPublications.forEach((s) => {
         t.unpublishTrack(s.trackSid, true);
-      }), this.emit(P.ParticipantDisconnected, t), t.setDisconnected(), (n = this.localParticipant) === null || n === void 0 || n.handleParticipantDisconnected(t.identity));
+      }), this.emit(_.ParticipantDisconnected, t), t.setDisconnected(), (n = this.localParticipant) === null || n === void 0 || n.handleParticipantDisconnected(t.identity));
     }
     handleIncomingRpcRequest(e, t, n, s, r, a) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         if (yield this.engine.publishRpcAck(e, t), a !== 1) {
-          yield this.engine.publishRpcResponse(e, t, null, Z.builtIn("UNSUPPORTED_VERSION"));
+          yield this.engine.publishRpcResponse(e, t, null, ee.builtIn("UNSUPPORTED_VERSION"));
           return;
         }
         const o = this.rpcHandlers.get(n);
         if (!o) {
-          yield this.engine.publishRpcResponse(e, t, null, Z.builtIn("UNSUPPORTED_METHOD"));
+          yield this.engine.publishRpcResponse(e, t, null, ee.builtIn("UNSUPPORTED_METHOD"));
           return;
         }
         let d = null, c = null;
@@ -22626,9 +22838,9 @@ a=extmap-allow-mixed`) !== -1) {
             payload: s,
             responseTimeout: r
           });
-          sr(l) > Cc ? (d = Z.builtIn("RESPONSE_PAYLOAD_TOO_LARGE"), this.log.warn("RPC Response payload too large for ".concat(n))) : c = l;
+          rr(l) > Ec ? (d = ee.builtIn("RESPONSE_PAYLOAD_TOO_LARGE"), this.log.warn("RPC Response payload too large for ".concat(n))) : c = l;
         } catch (l) {
-          l instanceof Z ? d = l : (this.log.warn("Uncaught error returned by RPC handler for ".concat(n, ". Returning APPLICATION_ERROR instead."), l), d = Z.builtIn("APPLICATION_ERROR"));
+          l instanceof ee ? d = l : (this.log.warn("Uncaught error returned by RPC handler for ".concat(n, ". Returning APPLICATION_ERROR instead."), l), d = ee.builtIn("APPLICATION_ERROR"));
         }
         yield this.engine.publishRpcResponse(e, t, c, d);
       });
@@ -22637,33 +22849,33 @@ a=extmap-allow-mixed`) !== -1) {
      * attempt to select the default devices if the previously selected devices are no longer available after a device change event
      */
     selectDefaultDevices() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var e, t, n;
         const s = oe.getInstance().previousDevices, r = yield oe.getInstance().getDevices(void 0, false), a = Ce();
         if ((a == null ? void 0 : a.name) === "Chrome" && a.os !== "iOS")
           for (let d of r) {
             const c = s.find((l) => l.deviceId === d.deviceId);
-            c && c.label !== "" && c.kind === d.kind && c.label !== d.label && this.getActiveDevice(d.kind) === "default" && this.emit(P.ActiveDeviceChanged, d.kind, d.deviceId);
+            c && c.label !== "" && c.kind === d.kind && c.label !== d.label && this.getActiveDevice(d.kind) === "default" && this.emit(_.ActiveDeviceChanged, d.kind, d.deviceId);
           }
         const o = ["audiooutput", "audioinput", "videoinput"];
         for (let d of o) {
-          const c = bu(d), l = this.localParticipant.getTrackPublication(c);
+          const c = yu(d), l = this.localParticipant.getTrackPublication(c);
           if (l && (!((e = l.track) === null || e === void 0) && e.isUserProvided))
             continue;
-          const u = r.filter((f) => f.kind === d), h = this.getActiveDevice(d);
-          if (h === ((t = s.filter((f) => f.kind === d)[0]) === null || t === void 0 ? void 0 : t.deviceId) && u.length > 0 && ((n = u[0]) === null || n === void 0 ? void 0 : n.deviceId) !== h) {
+          const u = r.filter((m) => m.kind === d), h = this.getActiveDevice(d);
+          if (h === ((t = s.filter((m) => m.kind === d)[0]) === null || t === void 0 ? void 0 : t.deviceId) && u.length > 0 && ((n = u[0]) === null || n === void 0 ? void 0 : n.deviceId) !== h) {
             yield this.switchActiveDevice(d, u[0].deviceId);
             continue;
           }
-          d === "audioinput" && !vn() || d === "videoinput" || u.length > 0 && !u.find((f) => f.deviceId === this.getActiveDevice(d)) && // avoid switching audio output on safari without explicit user action as it leads to slowed down audio playback
+          d === "audioinput" && !vn() || d === "videoinput" || u.length > 0 && !u.find((m) => m.deviceId === this.getActiveDevice(d)) && // avoid switching audio output on safari without explicit user action as it leads to slowed down audio playback
           (d !== "audiooutput" || !vn()) && (yield this.switchActiveDevice(d, u[0].deviceId));
         }
       });
     }
     acquireAudioContext() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var e, t;
-        if (typeof this.options.webAudioMix != "boolean" && this.options.webAudioMix.audioContext ? this.audioContext = this.options.webAudioMix.audioContext : (!this.audioContext || this.audioContext.state === "closed") && (this.audioContext = (e = Ys()) !== null && e !== void 0 ? e : void 0), this.options.webAudioMix && this.remoteParticipants.forEach((s) => s.setAudioContext(this.audioContext)), this.localParticipant.setAudioContext(this.audioContext), this.audioContext && this.audioContext.state === "suspended")
+        if (typeof this.options.webAudioMix != "boolean" && this.options.webAudioMix.audioContext ? this.audioContext = this.options.webAudioMix.audioContext : (!this.audioContext || this.audioContext.state === "closed") && (this.audioContext = (e = Qs()) !== null && e !== void 0 ? e : void 0), this.options.webAudioMix && this.remoteParticipants.forEach((s) => s.setAudioContext(this.audioContext)), this.localParticipant.setAudioContext(this.audioContext), this.audioContext && this.audioContext.state === "suspended")
           try {
             yield Promise.race([this.audioContext.resume(), he(200)]);
           } catch (s) {
@@ -22672,16 +22884,16 @@ a=extmap-allow-mixed`) !== -1) {
             }));
           }
         const n = ((t = this.audioContext) === null || t === void 0 ? void 0 : t.state) === "running";
-        n !== this.canPlaybackAudio && (this.audioEnabled = n, this.emit(P.AudioPlaybackStatusChanged, n));
+        n !== this.canPlaybackAudio && (this.audioEnabled = n, this.emit(_.AudioPlaybackStatusChanged, n));
       });
     }
     createParticipant(e, t) {
       var n;
       let s;
-      return t ? s = ni.fromParticipantInfo(this.engine.client, t, {
+      return t ? s = ii.fromParticipantInfo(this.engine.client, t, {
         loggerContextCb: () => this.logContext,
         loggerName: this.options.loggerName
-      }, this.incomingDataTrackManager) : s = new ni(this.engine.client, "", e, void 0, void 0, void 0, {
+      }, this.incomingDataTrackManager) : s = new ii(this.engine.client, "", e, void 0, void 0, void 0, {
         loggerContextCb: () => this.logContext,
         loggerName: this.options.loggerName
       }), this.options.webAudioMix && s.setAudioContext(this.audioContext), !((n = this.options.audioOutput) === null || n === void 0) && n.deviceId && s.setAudioOutput(this.options.audioOutput).catch((r) => this.log.warn("Could not set audio output: ".concat(r.message), this.logContext)), s;
@@ -22692,36 +22904,36 @@ a=extmap-allow-mixed`) !== -1) {
         return t && s.updateInfo(t) && this.sidToIdentity.set(t.sid, t.identity), s;
       }
       const n = this.createParticipant(e, t);
-      return this.remoteParticipants.set(e, n), this.sidToIdentity.set(t.sid, t.identity), this.emitWhenConnected(P.ParticipantConnected, n), n.on(I.TrackPublished, (s) => {
-        this.emitWhenConnected(P.TrackPublished, s, n);
+      return this.remoteParticipants.set(e, n), this.sidToIdentity.set(t.sid, t.identity), this.emitWhenConnected(_.ParticipantConnected, n), n.on(I.TrackPublished, (s) => {
+        this.emitWhenConnected(_.TrackPublished, s, n);
       }).on(I.TrackSubscribed, (s, r) => {
-        s.kind === C.Kind.Audio ? (s.on(R.AudioPlaybackStarted, this.handleAudioPlaybackStarted), s.on(R.AudioPlaybackFailed, this.handleAudioPlaybackFailed)) : s.kind === C.Kind.Video && (s.on(R.VideoPlaybackFailed, this.handleVideoPlaybackFailed), s.on(R.VideoPlaybackStarted, this.handleVideoPlaybackStarted)), this.emitWhenConnected(P.TrackSubscribed, s, r, n);
+        s.kind === E.Kind.Audio ? (s.on(R.AudioPlaybackStarted, this.handleAudioPlaybackStarted), s.on(R.AudioPlaybackFailed, this.handleAudioPlaybackFailed)) : s.kind === E.Kind.Video && (s.on(R.VideoPlaybackFailed, this.handleVideoPlaybackFailed), s.on(R.VideoPlaybackStarted, this.handleVideoPlaybackStarted)), this.emitWhenConnected(_.TrackSubscribed, s, r, n);
       }).on(I.TrackUnpublished, (s) => {
-        this.emit(P.TrackUnpublished, s, n);
+        this.emit(_.TrackUnpublished, s, n);
       }).on(I.TrackUnsubscribed, (s, r) => {
-        this.emit(P.TrackUnsubscribed, s, r, n);
+        this.emit(_.TrackUnsubscribed, s, r, n);
       }).on(I.TrackMuted, (s) => {
-        this.emitWhenConnected(P.TrackMuted, s, n);
+        this.emitWhenConnected(_.TrackMuted, s, n);
       }).on(I.TrackUnmuted, (s) => {
-        this.emitWhenConnected(P.TrackUnmuted, s, n);
+        this.emitWhenConnected(_.TrackUnmuted, s, n);
       }).on(I.ParticipantMetadataChanged, (s) => {
-        this.emitWhenConnected(P.ParticipantMetadataChanged, s, n);
+        this.emitWhenConnected(_.ParticipantMetadataChanged, s, n);
       }).on(I.ParticipantNameChanged, (s) => {
-        this.emitWhenConnected(P.ParticipantNameChanged, s, n);
+        this.emitWhenConnected(_.ParticipantNameChanged, s, n);
       }).on(I.AttributesChanged, (s) => {
-        this.emitWhenConnected(P.ParticipantAttributesChanged, s, n);
+        this.emitWhenConnected(_.ParticipantAttributesChanged, s, n);
       }).on(I.ConnectionQualityChanged, (s) => {
-        this.emitWhenConnected(P.ConnectionQualityChanged, s, n);
+        this.emitWhenConnected(_.ConnectionQualityChanged, s, n);
       }).on(I.ParticipantPermissionsChanged, (s) => {
-        this.emitWhenConnected(P.ParticipantPermissionsChanged, s, n);
+        this.emitWhenConnected(_.ParticipantPermissionsChanged, s, n);
       }).on(I.TrackSubscriptionStatusChanged, (s, r) => {
-        this.emitWhenConnected(P.TrackSubscriptionStatusChanged, s, r, n);
+        this.emitWhenConnected(_.TrackSubscriptionStatusChanged, s, r, n);
       }).on(I.TrackSubscriptionFailed, (s, r) => {
-        this.emit(P.TrackSubscriptionFailed, s, n, r);
+        this.emit(_.TrackSubscriptionFailed, s, n, r);
       }).on(I.TrackSubscriptionPermissionChanged, (s, r) => {
-        this.emitWhenConnected(P.TrackSubscriptionPermissionChanged, s, r, n);
+        this.emitWhenConnected(_.TrackSubscriptionPermissionChanged, s, r, n);
       }).on(I.Active, () => {
-        this.emitWhenConnected(P.ParticipantActive, n), n.kind === fn.AGENT && this.localParticipant.setActiveAgent(n);
+        this.emitWhenConnected(_.ParticipantActive, n), n.kind === fn.AGENT && this.localParticipant.setActiveAgent(n);
       }), t && n.updateInfo(t), n;
     }
     sendSyncState() {
@@ -22735,7 +22947,7 @@ a=extmap-allow-mixed`) !== -1) {
     updateSubscriptions() {
       for (const e of this.remoteParticipants.values())
         for (const t of e.videoTrackPublications.values())
-          t.isSubscribed && Bu(t) && t.emitTrackUpdate();
+          t.isSubscribed && ju(t) && t.emitTrackUpdate();
     }
     getRemoteParticipantBySid(e) {
       const t = this.sidToIdentity.get(e);
@@ -22762,7 +22974,7 @@ a=extmap-allow-mixed`) !== -1) {
       this.connectionReconcileInterval && se.clearInterval(this.connectionReconcileInterval);
     }
     setAndEmitConnectionState(e) {
-      return e === this.state ? false : (this.state = e, this.incomingDataStreamManager.setConnected(e === W.Connected), this.emit(P.ConnectionStateChanged, this.state), true);
+      return e === this.state ? false : (this.state = e, this.incomingDataStreamManager.setConnected(e === W.Connected), this.emit(_.ConnectionStateChanged, this.state), true);
     }
     emitBufferedEvents() {
       this.bufferedEvents.forEach((e) => {
@@ -22785,7 +22997,7 @@ a=extmap-allow-mixed`) !== -1) {
      * @experimental
      */
     simulateParticipants(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var t, n, s, r;
         const a = Object.assign({
           audio: true,
@@ -22797,7 +23009,7 @@ a=extmap-allow-mixed`) !== -1) {
           video: true,
           aspectRatios: [1.66, 1.7, 1.3]
         }, e.participants);
-        if (this.handleDisconnect(), this.roomInfo = new si({
+        if (this.handleDisconnect(), this.roomInfo = new ri({
           sid: "RM_SIMULATED",
           name: "simulated-room",
           emptyTimeout: 0,
@@ -22812,15 +23024,15 @@ a=extmap-allow-mixed`) !== -1) {
         }), this.localParticipant.updateInfo(new Ot({
           identity: "simulated-local",
           name: "local-name"
-        })), this.setupLocalParticipantEvents(), this.emit(P.SignalConnected), this.emit(P.Connected), this.setAndEmitConnectionState(W.Connected), a.video) {
-          const d = new _s(C.Kind.Video, new Lt({
+        })), this.setupLocalParticipantEvents(), this.emit(_.SignalConnected), this.emit(_.Connected), this.setAndEmitConnectionState(W.Connected), a.video) {
+          const d = new Rs(E.Kind.Video, new Lt({
             source: ie.CAMERA,
             sid: Math.floor(Math.random() * 1e4).toString(),
             type: Ne.AUDIO,
             name: "video-dummy"
           }), new kn(a.useRealTracks && (!((t = window.navigator.mediaDevices) === null || t === void 0) && t.getUserMedia) ? (yield window.navigator.mediaDevices.getUserMedia({
             video: true
-          })).getVideoTracks()[0] : bs(160 * ((n = o.aspectRatios[0]) !== null && n !== void 0 ? n : 1), 160, true, true), void 0, false, {
+          })).getVideoTracks()[0] : ys(160 * ((n = o.aspectRatios[0]) !== null && n !== void 0 ? n : 1), 160, true, true), void 0, false, {
             loggerName: this.options.loggerName,
             loggerContextCb: () => this.logContext
           }), {
@@ -22830,13 +23042,13 @@ a=extmap-allow-mixed`) !== -1) {
           this.localParticipant.addTrackPublication(d), this.localParticipant.emit(I.LocalTrackPublished, d);
         }
         if (a.audio) {
-          const d = new _s(C.Kind.Audio, new Lt({
+          const d = new Rs(E.Kind.Audio, new Lt({
             source: ie.MICROPHONE,
             sid: Math.floor(Math.random() * 1e4).toString(),
             type: Ne.AUDIO
           }), new yn(a.useRealTracks && (!((s = navigator.mediaDevices) === null || s === void 0) && s.getUserMedia) ? (yield navigator.mediaDevices.getUserMedia({
             audio: true
-          })).getAudioTracks()[0] : ji(), void 0, false, this.audioContext, {
+          })).getAudioTracks()[0] : qi(), void 0, false, this.audioContext, {
             loggerName: this.options.loggerName,
             loggerContextCb: () => this.logContext
           }), {
@@ -22855,7 +23067,7 @@ a=extmap-allow-mixed`) !== -1) {
           });
           const l = this.getOrCreateParticipant(c.identity, c);
           if (o.video) {
-            const u = bs(160 * ((r = o.aspectRatios[d % o.aspectRatios.length]) !== null && r !== void 0 ? r : 1), 160, false, true), h = new Lt({
+            const u = ys(160 * ((r = o.aspectRatios[d % o.aspectRatios.length]) !== null && r !== void 0 ? r : 1), 160, false, true), h = new Lt({
               source: ie.CAMERA,
               sid: Math.floor(Math.random() * 1e4).toString(),
               type: Ne.AUDIO
@@ -22863,7 +23075,7 @@ a=extmap-allow-mixed`) !== -1) {
             l.addSubscribedMediaTrack(u, h.sid, new MediaStream([u]), new RTCRtpReceiver()), c.tracks = [...c.tracks, h];
           }
           if (o.audio) {
-            const u = ji(), h = new Lt({
+            const u = qi(), h = new Lt({
               source: ie.MICROPHONE,
               sid: Math.floor(Math.random() * 1e4).toString(),
               type: Ne.AUDIO
@@ -22878,9 +23090,9 @@ a=extmap-allow-mixed`) !== -1) {
     emit(e) {
       for (var t = arguments.length, n = new Array(t > 1 ? t - 1 : 0), s = 1; s < t; s++)
         n[s - 1] = arguments[s];
-      if (e !== P.ActiveSpeakersChanged && e !== P.TranscriptionReceived) {
-        const r = Fc(n).filter((a) => a !== void 0);
-        (e === P.TrackSubscribed || e === P.TrackUnsubscribed) && this.log.trace("subscribe trace: ".concat(e), Object.assign(Object.assign({}, this.logContext), {
+      if (e !== _.ActiveSpeakersChanged && e !== _.TranscriptionReceived) {
+        const r = jc(n).filter((a) => a !== void 0);
+        (e === _.TrackSubscribed || e === _.TrackUnsubscribed) && this.log.trace("subscribe trace: ".concat(e), Object.assign(Object.assign({}, this.logContext), {
           event: e,
           args: r
         })), this.log.debug("room event ".concat(e), Object.assign(Object.assign({}, this.logContext), {
@@ -22894,10 +23106,10 @@ a=extmap-allow-mixed`) !== -1) {
   En.cleanupRegistry = typeof FinalizationRegistry < "u" && new FinalizationRegistry((i) => {
     i();
   });
-  function Fc(i) {
+  function jc(i) {
     return i.map((e) => {
       if (e)
-        return Array.isArray(e) ? Fc(e) : typeof e == "object" ? "logContext" in e ? e.logContext : void 0 : e;
+        return Array.isArray(e) ? jc(e) : typeof e == "object" ? "logContext" in e ? e.logContext : void 0 : e;
     });
   }
   class Pf {
@@ -22918,13 +23130,13 @@ a=extmap-allow-mixed`) !== -1) {
   (function(i) {
     i[i.IDLE = 0] = "IDLE", i[i.RUNNING = 1] = "RUNNING", i[i.SKIPPED = 2] = "SKIPPED", i[i.SUCCESS = 3] = "SUCCESS", i[i.FAILED = 4] = "FAILED";
   })(Ae || (Ae = {}));
-  class gt extends Ie.EventEmitter {
+  class vt extends Ie.EventEmitter {
     constructor(e, t) {
       let n = arguments.length > 2 && arguments[2] !== void 0 ? arguments[2] : {};
       super(), this.status = Ae.IDLE, this.logs = [], this.options = {}, this.url = e, this.token = t, this.name = this.constructor.name, this.room = new En(n.roomOptions), this.connectOptions = n.connectOptions, this.options = n;
     }
     run(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         if (this.status !== Ae.IDLE)
           throw Error("check is running already");
         this.setStatus(Ae.RUNNING);
@@ -22940,12 +23152,12 @@ a=extmap-allow-mixed`) !== -1) {
       return !this.logs.some((e) => e.level === "error");
     }
     connect(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         return this.room.state === W.Connected ? this.room : (e || (e = this.url), yield this.room.connect(e, this.token, this.connectOptions), this.room);
       });
     }
     disconnect() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         this.room && this.room.state !== W.Disconnected && (yield this.room.disconnect(), yield new Promise((e) => setTimeout(e, 500)));
       });
     }
@@ -22953,11 +23165,11 @@ a=extmap-allow-mixed`) !== -1) {
       this.setStatus(Ae.SKIPPED);
     }
     switchProtocol(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         let t = false, n = false;
-        if (this.room.on(P.Reconnecting, () => {
+        if (this.room.on(_.Reconnecting, () => {
           t = true;
-        }), this.room.once(P.Reconnected, () => {
+        }), this.room.once(_.Reconnected, () => {
           n = true;
         }), this.room.simulateScenario("force-".concat(e)), yield new Promise((r) => setTimeout(r, 1e3)), !t)
           return;
@@ -23004,12 +23216,12 @@ a=extmap-allow-mixed`) !== -1) {
       };
     }
   }
-  class _f extends gt {
+  class _f extends vt {
     get description() {
       return "Cloud regions";
     }
     perform() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         const e = new V(this.url, this.token);
         if (!e.isCloud()) {
           this.skip();
@@ -23036,7 +23248,7 @@ a=extmap-allow-mixed`) !== -1) {
       return e.data = this.bestStats, e;
     }
     checkCloudRegion(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var t, n;
         yield this.connect(e), this.options.protocol === "tcp" && (yield this.switchProtocol("tcp"));
         const s = (t = this.room.serverInfo) === null || t === void 0 ? void 0 : t.region;
@@ -23048,28 +23260,28 @@ a=extmap-allow-mixed`) !== -1) {
         for (let v = 0; v < d; v++)
           yield r.write(c);
         yield r.close();
-        const u = Date.now(), h = yield (n = this.room.engine.pcManager) === null || n === void 0 ? void 0 : n.publisher.getStats(), f = {
+        const u = Date.now(), h = yield (n = this.room.engine.pcManager) === null || n === void 0 ? void 0 : n.publisher.getStats(), m = {
           region: s,
           rtt: 1e4,
           duration: u - l
         };
         return h == null || h.forEach((v) => {
-          v.type === "candidate-pair" && v.nominated && (f.rtt = v.currentRoundTripTime * 1e3);
-        }), yield this.disconnect(), f;
+          v.type === "candidate-pair" && v.nominated && (m.rtt = v.currentRoundTripTime * 1e3);
+        }), yield this.disconnect(), m;
       });
     }
   }
-  const Xi = 1e4;
-  class Rf extends gt {
+  const $i = 1e4;
+  class Rf extends vt {
     get description() {
       return "Connection via UDP vs TCP";
     }
     perform() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         const e = yield this.checkConnectionProtocol("udp"), t = yield this.checkConnectionProtocol("tcp");
         this.bestStats = e, e.qualityLimitationDurations.bandwidth - t.qualityLimitationDurations.bandwidth > 0.5 || (e.packetsLost - t.packetsLost) / e.packetsSent > 0.01 ? (this.appendMessage("best connection quality via tcp"), this.bestStats = t) : this.appendMessage("best connection quality via udp");
         const n = this.bestStats;
-        this.appendMessage("upstream bitrate: ".concat((n.bitrateTotal / n.count / 1e3 / 1e3).toFixed(2), " mbps")), this.appendMessage("RTT: ".concat((n.rttTotal / n.count * 1e3).toFixed(2), " ms")), this.appendMessage("jitter: ".concat((n.jitterTotal / n.count * 1e3).toFixed(2), " ms")), n.packetsLost > 0 && this.appendWarning("packets lost: ".concat((n.packetsLost / n.packetsSent * 100).toFixed(2), "%")), n.qualityLimitationDurations.bandwidth > 1 && this.appendWarning("bandwidth limited ".concat((n.qualityLimitationDurations.bandwidth / (Xi / 1e3) * 100).toFixed(2), "%")), n.qualityLimitationDurations.cpu > 0 && this.appendWarning("cpu limited ".concat((n.qualityLimitationDurations.cpu / (Xi / 1e3) * 100).toFixed(2), "%"));
+        this.appendMessage("upstream bitrate: ".concat((n.bitrateTotal / n.count / 1e3 / 1e3).toFixed(2), " mbps")), this.appendMessage("RTT: ".concat((n.rttTotal / n.count * 1e3).toFixed(2), " ms")), this.appendMessage("jitter: ".concat((n.jitterTotal / n.count * 1e3).toFixed(2), " ms")), n.packetsLost > 0 && this.appendWarning("packets lost: ".concat((n.packetsLost / n.packetsSent * 100).toFixed(2), "%")), n.qualityLimitationDurations.bandwidth > 1 && this.appendWarning("bandwidth limited ".concat((n.qualityLimitationDurations.bandwidth / ($i / 1e3) * 100).toFixed(2), "%")), n.qualityLimitationDurations.cpu > 0 && this.appendWarning("cpu limited ".concat((n.qualityLimitationDurations.cpu / ($i / 1e3) * 100).toFixed(2), "%"));
       });
     }
     getInfo() {
@@ -23077,7 +23289,7 @@ a=extmap-allow-mixed`) !== -1) {
       return e.data = this.bestStats, e;
     }
     checkConnectionProtocol(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         yield this.connect(), e === "tcp" ? yield this.switchProtocol("tcp") : yield this.switchProtocol("udp");
         const t = document.createElement("canvas");
         t.width = 1280, t.height = 720;
@@ -23104,25 +23316,25 @@ a=extmap-allow-mixed`) !== -1) {
           jitterTotal: 0,
           bitrateTotal: 0,
           count: 0
-        }, u = setInterval(() => m(this, void 0, void 0, function* () {
+        }, u = setInterval(() => f(this, void 0, void 0, function* () {
           const h = yield c.getRTCStatsReport();
-          h == null || h.forEach((f) => {
-            f.type === "outbound-rtp" ? (l.packetsSent = f.packetsSent, l.qualityLimitationDurations = f.qualityLimitationDurations, l.bitrateTotal += f.targetBitrate, l.count++) : f.type === "remote-inbound-rtp" && (l.packetsLost = f.packetsLost, l.rttTotal += f.roundTripTime, l.jitterTotal += f.jitter);
+          h == null || h.forEach((m) => {
+            m.type === "outbound-rtp" ? (l.packetsSent = m.packetsSent, l.qualityLimitationDurations = m.qualityLimitationDurations, l.bitrateTotal += m.targetBitrate, l.count++) : m.type === "remote-inbound-rtp" && (l.packetsLost = m.packetsLost, l.rttTotal += m.roundTripTime, l.jitterTotal += m.jitter);
           });
         }), 1e3);
-        return yield new Promise((h) => setTimeout(h, Xi)), clearInterval(u), o.stop(), t.remove(), yield this.disconnect(), l;
+        return yield new Promise((h) => setTimeout(h, $i)), clearInterval(u), o.stop(), t.remove(), yield this.disconnect(), l;
       });
     }
   }
-  class If extends gt {
+  class If extends vt {
     get description() {
       return "Can publish audio";
     }
     perform() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var e;
         const t = yield this.connect(), n = yield yf();
-        if (yield dc(n, 1e3))
+        if (yield uc(n, 1e3))
           throw new Error("unable to detect audio from microphone");
         this.appendMessage("detected audio from microphone"), t.localParticipant.publishTrack(n), yield new Promise((o) => setTimeout(o, 3e3));
         const r = yield (e = n.sender) === null || e === void 0 ? void 0 : e.getStats();
@@ -23137,12 +23349,12 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
   }
-  class Of extends gt {
+  class Of extends vt {
     get description() {
       return "Can publish video";
     }
     perform() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var e;
         const t = yield this.connect(), n = yield bf();
         yield this.checkForVideo(n.mediaStreamTrack), t.localParticipant.publishTrack(n), yield new Promise((a) => setTimeout(a, 5e3));
@@ -23158,7 +23370,7 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     checkForVideo(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         const t = new MediaStream();
         t.addTrack(e.clone());
         const n = document.createElement("video");
@@ -23168,9 +23380,9 @@ a=extmap-allow-mixed`) !== -1) {
               var r, a, o, d;
               const c = document.createElement("canvas"), l = e.getSettings(), u = (a = (r = l.width) !== null && r !== void 0 ? r : n.videoWidth) !== null && a !== void 0 ? a : 1280, h = (d = (o = l.height) !== null && o !== void 0 ? o : n.videoHeight) !== null && d !== void 0 ? d : 720;
               c.width = u, c.height = h;
-              const f = c.getContext("2d");
-              f.drawImage(n, 0, 0);
-              const g = f.getImageData(0, 0, c.width, c.height).data;
+              const m = c.getContext("2d");
+              m.drawImage(n, 0, 0);
+              const g = m.getImageData(0, 0, c.width, c.height).data;
               let T = true;
               for (let k = 0; k < g.length; k += 4)
                 if (g[k] !== 0 || g[k + 1] !== 0 || g[k + 2] !== 0) {
@@ -23184,12 +23396,12 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
   }
-  class Mf extends gt {
+  class Mf extends vt {
     get description() {
       return "Resuming connection after interruption";
     }
     perform() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var e;
         const t = yield this.connect();
         let n = false, s = false, r;
@@ -23198,7 +23410,7 @@ a=extmap-allow-mixed`) !== -1) {
         }), o = () => {
           n = true;
         };
-        t.on(P.SignalReconnecting, o).on(P.Reconnecting, o).on(P.Reconnected, () => {
+        t.on(_.SignalReconnecting, o).on(_.Reconnecting, o).on(_.Reconnected, () => {
           s = true, r(true);
         }), (e = t.engine.client.ws) === null || e === void 0 || e.close();
         const d = t.engine.client.onClose;
@@ -23209,15 +23421,15 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
   }
-  class Df extends gt {
+  class Df extends vt {
     get description() {
       return "Can connect via TURN";
     }
     perform() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var e, t, n;
         Jt(new URL(this.url)) && (this.appendMessage("Using region specific url"), this.url = (e = yield new V(this.url, this.token).getNextBestRegionUrl()) !== null && e !== void 0 ? e : this.url);
-        const s = new Zs(), r = yield s.join(this.url, this.token, {
+        const s = new er(), r = yield s.join(this.url, this.token, {
           autoSubscribe: true,
           maxRetries: 0,
           e2eeEnabled: false,
@@ -23235,14 +23447,14 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
   }
-  class Af extends gt {
+  class Af extends vt {
     get description() {
       return "Establishing WebRTC connection";
     }
     perform() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         let e = false, t = false;
-        this.room.on(P.SignalConnected, () => {
+        this.room.on(_.SignalConnected, () => {
           var n;
           const s = this.room.engine.client.onTrickle;
           this.room.engine.client.onTrickle = (r, a) => {
@@ -23280,15 +23492,15 @@ a=extmap-allow-mixed`) !== -1) {
     }
     return false;
   }
-  class Nf extends gt {
+  class Nf extends vt {
     get description() {
       return "Connecting to signal connection via WebSocket";
     }
     perform() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var e, t, n;
         (this.url.startsWith("ws:") || this.url.startsWith("http:")) && this.appendWarning("Server is insecure, clients may block connections to it");
-        let s = new Zs(), r;
+        let s = new er(), r;
         try {
           r = yield s.join(this.url, this.token, {
             autoSubscribe: !0,
@@ -23308,7 +23520,7 @@ a=extmap-allow-mixed`) !== -1) {
             }, void 0, true), this.appendMessage("Fallback to region worked. To avoid initial connections failing, ensure you're calling room.prepareConnection() ahead of time"));
           }
         }
-        r ? (this.appendMessage("Connected to server, version ".concat(r.serverVersion, ".")), ((e = r.serverInfo) === null || e === void 0 ? void 0 : e.edition) === so.Cloud && (!((t = r.serverInfo) === null || t === void 0) && t.region) && this.appendMessage("LiveKit Cloud: ".concat((n = r.serverInfo) === null || n === void 0 ? void 0 : n.region))) : this.appendError("Websocket connection could not be established"), yield s.close();
+        r ? (this.appendMessage("Connected to server, version ".concat(r.serverVersion, ".")), ((e = r.serverInfo) === null || e === void 0 ? void 0 : e.edition) === ro.Cloud && (!((t = r.serverInfo) === null || t === void 0) && t.region) && this.appendMessage("LiveKit Cloud: ".concat((n = r.serverInfo) === null || n === void 0 ? void 0 : n.region))) : this.appendError("Websocket connection could not be established"), yield s.close();
       });
     }
   }
@@ -23336,7 +23548,7 @@ a=extmap-allow-mixed`) !== -1) {
       return Array.from(this.checkResults.values());
     }
     createAndRunCheck(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         const t = this.getNextCheckId(), n = new e(this.url, this.token, this.options), s = (a) => {
           this.updateCheck(t, a);
         };
@@ -23346,37 +23558,37 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     checkWebsocket() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         return this.createAndRunCheck(Nf);
       });
     }
     checkWebRTC() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         return this.createAndRunCheck(Af);
       });
     }
     checkTURN() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         return this.createAndRunCheck(Df);
       });
     }
     checkReconnect() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         return this.createAndRunCheck(Mf);
       });
     }
     checkPublishAudio() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         return this.createAndRunCheck(If);
       });
     }
     checkPublishVideo() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         return this.createAndRunCheck(Of);
       });
     }
     checkConnectionProtocol() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         const e = yield this.createAndRunCheck(Rf);
         if (e.data && "protocol" in e.data) {
           const t = e.data;
@@ -23386,7 +23598,7 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
     checkCloudRegion() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         return this.createAndRunCheck(_f);
       });
     }
@@ -23418,7 +23630,7 @@ a=extmap-allow-mixed`) !== -1) {
     return typeof e == "symbol" ? e : e + "";
   }
   new TextEncoder();
-  const Rs = new TextDecoder();
+  const Is = new TextDecoder();
   function jf(i) {
     if (Uint8Array.fromBase64)
       return Uint8Array.fromBase64(i);
@@ -23429,25 +23641,25 @@ a=extmap-allow-mixed`) !== -1) {
   }
   function qf(i) {
     if (Uint8Array.fromBase64)
-      return Uint8Array.fromBase64(typeof i == "string" ? i : Rs.decode(i), {
+      return Uint8Array.fromBase64(typeof i == "string" ? i : Is.decode(i), {
         alphabet: "base64url"
       });
     let e = i;
-    e instanceof Uint8Array && (e = Rs.decode(e)), e = e.replace(/-/g, "+").replace(/_/g, "/");
+    e instanceof Uint8Array && (e = Is.decode(e)), e = e.replace(/-/g, "+").replace(/_/g, "/");
     try {
       return jf(e);
     } catch {
       throw new TypeError("The input to be decoded is not correctly encoded.");
     }
   }
-  class be extends Error {
+  class ye extends Error {
     constructor(e, t) {
       var n;
       super(e, t), q(this, "code", "ERR_JOSE_GENERIC"), this.name = this.constructor.name, (n = Error.captureStackTrace) === null || n === void 0 || n.call(Error, this, this.constructor);
     }
   }
-  q(be, "code", "ERR_JOSE_GENERIC");
-  class Vf extends be {
+  q(ye, "code", "ERR_JOSE_GENERIC");
+  class Vf extends ye {
     constructor(e, t) {
       let n = arguments.length > 2 && arguments[2] !== void 0 ? arguments[2] : "unspecified", s = arguments.length > 3 && arguments[3] !== void 0 ? arguments[3] : "unspecified";
       super(e, {
@@ -23460,7 +23672,7 @@ a=extmap-allow-mixed`) !== -1) {
     }
   }
   q(Vf, "code", "ERR_JWT_CLAIM_VALIDATION_FAILED");
-  class Wf extends be {
+  class Wf extends ye {
     constructor(e, t) {
       let n = arguments.length > 2 && arguments[2] !== void 0 ? arguments[2] : "unspecified", s = arguments.length > 3 && arguments[3] !== void 0 ? arguments[3] : "unspecified";
       super(e, {
@@ -23473,77 +23685,77 @@ a=extmap-allow-mixed`) !== -1) {
     }
   }
   q(Wf, "code", "ERR_JWT_EXPIRED");
-  class Hf extends be {
+  class Hf extends ye {
     constructor() {
       super(...arguments), q(this, "code", "ERR_JOSE_ALG_NOT_ALLOWED");
     }
   }
   q(Hf, "code", "ERR_JOSE_ALG_NOT_ALLOWED");
-  class Kf extends be {
+  class Kf extends ye {
     constructor() {
       super(...arguments), q(this, "code", "ERR_JOSE_NOT_SUPPORTED");
     }
   }
   q(Kf, "code", "ERR_JOSE_NOT_SUPPORTED");
-  class Gf extends be {
+  class Gf extends ye {
     constructor() {
       let e = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : "decryption operation failed", t = arguments.length > 1 ? arguments[1] : void 0;
       super(e, t), q(this, "code", "ERR_JWE_DECRYPTION_FAILED");
     }
   }
   q(Gf, "code", "ERR_JWE_DECRYPTION_FAILED");
-  class Jf extends be {
+  class Jf extends ye {
     constructor() {
       super(...arguments), q(this, "code", "ERR_JWE_INVALID");
     }
   }
   q(Jf, "code", "ERR_JWE_INVALID");
-  class zf extends be {
+  class zf extends ye {
     constructor() {
       super(...arguments), q(this, "code", "ERR_JWS_INVALID");
     }
   }
   q(zf, "code", "ERR_JWS_INVALID");
-  class ot extends be {
+  class ot extends ye {
     constructor() {
       super(...arguments), q(this, "code", "ERR_JWT_INVALID");
     }
   }
   q(ot, "code", "ERR_JWT_INVALID");
-  class Yf extends be {
+  class Yf extends ye {
     constructor() {
       super(...arguments), q(this, "code", "ERR_JWK_INVALID");
     }
   }
   q(Yf, "code", "ERR_JWK_INVALID");
-  class Qf extends be {
+  class Qf extends ye {
     constructor() {
       super(...arguments), q(this, "code", "ERR_JWKS_INVALID");
     }
   }
   q(Qf, "code", "ERR_JWKS_INVALID");
-  class Xf extends be {
+  class Xf extends ye {
     constructor() {
       let e = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : "no applicable key found in the JSON Web Key Set", t = arguments.length > 1 ? arguments[1] : void 0;
       super(e, t), q(this, "code", "ERR_JWKS_NO_MATCHING_KEY");
     }
   }
   q(Xf, "code", "ERR_JWKS_NO_MATCHING_KEY");
-  class $f extends be {
+  class $f extends ye {
     constructor() {
       let e = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : "multiple matching keys found in the JSON Web Key Set", t = arguments.length > 1 ? arguments[1] : void 0;
       super(e, t), q(this, Symbol.asyncIterator, void 0), q(this, "code", "ERR_JWKS_MULTIPLE_MATCHING_KEYS");
     }
   }
   q($f, "code", "ERR_JWKS_MULTIPLE_MATCHING_KEYS");
-  class Zf extends be {
+  class Zf extends ye {
     constructor() {
       let e = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : "request timed out", t = arguments.length > 1 ? arguments[1] : void 0;
       super(e, t), q(this, "code", "ERR_JWKS_TIMEOUT");
     }
   }
   q(Zf, "code", "ERR_JWKS_TIMEOUT");
-  class em extends be {
+  class em extends ye {
     constructor() {
       let e = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : "signature verification failed", t = arguments.length > 1 ? arguments[1] : void 0;
       super(e, t), q(this, "code", "ERR_JWS_SIGNATURE_VERIFICATION_FAILED");
@@ -23578,25 +23790,25 @@ a=extmap-allow-mixed`) !== -1) {
     }
     let s;
     try {
-      s = JSON.parse(Rs.decode(n));
+      s = JSON.parse(Is.decode(n));
     } catch {
       throw new ot("Failed to parse the decoded payload as JSON");
     }
     if (!nm(s)) throw new ot("Invalid JWT Claims Set");
     return s;
   }
-  const Is = 1e3, sm = 60 * Is;
+  const Os = 1e3, sm = 60 * Os;
   function rm(i) {
-    const e = Bc(i.participantToken);
+    const e = qc(i.participantToken);
     if (!(e != null && e.nbf) || !(e != null && e.exp))
       return true;
-    const t = /* @__PURE__ */ new Date(), n = e.nbf * Is, s = new Date(n), r = e.exp * Is, a = new Date(r - sm);
+    const t = /* @__PURE__ */ new Date(), n = e.nbf * Os, s = new Date(n), r = e.exp * Os, a = new Date(r - sm);
     return s <= t && a > t;
   }
-  function Bc(i) {
+  function qc(i) {
     const e = im(i), {
       roomConfig: t
-    } = e, n = Ks(e, ["roomConfig"]);
+    } = e, n = Gs(e, ["roomConfig"]);
     return Object.assign(Object.assign({}, n), {
       roomConfig: e.roomConfig ? Qn.fromJson(e.roomConfig, {
         ignoreUnknownFields: true
@@ -23623,7 +23835,7 @@ a=extmap-allow-mixed`) !== -1) {
       }
     return true;
   }
-  class jc extends Uf {
+  class Vc extends Uf {
     constructor() {
       super(...arguments), this.cachedFetchOptions = null, this.cachedResponse = null, this.fetchMutex = new ce();
     }
@@ -23652,10 +23864,10 @@ a=extmap-allow-mixed`) !== -1) {
       return !(!this.cachedResponse || !rm(this.cachedResponse) || !this.isSameAsCachedFetchOptions(e));
     }
     getCachedResponseJwtPayload() {
-      return this.cachedResponse ? Bc(this.cachedResponse.participantToken) : null;
+      return this.cachedResponse ? qc(this.cachedResponse.participantToken) : null;
     }
     fetch(e, t) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         const n = yield this.fetchMutex.lock();
         try {
           if (t && (this.cachedResponse = null), this.shouldReturnCachedValueFromFetch(e))
@@ -23674,20 +23886,20 @@ a=extmap-allow-mixed`) !== -1) {
       super(), this.literalOrFn = e;
     }
     fetch() {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         return typeof this.literalOrFn == "function" ? this.literalOrFn() : this.literalOrFn;
       });
     }
   }
-  class om extends jc {
+  class om extends Vc {
     constructor(e) {
       super(), this.customFn = e;
     }
     update(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         const t = this.customFn(e);
         let n;
-        return t instanceof Promise ? n = yield t : n = t, _o.fromJson(n, {
+        return t instanceof Promise ? n = yield t : n = t, Ro.fromJson(n, {
           // NOTE: it could be possible that the response body could contain more fields than just
           // what's in TokenSourceResponse depending on the implementation
           ignoreUnknownFields: true
@@ -23695,14 +23907,14 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
   }
-  class qc extends jc {
+  class Wc extends Vc {
     constructor(e) {
       let t = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : {};
       super(), this.url = e, this.endpointOptions = t;
     }
     createRequestFromOptions(e) {
       var t, n, s;
-      const r = new Vl();
+      const r = new Hl();
       for (const a of Object.keys(e))
         switch (a) {
           case "roomName":
@@ -23715,10 +23927,10 @@ a=extmap-allow-mixed`) !== -1) {
             r.participantAttributes = (t = e.participantAttributes) !== null && t !== void 0 ? t : {};
             break;
           case "agentName":
-            r.roomConfig = (n = r.roomConfig) !== null && n !== void 0 ? n : new Qn(), r.roomConfig.agents.length === 0 && r.roomConfig.agents.push(new es()), r.roomConfig.agents[0].agentName = e.agentName;
+            r.roomConfig = (n = r.roomConfig) !== null && n !== void 0 ? n : new Qn(), r.roomConfig.agents.length === 0 && r.roomConfig.agents.push(new ts()), r.roomConfig.agents[0].agentName = e.agentName;
             break;
           case "agentMetadata":
-            r.roomConfig = (s = r.roomConfig) !== null && s !== void 0 ? s : new Qn(), r.roomConfig.agents.length === 0 && r.roomConfig.agents.push(new es()), r.roomConfig.agents[0].metadata = e.agentMetadata;
+            r.roomConfig = (s = r.roomConfig) !== null && s !== void 0 ? s : new Qn(), r.roomConfig.agents.length === 0 && r.roomConfig.agents.push(new ts()), r.roomConfig.agents[0].metadata = e.agentMetadata;
             break;
           default:
             const o = a;
@@ -23727,7 +23939,7 @@ a=extmap-allow-mixed`) !== -1) {
       return r;
     }
     update(e) {
-      return m(this, void 0, void 0, function* () {
+      return f(this, void 0, void 0, function* () {
         var t;
         const n = this.createRequestFromOptions(e), s = yield fetch(this.url, Object.assign(Object.assign({}, this.endpointOptions), {
           method: (t = this.endpointOptions.method) !== null && t !== void 0 ? t : "POST",
@@ -23741,7 +23953,7 @@ a=extmap-allow-mixed`) !== -1) {
         if (!s.ok)
           throw new Error("Error generating token from endpoint ".concat(this.url, ": received ").concat(s.status, " / ").concat(yield s.text()));
         const r = yield s.json();
-        return _o.fromJson(r, {
+        return Ro.fromJson(r, {
           // NOTE: it could be possible that the response body could contain more fields than just
           // what's in TokenSourceResponse depending on the implementation (ie, SandboxTokenServer)
           ignoreUnknownFields: true
@@ -23749,11 +23961,11 @@ a=extmap-allow-mixed`) !== -1) {
       });
     }
   }
-  class cm extends qc {
+  class cm extends Wc {
     constructor(e, t) {
       const {
         baseUrl: n = "https://cloud-api.livekit.io"
-      } = t, s = Ks(t, ["baseUrl"]);
+      } = t, s = Gs(t, ["baseUrl"]);
       super("".concat(n, "/api/v2/sandbox/connection-details"), Object.assign(Object.assign({}, s), {
         headers: {
           "X-Sandbox-ID": e
@@ -23783,7 +23995,7 @@ a=extmap-allow-mixed`) !== -1) {
      */
     endpoint(i) {
       let e = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : {};
-      return new qc(i, e);
+      return new Wc(i, e);
     },
     /**
      * TokenSource.sandboxTokenServer queries a sandbox token server for credentials,
@@ -23823,7 +24035,7 @@ a=extmap-allow-mixed`) !== -1) {
     }
     return r;
   }
-  const Ia = /* @__PURE__ */ new Map([["obs virtual camera", {
+  const Oa = /* @__PURE__ */ new Map([["obs virtual camera", {
     facingMode: "environment",
     confidence: "medium"
   }]]), dm = /* @__PURE__ */ new Map([["iphone", {
@@ -23837,7 +24049,7 @@ a=extmap-allow-mixed`) !== -1) {
     var e;
     const t = i.trim().toLowerCase();
     if (t !== "")
-      return Ia.has(t) ? Ia.get(t) : (e = Array.from(dm.entries()).find((n) => {
+      return Oa.has(t) ? Oa.get(t) : (e = Array.from(dm.entries()).find((n) => {
         let [s] = n;
         return t.includes(s);
       })) === null || e === void 0 ? void 0 : e[1];
@@ -23845,29 +24057,29 @@ a=extmap-allow-mixed`) !== -1) {
   function um(i) {
     return i === void 0 || ["user", "environment", "left", "right"].includes(i);
   }
-  const Vc = Symbol.for("lk.serializer");
+  const Hc = Symbol.for("lk.serializer");
   function Vm(i) {
-    return typeof i == "object" && i !== null && "symbol" in i && i.symbol === Vc;
+    return typeof i == "object" && i !== null && "symbol" in i && i.symbol === Hc;
   }
-  function dr(i) {
+  function lr(i) {
     return Object.assign(Object.assign({}, i), {
-      symbol: Vc
+      symbol: Hc
     });
   }
   function hm() {
-    return dr({
+    return lr({
       parse: (i) => JSON.parse(i),
       serialize: (i) => JSON.stringify(i)
     });
   }
   function fm() {
-    return dr({
+    return lr({
       parse: (i) => i,
       serialize: (i) => i
     });
   }
   function mm(i) {
-    return dr(i);
+    return lr(i);
   }
   const Wm = {
     json: hm,
@@ -23875,13 +24087,13 @@ a=extmap-allow-mixed`) !== -1) {
     custom: mm
   };
 
-  var livekitClient_esmQkbCKsng = /*#__PURE__*/Object.freeze({
+  var livekitClient_esmCxTfqbSV = /*#__PURE__*/Object.freeze({
     __proto__: null,
-    get AudioPresets () { return fs; },
-    get BackupCodecPolicy () { return jr; },
-    BaseKeyProvider: nh,
+    get AudioPresets () { return ms; },
+    get BackupCodecPolicy () { return qr; },
+    BaseKeyProvider: ih,
     get CheckStatus () { return Ae; },
-    Checker: gt,
+    Checker: vt,
     ConnectionCheck: Fm,
     ConnectionError: L,
     get ConnectionErrorReason () { return G; },
@@ -23889,122 +24101,122 @@ a=extmap-allow-mixed`) !== -1) {
     get ConnectionState () { return W; },
     CriticalTimers: se,
     CryptorError: Nm,
-    get CryptorErrorReason () { return Ss; },
-    get CryptorEvent () { return Qr; },
-    DataPacket_Kind: Et,
+    get CryptorErrorReason () { return Cs; },
+    get CryptorEvent () { return Xr; },
+    DataPacket_Kind: wt,
     DataStreamError: Re,
     get DataStreamErrorReason () { return pe; },
-    DataTrackPacket: bi,
-    DefaultReconnectPolicy: zl,
-    DeviceUnsupportedError: mi,
+    DataTrackPacket: yi,
+    DefaultReconnectPolicy: Ql,
+    DeviceUnsupportedError: pi,
     DisconnectReason: qe,
     get EncryptionEvent () { return dt; },
     Encryption_Type: J,
-    get EngineEvent () { return _; },
+    get EngineEvent () { return P; },
     ExternalE2EEKeyProvider: xm,
-    get KeyHandlerEvent () { return Yr; },
-    get KeyProviderEvent () { return ht; },
+    get KeyHandlerEvent () { return Qr; },
+    get KeyProviderEvent () { return ft; },
     LivekitError: We,
     LivekitReasonedError: Oe,
     LocalAudioTrack: yn,
-    LocalDataTrack: Ti,
+    LocalDataTrack: Si,
     LocalParticipant: Sf,
-    LocalTrack: Ec,
-    LocalTrackPublication: _s,
-    LocalTrackRecorder: Rh,
+    LocalTrack: wc,
+    LocalTrackPublication: Rs,
+    LocalTrackRecorder: _h,
     LocalVideoTrack: kn,
     get LogLevel () { return pn; },
     get LoggerNames () { return fe; },
     get MediaDeviceFailure () { return Xn; },
     Mutex: ce,
-    NegotiationError: wt,
-    Participant: Uc,
+    NegotiationError: ht,
+    Participant: Bc,
     get ParticipantEvent () { return I; },
     ParticipantKind: fn,
     PublishDataError: bm,
-    PublishTrackError: Fr,
+    PublishTrackError: Br,
     RemoteAudioTrack: pf,
-    RemoteDataTrack: Nc,
-    RemoteParticipant: ni,
-    RemoteTrack: Lc,
+    RemoteDataTrack: Uc,
+    RemoteParticipant: ii,
+    RemoteTrack: Fc,
     RemoteTrackPublication: Ef,
     RemoteVideoTrack: gf,
     Room: En,
-    get RoomEvent () { return P; },
-    RpcError: Z,
-    ScreenSharePresets: pi,
+    get RoomEvent () { return _; },
+    RpcError: ee,
+    ScreenSharePresets: gi,
     SignalReconnectError: Nt,
-    SignalRequestError: Br,
+    SignalRequestError: jr,
     SimulatedError: vm,
-    SubscriptionError: Wd,
+    SubscriptionError: Kd,
     TokenSource: jm,
     TokenSourceConfigurable: Uf,
     TokenSourceFixed: Lf,
-    get Track () { return C; },
+    get Track () { return E; },
     get TrackEvent () { return R; },
     TrackInvalidError: Je,
-    get TrackPublication () { return nt; },
+    get TrackPublication () { return it; },
     TrackType: Ne,
-    UnexpectedConnectionState: Q,
-    UnsupportedServer: uu,
+    UnexpectedConnectionState: X,
+    UnsupportedServer: fu,
     VideoPreset: H,
     VideoPresets: gn,
-    VideoPresets43: ms,
+    VideoPresets43: ps,
     get VideoQuality () { return we; },
     areTokenSourceFetchOptionsEqual: Bm,
-    asEncryptablePacket: th,
+    asEncryptablePacket: nh,
     attachToElement: Ut,
     attributes: Um,
-    audioCodecs: fu,
+    audioCodecs: pu,
     compareVersions: Qe,
     createAudioAnalyser: Cm,
     createE2EEKey: Im,
-    createKeyMaterialFromBuffer: Zu,
-    createKeyMaterialFromString: $u,
+    createKeyMaterialFromBuffer: eh,
+    createKeyMaterialFromString: Zu,
     createLocalAudioTrack: yf,
     createLocalScreenTracks: Lm,
-    createLocalTracks: Ci,
+    createLocalTracks: Ei,
     createLocalVideoTrack: bf,
-    decodeTokenPayload: Bc,
+    decodeTokenPayload: qc,
     deriveKeys: Rm,
     detachTrack: qt,
     facingModeFromDeviceLabel: lm,
     facingModeFromLocalTrack: qm,
     getBrowser: Ce,
-    getEmptyAudioStreamTrack: ji,
+    getEmptyAudioStreamTrack: qi,
     getEmptyVideoStreamTrack: Sm,
     getLogger: Ee,
     importKey: _m,
     isAudioCodec: Em,
     isAudioTrack: ze,
-    isBackupCodec: vu,
-    isBackupVideoCodec: gu,
-    isBrowserSupported: Iu,
-    isE2EESupported: Qu,
-    isInsertableStreamSupported: Xu,
-    isLocalParticipant: ju,
+    isBackupCodec: bu,
+    isBackupVideoCodec: dc,
+    isBrowserSupported: Ou,
+    isE2EESupported: Xu,
+    isInsertableStreamSupported: $u,
+    isLocalParticipant: qu,
     isLocalTrack: _t,
     isRemoteParticipant: wm,
-    isRemoteTrack: ys,
-    isScriptTransformSupported: Ts,
+    isRemoteTrack: ks,
+    isScriptTransformSupported: Ss,
     isSerializer: Vm,
-    isVideoCodec: Nu,
+    isVideoCodec: Lu,
     isVideoFrame: Pm,
-    isVideoTrack: pt,
+    isVideoTrack: gt,
     needsRbspUnescaping: Mm,
     parseRbsp: Dm,
-    protocolVersion: lu,
+    protocolVersion: hu,
     ratchet: Om,
     serializers: Wm,
     setLogExtension: gm,
     setLogLevel: pm,
-    supportsAV1: _u,
+    supportsAV1: Ru,
     supportsAdaptiveStream: ym,
     supportsAudioOutputSelection: Tm,
     supportsDynacast: km,
-    supportsVP9: Ru,
-    version: du,
-    videoCodecs: pu,
+    supportsVP9: Iu,
+    version: uu,
+    videoCodecs: vu,
     writeRbsp: Am
   });
 
