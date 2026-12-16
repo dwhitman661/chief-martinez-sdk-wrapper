@@ -212,7 +212,16 @@ export async function createDirectPlaybackAgent(
 
   let agentManager;
 
+  // Once an agent is known to be Expressive (V4), skip the DirectPlayback attempt next time:
+  // it costs an extra round trip to D-ID before every connection.
+  const expressiveKey = 'fireline-expressive-agent:' + agentId;
+  let knownExpressive = false;
+  try { knownExpressive = !options.mode && window.localStorage.getItem(expressiveKey) === '1'; } catch (_) {}
+
   try {
+    if (knownExpressive) {
+      throw new Error('Known Expressive agent: ' + EXPRESSIVE_MODE_ERROR);
+    }
     // Talks (V2) and Clips (V3) agents keep the original DirectPlayback behaviour.
     agentManager = await DIDClientSDK.createAgentManager(
       agentId,
@@ -224,6 +233,7 @@ export async function createDirectPlaybackAgent(
     }
 
     console.log('[FireLine Prep] Expressive (V4) agent detected; using Functional mode for speak()');
+    try { window.localStorage.setItem(expressiveKey, '1'); } catch (_) {}
 
     activity = createActivityTracker();
 
