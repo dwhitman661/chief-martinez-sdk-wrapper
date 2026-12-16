@@ -2053,27 +2053,45 @@
   const EXPRESSIVE_MODE_ERROR = 'not supported for Expressive agents';
 
   // Timeouts for one V4 speak() call.
-  const IDLE_WAIT_MS = 10000; // wait for anything already playing to stop before speaking
+  const IDLE_WAIT_MS = 2500; // at most this long for an interrupted greeting to stop
   const START_WAIT_MS = 15000; // wait for our speech to start
-  const MAX_SPEECH_MS = 90000; // wait for our speech to finish
+  const SILENCE_END_MS = 1200; // this much silence after speech means the line is over
+  const SILENCE_PEAK = 4; // audio peak (0-128) below which a sample counts as silence
+  const MS_PER_WORD_CAP = 650; // hard cap on speech length: words * this + CAP_EXTRA_MS
+  const CAP_EXTRA_MS = 5000;
 
   function isExpressiveModeError(error) {
     const message = String((error && error.message) || error || '');
     return message.indexOf(EXPRESSIVE_MODE_ERROR) !== -1;
   }
 
+  function delay(ms) {
+    return new Promise((resolve) => setTimeout(resolve, ms));
+  }
+
   // Tracks what a V4 agent is doing, and stops speech that the app did not ask for.
   // A V4 session's server side can greet on its own when it connects (the agent's greeting
   // in D-ID Studio). The interview controls every line the interviewer says, so that
   // unrequested greeting is interrupted.
+  //
+  // D-ID reports TALKING when a video starts, but only reports IDLE at the end of a
+  // conversational turn, which a speak() call may never send. So the end of speech is also
+  // detected from the stream's audio going quiet, with a length cap as a last resort.
   function createActivityTracker() {
     let state = ve$1.Idle;
     let ownSpeechActive = false;
+    let unrequestedSpeech = false;
     let manager = null;
+    let stream = null;
     const listeners = new Set();
+
+    function notify() {
+      listeners.forEach((listener) => listener(state));
+    }
 
     function interruptUnrequested() {
       if (ownSpeechActive || !manager || state !== ve$1.Talking) return;
+      unrequestedSpeech = true;
       console.log('[FireLine Prep] Interrupting speech the app did not request (agent greeting)');
       try {
         manager.interrupt({ type: 'click' });
@@ -2082,24 +2100,92 @@
       }
     }
 
+    // Resolves with true once the stream's audio has been loud and then quiet for
+    // SILENCE_END_MS, or false if audio cannot be measured. `heard` starts as true when
+    // speech is already known to be playing.
+    function waitForAudioEnd(isCancelled, onHeard) {
+      return new Promise((resolve) => {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        const tracks = stream && typeof stream.getAudioTracks === 'function' ? stream.getAudioTracks() : [];
+        if (!AudioContextClass || !tracks.some((track) => track.readyState === 'live')) {
+          resolve(false);
+          return;
+        }
+        let context;
+        let source;
+        let analyser;
+        let timer;
+        try {
+          context = new AudioContextClass();
+          source = context.createMediaStreamSource(new MediaStream(tracks));
+          analyser = context.createAnalyser();
+          analyser.fftSize = 256;
+          source.connect(analyser);
+          if (context.state === 'suspended' && typeof context.resume === 'function') {
+            context.resume().catch(() => {});
+          }
+        } catch (error) {
+          resolve(false);
+          return;
+        }
+        const samples = new Uint8Array(analyser.fftSize);
+        let heard = false;
+        let quietSince = 0;
+        function done(result) {
+          clearInterval(timer);
+          try { source.disconnect(); } catch (_) {}
+          try { analyser.disconnect(); } catch (_) {}
+          try { context.close().catch(() => {}); } catch (_) {}
+          resolve(result);
+        }
+        timer = setInterval(() => {
+          if (isCancelled()) { done(true); return; }
+          if (context.state !== 'running') { quietSince = 0; return; }
+          analyser.getByteTimeDomainData(samples);
+          let peak = 0;
+          for (let i = 0; i < samples.length; i++) {
+            peak = Math.max(peak, Math.abs(samples[i] - 128));
+          }
+          if (peak >= SILENCE_PEAK) {
+            if (!heard) { heard = true; onHeard(); }
+            quietSince = 0;
+            return;
+          }
+          if (!heard) return;
+          if (!quietSince) quietSince = Date.now();
+          else if (Date.now() - quietSince >= SILENCE_END_MS) done(true);
+        }, 100);
+      });
+    }
+
     return {
       attach(agentManager) {
         manager = agentManager;
         interruptUnrequested();
       },
+      setStream(value) {
+        stream = value;
+      },
       onState(next) {
         state = next;
+        if (next === ve$1.Idle) unrequestedSpeech = false;
         interruptUnrequested();
-        listeners.forEach((listener) => listener(next));
+        notify();
       },
       get state() {
         return state;
       },
+      get unrequestedSpeech() {
+        return unrequestedSpeech;
+      },
+      clearUnrequested() {
+        unrequestedSpeech = false;
+      },
       set ownSpeechActive(value) {
         ownSpeechActive = value;
       },
-      waitFor(predicate, timeoutMs) {
-        if (predicate(state)) return Promise.resolve(true);
+      waitFor(predicate, timeoutMs, onlyFutureStates = false) {
+        if (!onlyFutureStates && predicate(state)) return Promise.resolve(true);
         return new Promise((resolve) => {
           const listener = (next) => {
             if (!predicate(next)) return;
@@ -2113,7 +2199,8 @@
           }, timeoutMs);
           listeners.add(listener);
         });
-      }
+      },
+      waitForAudioEnd
     };
   }
 
@@ -2133,6 +2220,7 @@
 
     const streamOptions = options.streamOptions || {};
     const userCallbacks = options.callbacks || {};
+    let activity = null;
 
     const managerOptions = (mode, extraCallbacks = {}) => ({
       auth: {
@@ -2149,6 +2237,7 @@
           console.log('[FireLine Prep] D-ID onSrcObjectReady fired');
 
           videoElement.srcObject = value;
+          if (activity) activity.setStream(value);
 
           console.log('[FireLine Prep] Chief video stream attached');
 
@@ -2180,7 +2269,7 @@
 
       console.log('[FireLine Prep] Expressive (V4) agent detected; using Functional mode for speak()');
 
-      const activity = createActivityTracker();
+      activity = createActivityTracker();
 
       agentManager = await Yn$1(
         agentId,
@@ -2207,27 +2296,59 @@
 
   async function speakExpressive(agentManager, activity, text) {
     const isIdle = (state) => state === ve$1.Idle;
+    const isTalking = (state) => state === ve$1.Talking;
+    const startedAt = Date.now();
 
-    // Let any interrupted greeting finish stopping so our line is not queued behind it.
-    await activity.waitFor(isIdle, IDLE_WAIT_MS);
+    // An interrupted greeting may never report IDLE; give it a short moment, then go ahead.
+    if (activity.unrequestedSpeech || !isIdle(activity.state)) {
+      await activity.waitFor(isIdle, IDLE_WAIT_MS);
+      activity.clearUnrequested();
+    }
 
     activity.ownSpeechActive = true;
     try {
+      const words = text.split(/\s+/).filter(Boolean).length;
+      const capMs = words * MS_PER_WORD_CAP + CAP_EXTRA_MS;
+      let finished = false;
+      let audioHeard = false;
+      const isFinished = () => finished;
+
+      // Start listening before speaking so the first syllable is caught.
+      let markHeard;
+      const heardPromise = new Promise((resolve) => { markHeard = resolve; });
+      const audioEnd = activity.waitForAudioEnd(isFinished, () => {
+        audioHeard = true;
+        markHeard(true);
+      });
+
       await agentManager.speak({
         type: 'text',
         input: text
       });
 
-      const started = await activity.waitFor((state) => !isIdle(state), START_WAIT_MS);
+      const started = await Promise.race([
+        activity.waitFor(isTalking, START_WAIT_MS),
+        heardPromise,
+        delay(START_WAIT_MS).then(() => false)
+      ]);
       if (!started) {
+        finished = true;
         console.warn('[FireLine Prep] V4 speech did not start within ' + START_WAIT_MS + 'ms');
         return;
       }
+      console.log('[FireLine Prep] V4 speech started after ' + (Date.now() - startedAt) + 'ms');
 
-      const finished = await activity.waitFor(isIdle, MAX_SPEECH_MS);
-      if (!finished) {
-        console.warn('[FireLine Prep] V4 speech did not finish within ' + MAX_SPEECH_MS + 'ms');
-      }
+      // Done at whichever comes first: D-ID reports IDLE, the audio goes quiet, or the cap.
+      const idleAfterTalk = activity.waitFor(isIdle, capMs, true).then((ok) => ok && 'idle event');
+      const audioDone = audioEnd.then((measured) => (measured ? 'audio silence' : new Promise(() => {})));
+      const how = await Promise.race([
+        idleAfterTalk.then((reason) => reason || new Promise(() => {})),
+        audioDone,
+        delay(capMs).then(() => 'length cap')
+      ]);
+      finished = true;
+      console.log('[FireLine Prep] V4 speech finished (' + how + ', audio heard: ' + audioHeard +
+        ') after ' + (Date.now() - startedAt) + 'ms');
     } finally {
       activity.ownSpeechActive = false;
     }
